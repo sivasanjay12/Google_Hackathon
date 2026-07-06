@@ -1,0 +1,1501 @@
+id,date,category,ward,status,resolution_days,satisfaction,description
+1,2024-01-01,Tourism & Local Economy,Ward-12,Resolved,4.2,2,Public restroom at tourist plaza closed during festival weekend
+2,2024-01-01,Community Support,Ward-2,In Progress,,,Public park bench request for senior gathering spot
+3,2024-01-02,Accessibility & Inclusion,Ward-2,In Progress,,,Elevator out of service at municipal hall public records office
+4,2024-01-02,Community Support,Ward-14,Escalated,,,Request to coordinate cooling center hours during heatwave
+5,2024-01-02,Tourism & Local Economy,Ward-9,Resolved,5.3,5,Public restroom at tourist plaza closed during festival weekend
+6,2024-01-02,Environmental Sustainability,Ward-4,In Progress,,,Air quality sensor indicating unusually high PM2.5 levels
+7,2024-01-03,Environmental Sustainability,Ward-9,Resolved,1.5,5,Lawn sprinkler system in Central Park running during heavy rain
+8,2024-01-05,Accessibility & Inclusion,Ward-7,In Progress,,,Wheelchair access ramp cracked and broken at metro station entrance
+9,2024-01-05,Community Support,Ward-11,Pending,,,Public park bench request for senior gathering spot
+10,2024-01-05,Community Support,Ward-15,Resolved,3.3,5,Homeless shelter capacity alert system integration request
+11,2024-01-07,Accessibility & Inclusion,Ward-4,Resolved,4.0,4,Tactile paving missing or damaged on crosswalk sidewalk ramp
+12,2024-01-07,Education & Learning,Ward-6,Resolved,1.4,4,Inadequate study desks at neighborhood learning lab
+13,2024-01-09,Public Safety,Ward-6,In Progress,,,Request for street safety mirrors at blind intersection
+14,2024-01-09,Accessibility & Inclusion,Ward-12,Pending,,,Tactile paving missing or damaged on crosswalk sidewalk ramp
+15,2024-01-10,Public Safety,Ward-15,Pending,,,Request for emergency evacuation drill schedule updates
+16,2024-01-10,Citizen Engagement,Ward-11,Resolved,4.9,4,Request for community survey on neighborhood parking rules
+17,2024-01-10,Environmental Sustainability,Ward-11,Resolved,3.9,5,Request for public park biodiversity information signage
+18,2024-01-10,Public Safety,Ward-8,Resolved,4.0,5,Blocked fire hydrant reported on Oak Avenue
+19,2024-01-10,Urban Mobility,Ward-1,Pending,,,Request for pedestrian crossing signal duration extension near school
+20,2024-01-11,Tourism & Local Economy,Ward-14,Resolved,2.8,4,Request for local merchant outdoor dining permit approval
+21,2024-01-12,Tourism & Local Economy,Ward-3,Resolved,1.5,5,Fallen tourism direction signage on downtown walking loop
+22,2024-01-13,Waste Management,Ward-3,Resolved,5.1,4,Broken lid on public recycling receptacle attracting pests
+23,2024-01-13,Education & Learning,Ward-8,Resolved,5.6,3,Public library request for extended study hours during exam week
+24,2024-01-13,Disaster Response,Ward-14,Resolved,3.7,5,Emergency siren speaker static noise during monthly test
+25,2024-01-13,Citizen Engagement,Ward-14,Resolved,1.7,5,Request for community survey on neighborhood parking rules
+26,2024-01-14,Accessibility & Inclusion,Ward-12,Resolved,11.4,1,Audible pedestrian crossing beacon silent at busy intersection
+27,2024-01-14,Education & Learning,Ward-15,In Progress,,,Inadequate study desks at neighborhood learning lab
+28,2024-01-15,Community Support,Ward-5,Resolved,0.8,4,Request for establishing a neighborhood youth mentorship program
+29,2024-01-15,Waste Management,Ward-11,Pending,,,Electronics recycling bin full at community center
+30,2024-01-16,Education & Learning,Ward-12,Resolved,15.0,2,Broken computer stations in public community learning center
+31,2024-01-16,Citizen Engagement,Ward-6,Resolved,4.8,4,Neighborhood association meeting room ventilation issue
+32,2024-01-17,Tourism & Local Economy,Ward-12,Resolved,8.7,3,Request for temporary farmers market street closure permit
+33,2024-01-17,Waste Management,Ward-6,Resolved,4.1,3,Request for public compost collection bin near market area
+34,2024-01-17,Education & Learning,Ward-2,Resolved,0.7,4,Broken computer stations in public community learning center
+35,2024-01-17,Accessibility & Inclusion,Ward-5,Resolved,5.9,4,Tactile paving missing or damaged on crosswalk sidewalk ramp
+36,2024-01-18,Accessibility & Inclusion,Ward-15,Resolved,5.5,4,Public website accessibility scanner reporting contrast errors
+37,2024-01-18,Energy & Utilities,Ward-9,Resolved,4.5,3,Solar panel installation permit processing delay
+38,2024-01-19,Public Safety,Ward-7,Resolved,3.5,5,Emergency emergency call box at park trail malfunctioning
+39,2024-01-19,Waste Management,Ward-6,Pending,,,Broken lid on public recycling receptacle attracting pests
+40,2024-01-20,Energy & Utilities,Ward-8,Resolved,3.2,5,Public solar charging station output power drop
+41,2024-01-20,Community Support,Ward-2,Resolved,3.8,4,Request for volunteer sign-up list for neighborhood cleanup
+42,2024-01-20,Environmental Sustainability,Ward-8,Resolved,4.8,4,Request for community tree canopy planting along sunny avenue
+43,2024-01-22,Tourism & Local Economy,Ward-10,Resolved,4.7,4,Fallen tourism direction signage on downtown walking loop
+44,2024-01-22,Urban Mobility,Ward-12,Resolved,10.2,1,Pothole on bus transit lane causing severe vehicle slowing
+45,2024-01-23,Disaster Response,Ward-8,Pending,,,Evacuation route directional signs faded or covered by foliage
+46,2024-01-23,Education & Learning,Ward-3,Resolved,1.4,5,Public library request for extended study hours during exam week
+47,2024-01-23,Public Safety,Ward-15,Resolved,4.4,5,Suspicious dumping of materials near warehouse district
+48,2024-01-25,Citizen Engagement,Ward-1,Resolved,0.8,5,Missing translation guides for public utility billing forms
+49,2024-01-25,Environmental Sustainability,Ward-10,In Progress,,,Lawn sprinkler system in Central Park running during heavy rain
+50,2024-01-25,Citizen Engagement,Ward-13,Resolved,4.4,3,Citizen portal login failure during high-volume feedback hour
+51,2024-01-26,Energy & Utilities,Ward-13,Resolved,3.0,4,Request for residential energy auditing assistance
+52,2024-01-27,Healthcare Access,Ward-6,Pending,,,Long wait times reported at the District-4 wellness clinic
+53,2024-01-27,Community Support,Ward-8,Resolved,5.5,3,Request for establishing a neighborhood youth mentorship program
+54,2024-01-28,Energy & Utilities,Ward-2,Pending,,,Power fluctuation reported in smart grid segment-B
+55,2024-01-28,Community Support,Ward-12,Resolved,12.8,3,Donation dropbox overflowing at social services office
+56,2024-01-28,Environmental Sustainability,Ward-8,Resolved,5.2,4,Uncontrolled runoff from construction site washing into local creek
+57,2024-01-28,Urban Mobility,Ward-12,Escalated,,,Request to install a new EV charging station at the public parking lot
+58,2024-01-28,Tourism & Local Economy,Ward-7,Resolved,2.4,4,Local business directory database offline on municipal site
+59,2024-01-29,Community Support,Ward-10,Resolved,3.6,3,Public park bench request for senior gathering spot
+60,2024-01-30,Citizen Engagement,Ward-3,Resolved,2.5,4,Missing translation guides for public utility billing forms
+61,2024-01-30,Public Safety,Ward-8,Escalated,,,Request to install security patrol check-points near neighborhood market
+62,2024-01-31,Accessibility & Inclusion,Ward-12,Resolved,8.3,1,Request for sign-language interpreter at upcoming town council
+63,2024-01-31,Public Safety,Ward-14,Resolved,4.2,5,"Streetlights broken near the community park, creating dark zones"
+64,2024-02-01,Public Safety,Ward-7,Resolved,2.4,4,Broken safety railing on pedestrian footbridge over main road
+65,2024-02-01,Energy & Utilities,Ward-10,In Progress,,,Water supply pressure drop reported in residential block
+66,2024-02-01,Education & Learning,Ward-12,Pending,,,Request for community English-as-a-second-language (ESL) classes
+67,2024-02-01,Tourism & Local Economy,Ward-11,Resolved,5.8,4,Request for visitor shuttle route details brochure distribution
+68,2024-02-02,Public Safety,Ward-7,Resolved,3.1,5,Emergency emergency call box at park trail malfunctioning
+69,2024-02-02,Disaster Response,Ward-9,Pending,,,Emergency communications radio antenna alignment check needed
+70,2024-02-02,Community Support,Ward-1,Resolved,0.9,5,Donation dropbox overflowing at social services office
+71,2024-02-03,Healthcare Access,Ward-1,Escalated,,,Defibrillator unit (AED) missing or out-of-order in library lobby
+72,2024-02-03,Healthcare Access,Ward-15,In Progress,,,Defibrillator unit (AED) missing or out-of-order in library lobby
+73,2024-02-03,Healthcare Access,Ward-15,Pending,,,Request for new community health counselor at youth clinic
+74,2024-02-04,Environmental Sustainability,Ward-2,Resolved,1.4,4,Air quality sensor indicating unusually high PM2.5 levels
+75,2024-02-04,Energy & Utilities,Ward-8,In Progress,,,Exposed electrical wiring detected on street-utility box
+76,2024-02-05,Disaster Response,Ward-8,Resolved,3.5,3,"Storm drain inlet blocked with debris, causing street flooding"
+77,2024-02-05,Disaster Response,Ward-12,Resolved,15.0,3,Backup generator at emergency shelter in need of diesel refueling
+78,2024-02-06,Accessibility & Inclusion,Ward-12,Resolved,14.1,2,Public website accessibility scanner reporting contrast errors
+79,2024-02-07,Tourism & Local Economy,Ward-5,Resolved,4.8,5,Request for temporary farmers market street closure permit
+80,2024-02-07,Energy & Utilities,Ward-3,In Progress,,,Request for residential energy auditing assistance
+81,2024-02-07,Healthcare Access,Ward-11,Resolved,3.8,4,Long wait times reported at the District-4 wellness clinic
+82,2024-02-07,Education & Learning,Ward-15,Resolved,5.2,4,Broken computer stations in public community learning center
+83,2024-02-08,Healthcare Access,Ward-7,Resolved,3.8,5,Request for new community health counselor at youth clinic
+84,2024-02-08,Energy & Utilities,Ward-13,Resolved,0.8,5,Smart water meter reporting incorrect high consumption alerts
+85,2024-02-08,Citizen Engagement,Ward-3,Resolved,2.5,4,Missing translation guides for public utility billing forms
+86,2024-02-08,Education & Learning,Ward-8,Resolved,4.9,5,Request to expand adult digital literacy workshop enrollment
+87,2024-02-08,Urban Mobility,Ward-12,Escalated,,,Request for pedestrian crossing signal duration extension near school
+88,2024-02-09,Citizen Engagement,Ward-4,In Progress,,,Neighborhood association meeting room ventilation issue
+89,2024-02-09,Energy & Utilities,Ward-12,Resolved,12.2,2,Public solar charging station output power drop
+90,2024-02-09,Accessibility & Inclusion,Ward-12,Pending,,,Audible pedestrian crossing beacon silent at busy intersection
+91,2024-02-10,Environmental Sustainability,Ward-8,Resolved,1.2,5,Uncontrolled runoff from construction site washing into local creek
+92,2024-02-10,Environmental Sustainability,Ward-6,Resolved,1.1,5,Invasive weed growth reported in river conservation zone
+93,2024-02-10,Disaster Response,Ward-8,Resolved,1.5,5,Evacuation route directional signs faded or covered by foliage
+94,2024-02-11,Urban Mobility,Ward-12,Resolved,5.7,1,Blocked bike lane reported on Maple Street due to construction vehicle
+95,2024-02-11,Healthcare Access,Ward-5,Resolved,3.9,4,Request for hosting a community blood donation camp
+96,2024-02-12,Waste Management,Ward-11,Resolved,3.3,4,Request for hazardous household waste collection day event
+97,2024-02-12,Citizen Engagement,Ward-6,Pending,,,Neighborhood association meeting room ventilation issue
+98,2024-02-12,Waste Management,Ward-9,Resolved,5.0,4,Missed residential garbage pickup route in northern sector
+99,2024-02-12,Disaster Response,Ward-7,Pending,,,Emergency communications radio antenna alignment check needed
+100,2024-02-12,Public Safety,Ward-9,Pending,,,Broken safety railing on pedestrian footbridge over main road
+101,2024-02-13,Energy & Utilities,Ward-4,In Progress,,,Solar panel installation permit processing delay
+102,2024-02-13,Environmental Sustainability,Ward-12,Pending,,,Request for local community garden water hookup permit
+103,2024-02-14,Community Support,Ward-9,Resolved,5.6,3,Donation dropbox overflowing at social services office
+104,2024-02-14,Healthcare Access,Ward-14,Resolved,1.1,3,Request for mobile vaccine distribution unit at elderly care home
+105,2024-02-14,Urban Mobility,Ward-12,Pending,,,Pothole on bus transit lane causing severe vehicle slowing
+106,2024-02-15,Environmental Sustainability,Ward-4,In Progress,,,Uncontrolled runoff from construction site washing into local creek
+107,2024-02-16,Urban Mobility,Ward-3,Resolved,5.4,5,Request to install a new EV charging station at the public parking lot
+108,2024-02-16,Community Support,Ward-6,In Progress,,,Homeless shelter capacity alert system integration request
+109,2024-02-17,Education & Learning,Ward-10,In Progress,,,Inadequate study desks at neighborhood learning lab
+110,2024-02-17,Urban Mobility,Ward-12,Escalated,,,Pothole on bus transit lane causing severe vehicle slowing
+111,2024-02-17,Accessibility & Inclusion,Ward-14,Pending,,,Request for sign-language interpreter at upcoming town council
+112,2024-02-18,Healthcare Access,Ward-5,Resolved,1.4,5,Defibrillator unit (AED) missing or out-of-order in library lobby
+113,2024-02-18,Tourism & Local Economy,Ward-8,Resolved,4.6,4,Historical monument plaque graffiti reported near city center
+114,2024-02-19,Education & Learning,Ward-7,Resolved,3.5,5,Public library request for extended study hours during exam week
+115,2024-02-19,Urban Mobility,Ward-12,Pending,,,Broken ticket vending machine at Central Station metro entrance
+116,2024-02-19,Urban Mobility,Ward-14,Resolved,1.2,5,Public transit delay on Subway Line 4 due to signal issue
+117,2024-02-20,Disaster Response,Ward-15,Resolved,4.9,5,Landslide risk fence damaged along hillside road after rain
+118,2024-02-20,Tourism & Local Economy,Ward-5,In Progress,,,Fallen tourism direction signage on downtown walking loop
+119,2024-02-20,Education & Learning,Ward-8,Resolved,2.2,5,Request for neighborhood after-school STEM program funding
+120,2024-02-21,Healthcare Access,Ward-8,In Progress,,,Long wait times reported at the District-4 wellness clinic
+121,2024-02-21,Public Safety,Ward-1,Resolved,2.7,5,Emergency emergency call box at park trail malfunctioning
+122,2024-02-22,Public Safety,Ward-14,Resolved,0.5,5,Emergency emergency call box at park trail malfunctioning
+123,2024-02-22,Energy & Utilities,Ward-5,Pending,,,Smart water meter reporting incorrect high consumption alerts
+124,2024-02-23,Tourism & Local Economy,Ward-2,Resolved,3.6,4,Local business directory database offline on municipal site
+125,2024-02-23,Healthcare Access,Ward-11,Resolved,1.0,3,Wheelchair transport vehicle for hospital transit out of service
+126,2024-02-23,Waste Management,Ward-14,Escalated,,,Request for hazardous household waste collection day event
+127,2024-02-23,Environmental Sustainability,Ward-10,Pending,,,Request for public park biodiversity information signage
+128,2024-02-24,Disaster Response,Ward-9,In Progress,,,"Storm drain inlet blocked with debris, causing street flooding"
+129,2024-02-25,Tourism & Local Economy,Ward-1,Resolved,2.4,5,Historical monument plaque graffiti reported near city center
+130,2024-02-25,Community Support,Ward-8,In Progress,,,Request for establishing a neighborhood youth mentorship program
+131,2024-02-25,Community Support,Ward-5,Resolved,2.2,5,Senior citizen lunch program delivery van flat tire
+132,2024-02-25,Energy & Utilities,Ward-4,Escalated,,,Public solar charging station output power drop
+133,2024-02-25,Community Support,Ward-8,Pending,,,Request for volunteer sign-up list for neighborhood cleanup
+134,2024-02-26,Public Safety,Ward-5,Resolved,2.3,5,Suspicious dumping of materials near warehouse district
+135,2024-02-26,Accessibility & Inclusion,Ward-2,Resolved,3.1,3,Disabled parking space lines faded and unclear near post office
+136,2024-02-26,Environmental Sustainability,Ward-8,Pending,,,Request for public park biodiversity information signage
+137,2024-02-27,Education & Learning,Ward-13,Resolved,2.0,4,Public library request for extended study hours during exam week
+138,2024-02-27,Environmental Sustainability,Ward-3,Resolved,2.8,5,Invasive weed growth reported in river conservation zone
+139,2024-02-27,Healthcare Access,Ward-4,In Progress,,,Request for new community health counselor at youth clinic
+140,2024-02-27,Public Safety,Ward-8,Resolved,0.8,5,Blocked fire hydrant reported on Oak Avenue
+141,2024-02-28,Healthcare Access,Ward-8,Resolved,5.2,5,Request for health wellness seminar in community auditorium
+142,2024-02-29,Accessibility & Inclusion,Ward-5,Pending,,,Request for wheelchair-accessible picnic tables in public park
+143,2024-03-01,Education & Learning,Ward-15,Resolved,2.3,4,Request to expand adult digital literacy workshop enrollment
+144,2024-03-01,Accessibility & Inclusion,Ward-2,In Progress,,,Wheelchair access ramp cracked and broken at metro station entrance
+145,2024-03-01,Urban Mobility,Ward-15,Resolved,1.1,4,Request to install a new EV charging station at the public parking lot
+146,2024-03-01,Citizen Engagement,Ward-15,Resolved,0.9,5,Public budget proposal feedback form system error on website
+147,2024-03-01,Disaster Response,Ward-8,Pending,,,Backup generator at emergency shelter in need of diesel refueling
+148,2024-03-02,Public Safety,Ward-1,Resolved,1.5,3,Request for street safety mirrors at blind intersection
+149,2024-03-02,Energy & Utilities,Ward-11,Pending,,,Smart water meter reporting incorrect high consumption alerts
+150,2024-03-02,Urban Mobility,Ward-12,Pending,,,Pothole on bus transit lane causing severe vehicle slowing
+151,2024-03-02,Environmental Sustainability,Ward-8,Resolved,2.8,5,Lawn sprinkler system in Central Park running during heavy rain
+152,2024-03-02,Healthcare Access,Ward-10,Resolved,5.8,5,Request for new community health counselor at youth clinic
+153,2024-03-03,Community Support,Ward-1,Resolved,3.1,5,Public park bench request for senior gathering spot
+154,2024-03-03,Energy & Utilities,Ward-4,Escalated,,,Smart water meter reporting incorrect high consumption alerts
+155,2024-03-04,Healthcare Access,Ward-2,Pending,,,Request for hosting a community blood donation camp
+156,2024-03-05,Healthcare Access,Ward-5,Resolved,3.2,3,Wheelchair transport vehicle for hospital transit out of service
+157,2024-03-05,Disaster Response,Ward-9,Resolved,2.3,4,Emergency siren speaker static noise during monthly test
+158,2024-03-05,Education & Learning,Ward-6,In Progress,,,Request for community English-as-a-second-language (ESL) classes
+159,2024-03-05,Urban Mobility,Ward-9,Pending,,,Blocked bike lane reported on Maple Street due to construction vehicle
+160,2024-03-06,Energy & Utilities,Ward-10,Escalated,,,Exposed electrical wiring detected on street-utility box
+161,2024-03-06,Tourism & Local Economy,Ward-14,Resolved,5.0,5,Request for temporary farmers market street closure permit
+162,2024-03-07,Healthcare Access,Ward-15,In Progress,,,Long wait times reported at the District-4 wellness clinic
+163,2024-03-07,Healthcare Access,Ward-13,In Progress,,,Wheelchair transport vehicle for hospital transit out of service
+164,2024-03-07,Citizen Engagement,Ward-4,Resolved,6.0,5,Public budget proposal feedback form system error on website
+165,2024-03-08,Environmental Sustainability,Ward-14,Resolved,1.8,5,Request for public park biodiversity information signage
+166,2024-03-08,Education & Learning,Ward-2,Resolved,5.4,4,Inadequate study desks at neighborhood learning lab
+167,2024-03-08,Disaster Response,Ward-8,Resolved,5.5,4,Emergency communications radio antenna alignment check needed
+168,2024-03-08,Citizen Engagement,Ward-7,Pending,,,Town hall venue booking request for neighborhood zoning review
+169,2024-03-09,Public Safety,Ward-2,Resolved,4.6,4,Request for emergency evacuation drill schedule updates
+170,2024-03-09,Public Safety,Ward-9,Resolved,2.3,4,Emergency emergency call box at park trail malfunctioning
+171,2024-03-09,Disaster Response,Ward-10,Resolved,1.9,5,Backup generator at emergency shelter in need of diesel refueling
+172,2024-03-10,Community Support,Ward-1,Resolved,3.0,3,Request for establishing a neighborhood youth mentorship program
+173,2024-03-10,Energy & Utilities,Ward-11,Pending,,,Streetlight LED retrofitting request to save energy
+174,2024-03-10,Public Safety,Ward-9,Resolved,1.6,4,"Streetlights broken near the community park, creating dark zones"
+175,2024-03-11,Education & Learning,Ward-5,Resolved,5.1,5,Damaged playground equipment at local schoolyard public hours
+176,2024-03-11,Energy & Utilities,Ward-3,Pending,,,Request for residential energy auditing assistance
+177,2024-03-11,Public Safety,Ward-12,In Progress,,,Request to install security patrol check-points near neighborhood market
+178,2024-03-12,Citizen Engagement,Ward-10,Resolved,4.1,3,Neighborhood association meeting room ventilation issue
+179,2024-03-12,Accessibility & Inclusion,Ward-12,Escalated,,,Elevator out of service at municipal hall public records office
+180,2024-03-12,Public Safety,Ward-6,Resolved,4.7,4,Blocked fire hydrant reported on Oak Avenue
+181,2024-03-12,Environmental Sustainability,Ward-2,In Progress,,,Request for community tree canopy planting along sunny avenue
+182,2024-03-12,Citizen Engagement,Ward-6,Resolved,1.4,5,Town hall venue booking request for neighborhood zoning review
+183,2024-03-13,Citizen Engagement,Ward-9,Resolved,4.2,4,Neighborhood association meeting room ventilation issue
+184,2024-03-13,Disaster Response,Ward-7,Resolved,4.0,4,"Storm drain inlet blocked with debris, causing street flooding"
+185,2024-03-13,Disaster Response,Ward-1,In Progress,,,Request for community emergency response team (CERT) supplies
+186,2024-03-13,Energy & Utilities,Ward-9,Resolved,2.8,4,Public solar charging station output power drop
+187,2024-03-13,Energy & Utilities,Ward-15,Resolved,5.6,3,Power fluctuation reported in smart grid segment-B
+188,2024-03-14,Disaster Response,Ward-4,Resolved,2.6,5,Evacuation route directional signs faded or covered by foliage
+189,2024-03-14,Urban Mobility,Ward-1,Resolved,5.5,3,Request to install a new EV charging station at the public parking lot
+190,2024-03-14,Accessibility & Inclusion,Ward-12,Escalated,,,Request for sign-language interpreter at upcoming town council
+191,2024-03-15,Citizen Engagement,Ward-15,Pending,,,Request for mobile voting registration kiosk at local mall
+192,2024-03-15,Education & Learning,Ward-8,Resolved,5.5,4,Broken computer stations in public community learning center
+193,2024-03-15,Accessibility & Inclusion,Ward-2,In Progress,,,Request for sign-language interpreter at upcoming town council
+194,2024-03-15,Tourism & Local Economy,Ward-7,Resolved,2.7,3,Request for visitor shuttle route details brochure distribution
+195,2024-03-16,Accessibility & Inclusion,Ward-3,In Progress,,,Elevator out of service at municipal hall public records office
+196,2024-03-16,Citizen Engagement,Ward-11,Resolved,1.2,5,Citizen portal login failure during high-volume feedback hour
+197,2024-03-17,Citizen Engagement,Ward-6,Pending,,,Request to publish monthly local development project timeline
+198,2024-03-17,Disaster Response,Ward-3,Resolved,1.9,4,Emergency flood barriers require sandbag reinforcement near river
+199,2024-03-17,Accessibility & Inclusion,Ward-10,In Progress,,,Audible pedestrian crossing beacon silent at busy intersection
+200,2024-03-17,Accessibility & Inclusion,Ward-12,Pending,,,Request for sign-language interpreter at upcoming town council
+201,2024-03-18,Tourism & Local Economy,Ward-15,Escalated,,,Request for visitor shuttle route details brochure distribution
+202,2024-03-18,Accessibility & Inclusion,Ward-12,Resolved,15.0,2,Elevator out of service at municipal hall public records office
+203,2024-03-19,Accessibility & Inclusion,Ward-4,In Progress,,,Audible pedestrian crossing beacon silent at busy intersection
+204,2024-03-19,Citizen Engagement,Ward-9,Resolved,3.2,4,Citizen portal login failure during high-volume feedback hour
+205,2024-03-19,Community Support,Ward-15,Resolved,3.3,3,Homeless shelter capacity alert system integration request
+206,2024-03-19,Public Safety,Ward-5,Resolved,1.3,3,Suspicious dumping of materials near warehouse district
+207,2024-03-19,Accessibility & Inclusion,Ward-3,Pending,,,Elevator out of service at municipal hall public records office
+208,2024-03-20,Waste Management,Ward-10,Resolved,4.8,5,Request for hazardous household waste collection day event
+209,2024-03-21,Public Safety,Ward-14,Resolved,4.7,5,Request for street safety mirrors at blind intersection
+210,2024-03-21,Energy & Utilities,Ward-12,Resolved,7.7,1,Smart water meter reporting incorrect high consumption alerts
+211,2024-03-21,Citizen Engagement,Ward-2,In Progress,,,Request for community survey on neighborhood parking rules
+212,2024-03-21,Energy & Utilities,Ward-2,Resolved,3.2,4,Solar panel installation permit processing delay
+213,2024-03-22,Urban Mobility,Ward-12,Resolved,14.3,3,Request for pedestrian crossing signal duration extension near school
+214,2024-03-22,Citizen Engagement,Ward-6,Resolved,5.7,4,Town hall venue booking request for neighborhood zoning review
+215,2024-03-22,Healthcare Access,Ward-8,Resolved,3.4,5,Request for new community health counselor at youth clinic
+216,2024-03-23,Citizen Engagement,Ward-11,Escalated,,,Missing translation guides for public utility billing forms
+217,2024-03-23,Citizen Engagement,Ward-11,Resolved,3.5,5,Request to publish monthly local development project timeline
+218,2024-03-24,Energy & Utilities,Ward-15,Resolved,4.2,4,Public solar charging station output power drop
+219,2024-03-24,Disaster Response,Ward-4,Escalated,,,Emergency flood barriers require sandbag reinforcement near river
+220,2024-03-24,Waste Management,Ward-15,In Progress,,,Request for hazardous household waste collection day event
+221,2024-03-25,Public Safety,Ward-13,Resolved,0.5,3,Suspicious dumping of materials near warehouse district
+222,2024-03-25,Environmental Sustainability,Ward-15,Resolved,1.2,4,Request for community tree canopy planting along sunny avenue
+223,2024-03-27,Accessibility & Inclusion,Ward-12,In Progress,,,Tactile paving missing or damaged on crosswalk sidewalk ramp
+224,2024-03-27,Tourism & Local Economy,Ward-6,Resolved,2.2,3,Tourist information touchscreen kiosk frozen on main screen
+225,2024-03-27,Disaster Response,Ward-11,In Progress,,,Emergency siren speaker static noise during monthly test
+226,2024-03-27,Disaster Response,Ward-2,Resolved,0.9,5,Request for community emergency response team (CERT) supplies
+227,2024-03-27,Healthcare Access,Ward-14,Resolved,6.0,5,Request for mobile vaccine distribution unit at elderly care home
+228,2024-03-27,Community Support,Ward-14,Resolved,2.4,3,Homeless shelter capacity alert system integration request
+229,2024-03-27,Healthcare Access,Ward-5,Resolved,2.4,4,Request for hosting a community blood donation camp
+230,2024-03-28,Education & Learning,Ward-8,Resolved,1.8,4,Request for community English-as-a-second-language (ESL) classes
+231,2024-03-28,Accessibility & Inclusion,Ward-12,Pending,,,Disabled parking space lines faded and unclear near post office
+232,2024-03-28,Public Safety,Ward-11,Pending,,,Broken safety railing on pedestrian footbridge over main road
+233,2024-03-28,Environmental Sustainability,Ward-15,Pending,,,Pollen and dust monitoring station offline in Ward-5
+234,2024-03-28,Public Safety,Ward-4,In Progress,,,"Streetlights broken near the community park, creating dark zones"
+235,2024-03-28,Urban Mobility,Ward-12,Resolved,11.6,3,Request for shared micro-mobility (e-scooters) dock zone expansion
+236,2024-03-29,Healthcare Access,Ward-5,Resolved,5.3,5,Out of stock report for key community pharmacy vaccines
+237,2024-03-30,Disaster Response,Ward-8,Resolved,1.8,5,Emergency communications radio antenna alignment check needed
+238,2024-03-30,Citizen Engagement,Ward-13,In Progress,,,Public budget proposal feedback form system error on website
+239,2024-03-30,Community Support,Ward-9,Escalated,,,Request to coordinate cooling center hours during heatwave
+240,2024-03-30,Urban Mobility,Ward-3,Resolved,2.1,5,Public transit delay on Subway Line 4 due to signal issue
+241,2024-03-30,Waste Management,Ward-15,Resolved,3.4,5,Litter accumulation along walking trail near riverbed
+242,2024-03-30,Education & Learning,Ward-12,Escalated,,,Inadequate study desks at neighborhood learning lab
+243,2024-03-31,Community Support,Ward-8,Resolved,1.7,5,Public park bench request for senior gathering spot
+244,2024-04-01,Education & Learning,Ward-4,In Progress,,,Inadequate study desks at neighborhood learning lab
+245,2024-04-01,Public Safety,Ward-7,Resolved,1.5,4,Emergency emergency call box at park trail malfunctioning
+246,2024-04-01,Community Support,Ward-7,Pending,,,Request for volunteer sign-up list for neighborhood cleanup
+247,2024-04-01,Healthcare Access,Ward-7,Pending,,,Request for new community health counselor at youth clinic
+248,2024-04-01,Public Safety,Ward-14,Resolved,4.6,5,Blocked fire hydrant reported on Oak Avenue
+249,2024-04-01,Public Safety,Ward-12,Resolved,14.2,2,Emergency emergency call box at park trail malfunctioning
+250,2024-04-01,Citizen Engagement,Ward-5,Pending,,,Request for mobile voting registration kiosk at local mall
+251,2024-04-02,Environmental Sustainability,Ward-3,In Progress,,,Air quality sensor indicating unusually high PM2.5 levels
+252,2024-04-02,Education & Learning,Ward-15,Resolved,4.7,5,School zone speed display sign not working on High Street
+253,2024-04-02,Energy & Utilities,Ward-10,Resolved,4.0,3,Public solar charging station output power drop
+254,2024-04-02,Disaster Response,Ward-4,Resolved,3.2,4,Request for community emergency response team (CERT) supplies
+255,2024-04-03,Education & Learning,Ward-15,Resolved,0.6,3,Inadequate study desks at neighborhood learning lab
+256,2024-04-03,Tourism & Local Economy,Ward-3,Resolved,2.6,3,Public restroom at tourist plaza closed during festival weekend
+257,2024-04-03,Public Safety,Ward-9,Resolved,1.3,4,Request for emergency evacuation drill schedule updates
+258,2024-04-04,Urban Mobility,Ward-11,Resolved,5.8,3,Blocked bike lane reported on Maple Street due to construction vehicle
+259,2024-04-05,Energy & Utilities,Ward-12,Escalated,,,Smart water meter reporting incorrect high consumption alerts
+260,2024-04-05,Community Support,Ward-11,Pending,,,Donation dropbox overflowing at social services office
+261,2024-04-05,Urban Mobility,Ward-9,Resolved,5.4,4,Blocked bike lane reported on Maple Street due to construction vehicle
+262,2024-04-06,Disaster Response,Ward-11,Pending,,,Evacuation route directional signs faded or covered by foliage
+263,2024-04-07,Accessibility & Inclusion,Ward-12,Escalated,,,Wheelchair access ramp cracked and broken at metro station entrance
+264,2024-04-07,Disaster Response,Ward-8,In Progress,,,Request for community emergency response team (CERT) supplies
+265,2024-04-07,Disaster Response,Ward-9,Resolved,3.1,5,Backup generator at emergency shelter in need of diesel refueling
+266,2024-04-07,Energy & Utilities,Ward-4,In Progress,,,Power fluctuation reported in smart grid segment-B
+267,2024-04-08,Citizen Engagement,Ward-5,Resolved,3.6,5,Missing translation guides for public utility billing forms
+268,2024-04-08,Public Safety,Ward-10,In Progress,,,Broken safety railing on pedestrian footbridge over main road
+269,2024-04-08,Public Safety,Ward-13,Resolved,2.1,4,Request for street safety mirrors at blind intersection
+270,2024-04-09,Accessibility & Inclusion,Ward-7,Pending,,,Disabled parking space lines faded and unclear near post office
+271,2024-04-09,Urban Mobility,Ward-1,Resolved,3.9,4,Request for shared micro-mobility (e-scooters) dock zone expansion
+272,2024-04-10,Urban Mobility,Ward-15,Pending,,,Traffic congestion at main intersection blocking bus lanes during rush hour
+273,2024-04-10,Education & Learning,Ward-5,Escalated,,,School zone speed display sign not working on High Street
+274,2024-04-10,Citizen Engagement,Ward-4,Resolved,4.6,5,Citizen portal login failure during high-volume feedback hour
+275,2024-04-11,Community Support,Ward-1,Resolved,1.9,5,Request for establishing a neighborhood youth mentorship program
+276,2024-04-11,Waste Management,Ward-14,Resolved,1.0,3,Litter accumulation along walking trail near riverbed
+277,2024-04-12,Accessibility & Inclusion,Ward-12,Resolved,13.6,1,Request for wheelchair-accessible picnic tables in public park
+278,2024-04-12,Citizen Engagement,Ward-12,Resolved,4.3,2,Request for community survey on neighborhood parking rules
+279,2024-04-12,Public Safety,Ward-13,Resolved,3.4,4,Request for emergency evacuation drill schedule updates
+280,2024-04-12,Environmental Sustainability,Ward-6,Resolved,2.3,5,Request for community tree canopy planting along sunny avenue
+281,2024-04-12,Healthcare Access,Ward-2,Resolved,2.6,3,Request for new community health counselor at youth clinic
+282,2024-04-13,Accessibility & Inclusion,Ward-15,Pending,,,Wheelchair access ramp cracked and broken at metro station entrance
+283,2024-04-13,Environmental Sustainability,Ward-5,Resolved,0.8,5,Pollen and dust monitoring station offline in Ward-5
+284,2024-04-13,Waste Management,Ward-8,Resolved,3.7,3,Smart trash bin overflow reported on 5th Avenue shopping street
+285,2024-04-13,Urban Mobility,Ward-13,In Progress,,,Request to install a new EV charging station at the public parking lot
+286,2024-04-14,Public Safety,Ward-2,Resolved,2.4,4,Emergency emergency call box at park trail malfunctioning
+287,2024-04-14,Public Safety,Ward-6,In Progress,,,Blocked fire hydrant reported on Oak Avenue
+288,2024-04-14,Disaster Response,Ward-9,Resolved,3.3,5,"Storm drain inlet blocked with debris, causing street flooding"
+289,2024-04-14,Environmental Sustainability,Ward-8,Resolved,0.5,3,Request for local community garden water hookup permit
+290,2024-04-14,Community Support,Ward-2,Resolved,1.6,4,Request for establishing a neighborhood youth mentorship program
+291,2024-04-14,Accessibility & Inclusion,Ward-3,Pending,,,Wheelchair access ramp cracked and broken at metro station entrance
+292,2024-04-14,Community Support,Ward-5,Escalated,,,Request for establishing a neighborhood youth mentorship program
+293,2024-04-15,Energy & Utilities,Ward-8,Resolved,0.5,5,Smart water meter reporting incorrect high consumption alerts
+294,2024-04-16,Environmental Sustainability,Ward-8,In Progress,,,Lawn sprinkler system in Central Park running during heavy rain
+295,2024-04-16,Healthcare Access,Ward-9,Resolved,2.4,3,Request for mobile vaccine distribution unit at elderly care home
+296,2024-04-17,Waste Management,Ward-14,Pending,,,Electronics recycling bin full at community center
+297,2024-04-17,Accessibility & Inclusion,Ward-3,Resolved,3.3,4,Disabled parking space lines faded and unclear near post office
+298,2024-04-18,Environmental Sustainability,Ward-5,Pending,,,Request for local community garden water hookup permit
+299,2024-04-18,Waste Management,Ward-1,Resolved,5.1,5,Illegal dumping of construction materials in empty lot
+300,2024-04-18,Energy & Utilities,Ward-1,Resolved,0.6,5,Power fluctuation reported in smart grid segment-B
+301,2024-04-19,Energy & Utilities,Ward-3,In Progress,,,Streetlight LED retrofitting request to save energy
+302,2024-04-19,Healthcare Access,Ward-4,Resolved,3.6,5,Request for health wellness seminar in community auditorium
+303,2024-04-19,Healthcare Access,Ward-7,Resolved,3.3,4,Defibrillator unit (AED) missing or out-of-order in library lobby
+304,2024-04-19,Healthcare Access,Ward-5,Resolved,1.9,4,Out of stock report for key community pharmacy vaccines
+305,2024-04-20,Citizen Engagement,Ward-2,In Progress,,,Citizen portal login failure during high-volume feedback hour
+306,2024-04-20,Tourism & Local Economy,Ward-1,Pending,,,Request for local merchant outdoor dining permit approval
+307,2024-04-21,Disaster Response,Ward-13,Resolved,3.8,4,Emergency communications radio antenna alignment check needed
+308,2024-04-22,Healthcare Access,Ward-13,Pending,,,Request for mobile vaccine distribution unit at elderly care home
+309,2024-04-22,Citizen Engagement,Ward-3,Resolved,4.6,5,Neighborhood association meeting room ventilation issue
+310,2024-04-23,Disaster Response,Ward-8,Resolved,3.3,5,Landslide risk fence damaged along hillside road after rain
+311,2024-04-24,Urban Mobility,Ward-12,Resolved,5.1,3,Request for pedestrian crossing signal duration extension near school
+312,2024-04-24,Urban Mobility,Ward-3,Resolved,5.2,4,Blocked bike lane reported on Maple Street due to construction vehicle
+313,2024-04-24,Public Safety,Ward-12,Pending,,,Blocked fire hydrant reported on Oak Avenue
+314,2024-04-25,Urban Mobility,Ward-15,In Progress,,,Broken ticket vending machine at Central Station metro entrance
+315,2024-04-25,Education & Learning,Ward-6,Resolved,4.9,4,Request for community English-as-a-second-language (ESL) classes
+316,2024-04-26,Citizen Engagement,Ward-11,In Progress,,,Public budget proposal feedback form system error on website
+317,2024-04-26,Community Support,Ward-8,Resolved,2.5,4,Homeless shelter capacity alert system integration request
+318,2024-04-26,Citizen Engagement,Ward-8,Resolved,1.4,5,Citizen portal login failure during high-volume feedback hour
+319,2024-04-27,Healthcare Access,Ward-2,Resolved,5.6,4,Request for new community health counselor at youth clinic
+320,2024-04-27,Tourism & Local Economy,Ward-7,Resolved,1.8,4,Request for temporary farmers market street closure permit
+321,2024-04-27,Healthcare Access,Ward-14,Pending,,,Long wait times reported at the District-4 wellness clinic
+322,2024-04-28,Community Support,Ward-6,Resolved,3.0,4,Request for establishing a neighborhood youth mentorship program
+323,2024-04-28,Citizen Engagement,Ward-5,Pending,,,Town hall venue booking request for neighborhood zoning review
+324,2024-04-28,Citizen Engagement,Ward-4,Resolved,4.6,5,Neighborhood association meeting room ventilation issue
+325,2024-04-29,Waste Management,Ward-3,Resolved,5.9,4,Smart trash bin overflow reported on 5th Avenue shopping street
+326,2024-04-30,Urban Mobility,Ward-5,Resolved,1.9,5,Pothole on bus transit lane causing severe vehicle slowing
+327,2024-04-30,Community Support,Ward-13,Pending,,,Senior citizen lunch program delivery van flat tire
+328,2024-04-30,Healthcare Access,Ward-1,Resolved,4.9,3,Request for mobile vaccine distribution unit at elderly care home
+329,2024-05-01,Accessibility & Inclusion,Ward-13,Pending,,,Public website accessibility scanner reporting contrast errors
+330,2024-05-01,Healthcare Access,Ward-7,Resolved,5.9,4,Request for hosting a community blood donation camp
+331,2024-05-01,Tourism & Local Economy,Ward-7,In Progress,,,Request for temporary farmers market street closure permit
+332,2024-05-02,Waste Management,Ward-14,Resolved,3.7,3,Smart trash bin overflow reported on 5th Avenue shopping street
+333,2024-05-03,Accessibility & Inclusion,Ward-2,Resolved,1.2,5,Request for sign-language interpreter at upcoming town council
+334,2024-05-03,Accessibility & Inclusion,Ward-6,Pending,,,Elevator out of service at municipal hall public records office
+335,2024-05-03,Tourism & Local Economy,Ward-1,Resolved,1.6,5,Tourist information touchscreen kiosk frozen on main screen
+336,2024-05-03,Urban Mobility,Ward-12,Pending,,,Blocked bike lane reported on Maple Street due to construction vehicle
+337,2024-05-03,Education & Learning,Ward-2,Resolved,1.5,4,Broken computer stations in public community learning center
+338,2024-05-04,Energy & Utilities,Ward-10,In Progress,,,Public solar charging station output power drop
+339,2024-05-05,Environmental Sustainability,Ward-11,In Progress,,,Uncontrolled runoff from construction site washing into local creek
+340,2024-05-06,Citizen Engagement,Ward-11,Resolved,3.3,5,Citizen portal login failure during high-volume feedback hour
+341,2024-05-06,Waste Management,Ward-4,In Progress,,,Request for public compost collection bin near market area
+342,2024-05-07,Accessibility & Inclusion,Ward-9,Resolved,5.9,5,Request for sign-language interpreter at upcoming town council
+343,2024-05-08,Public Safety,Ward-10,Resolved,4.9,4,Suspicious dumping of materials near warehouse district
+344,2024-05-09,Tourism & Local Economy,Ward-2,In Progress,,,Request for visitor shuttle route details brochure distribution
+345,2024-05-09,Accessibility & Inclusion,Ward-14,In Progress,,,Disabled parking space lines faded and unclear near post office
+346,2024-05-09,Accessibility & Inclusion,Ward-12,Pending,,,Request for sign-language interpreter at upcoming town council
+347,2024-05-09,Accessibility & Inclusion,Ward-12,Resolved,9.2,3,Request for wheelchair-accessible picnic tables in public park
+348,2024-05-09,Accessibility & Inclusion,Ward-12,Resolved,13.4,2,Elevator out of service at municipal hall public records office
+349,2024-05-10,Environmental Sustainability,Ward-9,Escalated,,,Air quality sensor indicating unusually high PM2.5 levels
+350,2024-05-11,Tourism & Local Economy,Ward-9,Resolved,3.4,5,Request for visitor shuttle route details brochure distribution
+351,2024-05-11,Public Safety,Ward-11,Pending,,,Emergency emergency call box at park trail malfunctioning
+352,2024-05-11,Environmental Sustainability,Ward-11,In Progress,,,Air quality sensor indicating unusually high PM2.5 levels
+353,2024-05-11,Disaster Response,Ward-2,Resolved,5.2,3,"Storm drain inlet blocked with debris, causing street flooding"
+354,2024-05-12,Disaster Response,Ward-8,Resolved,4.4,4,Emergency siren speaker static noise during monthly test
+355,2024-05-12,Disaster Response,Ward-11,Resolved,4.9,5,Landslide risk fence damaged along hillside road after rain
+356,2024-05-12,Education & Learning,Ward-13,Pending,,,Public library request for extended study hours during exam week
+357,2024-05-13,Accessibility & Inclusion,Ward-9,Resolved,4.2,4,Wheelchair access ramp cracked and broken at metro station entrance
+358,2024-05-13,Citizen Engagement,Ward-2,In Progress,,,Citizen portal login failure during high-volume feedback hour
+359,2024-05-13,Healthcare Access,Ward-9,Resolved,2.7,4,Request for health wellness seminar in community auditorium
+360,2024-05-13,Energy & Utilities,Ward-15,Resolved,1.5,4,Water supply pressure drop reported in residential block
+361,2024-05-13,Urban Mobility,Ward-15,Resolved,4.9,4,Request to install a new EV charging station at the public parking lot
+362,2024-05-14,Disaster Response,Ward-8,Resolved,4.3,5,Emergency communications radio antenna alignment check needed
+363,2024-05-15,Education & Learning,Ward-12,Resolved,6.7,3,School zone speed display sign not working on High Street
+364,2024-05-15,Disaster Response,Ward-8,Resolved,4.3,5,"Storm drain inlet blocked with debris, causing street flooding"
+365,2024-05-15,Community Support,Ward-14,Resolved,2.8,4,Community food pantry inventory running low on staples
+366,2024-05-15,Disaster Response,Ward-8,Resolved,4.6,5,Request for community emergency response team (CERT) supplies
+367,2024-05-15,Citizen Engagement,Ward-7,Resolved,4.0,4,Missing translation guides for public utility billing forms
+368,2024-05-15,Healthcare Access,Ward-13,Resolved,3.0,5,Request for health wellness seminar in community auditorium
+369,2024-05-16,Tourism & Local Economy,Ward-2,Resolved,3.5,4,Local business directory database offline on municipal site
+370,2024-05-16,Tourism & Local Economy,Ward-10,Resolved,5.5,5,Request for local merchant outdoor dining permit approval
+371,2024-05-16,Waste Management,Ward-11,Pending,,,Illegal dumping of construction materials in empty lot
+372,2024-05-17,Environmental Sustainability,Ward-12,Pending,,,Request for community tree canopy planting along sunny avenue
+373,2024-05-17,Waste Management,Ward-6,Pending,,,Litter accumulation along walking trail near riverbed
+374,2024-05-18,Citizen Engagement,Ward-1,Resolved,2.3,4,Request for community survey on neighborhood parking rules
+375,2024-05-18,Energy & Utilities,Ward-6,Pending,,,Request for residential energy auditing assistance
+376,2024-05-18,Accessibility & Inclusion,Ward-12,Escalated,,,Wheelchair access ramp cracked and broken at metro station entrance
+377,2024-05-18,Energy & Utilities,Ward-6,Resolved,1.5,4,Exposed electrical wiring detected on street-utility box
+378,2024-05-19,Environmental Sustainability,Ward-12,Resolved,7.5,2,Invasive weed growth reported in river conservation zone
+379,2024-05-19,Disaster Response,Ward-8,Resolved,3.1,4,Emergency siren speaker static noise during monthly test
+380,2024-05-19,Waste Management,Ward-8,Resolved,4.3,4,Missed residential garbage pickup route in northern sector
+381,2024-05-19,Urban Mobility,Ward-12,Resolved,10.3,1,Broken ticket vending machine at Central Station metro entrance
+382,2024-05-19,Accessibility & Inclusion,Ward-12,Pending,,,Request for wheelchair-accessible picnic tables in public park
+383,2024-05-20,Tourism & Local Economy,Ward-15,Pending,,,Historical monument plaque graffiti reported near city center
+384,2024-05-20,Community Support,Ward-13,Resolved,3.0,5,Public park bench request for senior gathering spot
+385,2024-05-20,Urban Mobility,Ward-15,In Progress,,,Request to install a new EV charging station at the public parking lot
+386,2024-05-20,Energy & Utilities,Ward-11,Escalated,,,Water supply pressure drop reported in residential block
+387,2024-05-20,Citizen Engagement,Ward-5,In Progress,,,Citizen portal login failure during high-volume feedback hour
+388,2024-05-22,Community Support,Ward-8,Pending,,,Donation dropbox overflowing at social services office
+389,2024-05-22,Education & Learning,Ward-1,Resolved,3.6,4,Inadequate study desks at neighborhood learning lab
+390,2024-05-22,Healthcare Access,Ward-10,Pending,,,Defibrillator unit (AED) missing or out-of-order in library lobby
+391,2024-05-23,Community Support,Ward-9,Pending,,,Homeless shelter capacity alert system integration request
+392,2024-05-23,Public Safety,Ward-6,Escalated,,,Emergency emergency call box at park trail malfunctioning
+393,2024-05-23,Public Safety,Ward-1,In Progress,,,"Streetlights broken near the community park, creating dark zones"
+394,2024-05-23,Education & Learning,Ward-10,Pending,,,Request to expand adult digital literacy workshop enrollment
+395,2024-05-23,Community Support,Ward-9,Pending,,,Request to coordinate cooling center hours during heatwave
+396,2024-05-24,Education & Learning,Ward-14,In Progress,,,Request for community English-as-a-second-language (ESL) classes
+397,2024-05-24,Accessibility & Inclusion,Ward-3,Resolved,2.8,4,Public website accessibility scanner reporting contrast errors
+398,2024-05-24,Community Support,Ward-7,Resolved,4.1,3,Community food pantry inventory running low on staples
+399,2024-05-25,Public Safety,Ward-3,Pending,,,"Streetlights broken near the community park, creating dark zones"
+400,2024-05-26,Public Safety,Ward-10,Pending,,,"Streetlights broken near the community park, creating dark zones"
+401,2024-05-26,Accessibility & Inclusion,Ward-12,In Progress,,,Wheelchair access ramp cracked and broken at metro station entrance
+402,2024-05-27,Waste Management,Ward-12,Escalated,,,Broken lid on public recycling receptacle attracting pests
+403,2024-05-27,Citizen Engagement,Ward-9,Resolved,2.8,4,Town hall venue booking request for neighborhood zoning review
+404,2024-05-27,Community Support,Ward-15,Resolved,1.4,4,Request to coordinate cooling center hours during heatwave
+405,2024-05-28,Tourism & Local Economy,Ward-6,Resolved,3.4,5,Tourist information touchscreen kiosk frozen on main screen
+406,2024-05-28,Education & Learning,Ward-3,Resolved,1.3,5,Inadequate study desks at neighborhood learning lab
+407,2024-05-28,Environmental Sustainability,Ward-8,Resolved,2.1,5,Pollen and dust monitoring station offline in Ward-5
+408,2024-05-29,Environmental Sustainability,Ward-8,Pending,,,Air quality sensor indicating unusually high PM2.5 levels
+409,2024-05-29,Urban Mobility,Ward-10,Resolved,2.8,3,Request for pedestrian crossing signal duration extension near school
+410,2024-05-29,Community Support,Ward-6,Resolved,4.7,4,Donation dropbox overflowing at social services office
+411,2024-05-29,Community Support,Ward-8,In Progress,,,Request for establishing a neighborhood youth mentorship program
+412,2024-05-30,Tourism & Local Economy,Ward-8,Resolved,2.6,4,Tourist information touchscreen kiosk frozen on main screen
+413,2024-05-30,Community Support,Ward-8,Pending,,,Request to coordinate cooling center hours during heatwave
+414,2024-05-31,Environmental Sustainability,Ward-13,Resolved,3.0,3,Air quality sensor indicating unusually high PM2.5 levels
+415,2024-05-31,Energy & Utilities,Ward-11,In Progress,,,Exposed electrical wiring detected on street-utility box
+416,2024-06-01,Accessibility & Inclusion,Ward-10,Resolved,2.9,3,Wheelchair access ramp cracked and broken at metro station entrance
+417,2024-06-01,Waste Management,Ward-4,In Progress,,,Request for hazardous household waste collection day event
+418,2024-06-01,Tourism & Local Economy,Ward-15,Resolved,2.6,3,Request for local merchant outdoor dining permit approval
+419,2024-06-01,Disaster Response,Ward-1,Resolved,3.1,5,Emergency flood barriers require sandbag reinforcement near river
+420,2024-06-02,Healthcare Access,Ward-3,Pending,,,Request for mobile vaccine distribution unit at elderly care home
+421,2024-06-03,Waste Management,Ward-8,Resolved,2.8,5,Smart trash bin overflow reported on 5th Avenue shopping street
+422,2024-06-03,Tourism & Local Economy,Ward-6,In Progress,,,Request for visitor shuttle route details brochure distribution
+423,2024-06-03,Accessibility & Inclusion,Ward-12,Resolved,6.5,1,Request for wheelchair-accessible picnic tables in public park
+424,2024-06-04,Healthcare Access,Ward-2,Escalated,,,Request for new community health counselor at youth clinic
+425,2024-06-05,Tourism & Local Economy,Ward-3,Escalated,,,Historical monument plaque graffiti reported near city center
+426,2024-06-05,Environmental Sustainability,Ward-9,In Progress,,,Request for community tree canopy planting along sunny avenue
+427,2024-06-05,Disaster Response,Ward-7,Resolved,2.2,5,Backup generator at emergency shelter in need of diesel refueling
+428,2024-06-06,Community Support,Ward-6,Resolved,1.0,5,Request to coordinate cooling center hours during heatwave
+429,2024-06-06,Education & Learning,Ward-15,Resolved,5.3,4,Damaged playground equipment at local schoolyard public hours
+430,2024-06-06,Environmental Sustainability,Ward-8,Resolved,0.6,5,Lawn sprinkler system in Central Park running during heavy rain
+431,2024-06-06,Healthcare Access,Ward-2,Resolved,2.2,3,Out of stock report for key community pharmacy vaccines
+432,2024-06-06,Public Safety,Ward-8,In Progress,,,Request to install security patrol check-points near neighborhood market
+433,2024-06-07,Waste Management,Ward-4,Resolved,1.0,5,Request for public compost collection bin near market area
+434,2024-06-07,Accessibility & Inclusion,Ward-13,In Progress,,,Elevator out of service at municipal hall public records office
+435,2024-06-08,Accessibility & Inclusion,Ward-11,Pending,,,Disabled parking space lines faded and unclear near post office
+436,2024-06-09,Urban Mobility,Ward-4,Resolved,3.5,5,Public transit delay on Subway Line 4 due to signal issue
+437,2024-06-09,Accessibility & Inclusion,Ward-14,Resolved,4.6,4,Request for wheelchair-accessible picnic tables in public park
+438,2024-06-09,Accessibility & Inclusion,Ward-8,Resolved,2.6,5,Wheelchair access ramp cracked and broken at metro station entrance
+439,2024-06-09,Accessibility & Inclusion,Ward-2,Pending,,,Disabled parking space lines faded and unclear near post office
+440,2024-06-10,Education & Learning,Ward-14,Resolved,2.8,5,School zone speed display sign not working on High Street
+441,2024-06-10,Environmental Sustainability,Ward-2,Pending,,,Request for local community garden water hookup permit
+442,2024-06-11,Public Safety,Ward-12,Pending,,,Request to install security patrol check-points near neighborhood market
+443,2024-06-11,Citizen Engagement,Ward-3,Pending,,,Public budget proposal feedback form system error on website
+444,2024-06-11,Citizen Engagement,Ward-2,Resolved,5.0,4,Request for mobile voting registration kiosk at local mall
+445,2024-06-12,Community Support,Ward-6,Resolved,1.7,5,Request to coordinate cooling center hours during heatwave
+446,2024-06-12,Waste Management,Ward-4,Pending,,,Broken lid on public recycling receptacle attracting pests
+447,2024-06-12,Urban Mobility,Ward-11,Resolved,2.4,4,Broken ticket vending machine at Central Station metro entrance
+448,2024-06-13,Waste Management,Ward-12,Pending,,,Request for hazardous household waste collection day event
+449,2024-06-13,Disaster Response,Ward-8,Resolved,5.7,3,Request for community emergency response team (CERT) supplies
+450,2024-06-13,Public Safety,Ward-8,Resolved,1.9,4,Suspicious dumping of materials near warehouse district
+451,2024-06-14,Urban Mobility,Ward-11,Pending,,,Public transit delay on Subway Line 4 due to signal issue
+452,2024-06-15,Energy & Utilities,Ward-10,Resolved,5.1,4,Smart water meter reporting incorrect high consumption alerts
+453,2024-06-16,Community Support,Ward-2,Resolved,3.0,4,Homeless shelter capacity alert system integration request
+454,2024-06-16,Energy & Utilities,Ward-2,In Progress,,,Request for residential energy auditing assistance
+455,2024-06-17,Energy & Utilities,Ward-7,Resolved,4.8,4,Power fluctuation reported in smart grid segment-B
+456,2024-06-17,Energy & Utilities,Ward-4,Resolved,5.9,4,Power fluctuation reported in smart grid segment-B
+457,2024-06-17,Citizen Engagement,Ward-14,Pending,,,Request for community survey on neighborhood parking rules
+458,2024-06-17,Community Support,Ward-4,Resolved,3.8,4,Senior citizen lunch program delivery van flat tire
+459,2024-06-18,Community Support,Ward-1,Resolved,4.2,4,Donation dropbox overflowing at social services office
+460,2024-06-18,Urban Mobility,Ward-12,Pending,,,Broken ticket vending machine at Central Station metro entrance
+461,2024-06-19,Tourism & Local Economy,Ward-10,Escalated,,,Request for local merchant outdoor dining permit approval
+462,2024-06-19,Disaster Response,Ward-7,Resolved,4.0,5,Request for community emergency response team (CERT) supplies
+463,2024-06-19,Public Safety,Ward-2,Resolved,2.0,4,Request to install security patrol check-points near neighborhood market
+464,2024-06-20,Public Safety,Ward-5,In Progress,,,"Streetlights broken near the community park, creating dark zones"
+465,2024-06-20,Tourism & Local Economy,Ward-7,Pending,,,Local business directory database offline on municipal site
+466,2024-06-20,Accessibility & Inclusion,Ward-14,In Progress,,,Disabled parking space lines faded and unclear near post office
+467,2024-06-22,Healthcare Access,Ward-3,In Progress,,,Request for health wellness seminar in community auditorium
+468,2024-06-22,Tourism & Local Economy,Ward-6,Resolved,0.5,3,Request for local merchant outdoor dining permit approval
+469,2024-06-22,Disaster Response,Ward-5,In Progress,,,Emergency flood barriers require sandbag reinforcement near river
+470,2024-06-23,Urban Mobility,Ward-14,In Progress,,,Traffic congestion at main intersection blocking bus lanes during rush hour
+471,2024-06-23,Urban Mobility,Ward-12,Pending,,,Request for pedestrian crossing signal duration extension near school
+472,2024-06-23,Disaster Response,Ward-2,Resolved,3.8,5,Emergency siren speaker static noise during monthly test
+473,2024-06-23,Disaster Response,Ward-8,In Progress,,,"Storm drain inlet blocked with debris, causing street flooding"
+474,2024-06-23,Disaster Response,Ward-8,Resolved,4.8,5,Emergency siren speaker static noise during monthly test
+475,2024-06-24,Public Safety,Ward-14,Resolved,4.8,4,Request for street safety mirrors at blind intersection
+476,2024-06-25,Tourism & Local Economy,Ward-15,Pending,,,Fallen tourism direction signage on downtown walking loop
+477,2024-06-25,Citizen Engagement,Ward-1,Resolved,0.6,4,Public budget proposal feedback form system error on website
+478,2024-06-25,Waste Management,Ward-15,Resolved,2.0,5,Electronics recycling bin full at community center
+479,2024-06-25,Tourism & Local Economy,Ward-13,Pending,,,Public restroom at tourist plaza closed during festival weekend
+480,2024-06-26,Accessibility & Inclusion,Ward-3,Resolved,5.1,5,Tactile paving missing or damaged on crosswalk sidewalk ramp
+481,2024-06-26,Healthcare Access,Ward-10,Resolved,4.6,4,Out of stock report for key community pharmacy vaccines
+482,2024-06-26,Healthcare Access,Ward-13,Resolved,0.7,3,Out of stock report for key community pharmacy vaccines
+483,2024-06-27,Disaster Response,Ward-14,Resolved,2.1,4,Request for community emergency response team (CERT) supplies
+484,2024-06-27,Urban Mobility,Ward-9,Pending,,,Broken ticket vending machine at Central Station metro entrance
+485,2024-06-27,Citizen Engagement,Ward-12,Pending,,,Public budget proposal feedback form system error on website
+486,2024-06-27,Waste Management,Ward-3,Resolved,1.5,4,Electronics recycling bin full at community center
+487,2024-06-28,Tourism & Local Economy,Ward-9,Resolved,5.8,5,Public restroom at tourist plaza closed during festival weekend
+488,2024-06-28,Public Safety,Ward-12,Resolved,4.1,2,"Streetlights broken near the community park, creating dark zones"
+489,2024-06-28,Public Safety,Ward-12,Resolved,6.9,3,Suspicious dumping of materials near warehouse district
+490,2024-06-28,Energy & Utilities,Ward-3,In Progress,,,Streetlight LED retrofitting request to save energy
+491,2024-06-29,Energy & Utilities,Ward-3,Escalated,,,Request for residential energy auditing assistance
+492,2024-06-29,Healthcare Access,Ward-8,Resolved,0.9,4,Long wait times reported at the District-4 wellness clinic
+493,2024-06-29,Waste Management,Ward-12,Resolved,9.4,3,Illegal dumping of construction materials in empty lot
+494,2024-06-30,Energy & Utilities,Ward-3,Pending,,,Power fluctuation reported in smart grid segment-B
+495,2024-06-30,Disaster Response,Ward-11,In Progress,,,Landslide risk fence damaged along hillside road after rain
+496,2024-06-30,Citizen Engagement,Ward-15,Resolved,4.7,4,Missing translation guides for public utility billing forms
+497,2024-07-01,Accessibility & Inclusion,Ward-13,Resolved,3.1,4,Disabled parking space lines faded and unclear near post office
+498,2024-07-02,Accessibility & Inclusion,Ward-13,Pending,,,Public website accessibility scanner reporting contrast errors
+499,2024-07-02,Citizen Engagement,Ward-5,Escalated,,,Request for mobile voting registration kiosk at local mall
+500,2024-07-03,Healthcare Access,Ward-2,Pending,,,Request for mobile vaccine distribution unit at elderly care home
+501,2024-07-03,Healthcare Access,Ward-10,In Progress,,,Request for new community health counselor at youth clinic
+502,2024-07-04,Environmental Sustainability,Ward-12,Resolved,12.9,1,Request for community tree canopy planting along sunny avenue
+503,2024-07-04,Waste Management,Ward-8,Resolved,1.9,5,Request for hazardous household waste collection day event
+504,2024-07-05,Healthcare Access,Ward-9,In Progress,,,Wheelchair transport vehicle for hospital transit out of service
+505,2024-07-05,Disaster Response,Ward-8,Pending,,,Request for community emergency response team (CERT) supplies
+506,2024-07-06,Public Safety,Ward-7,Escalated,,,Emergency emergency call box at park trail malfunctioning
+507,2024-07-06,Community Support,Ward-8,Pending,,,Senior citizen lunch program delivery van flat tire
+508,2024-07-07,Waste Management,Ward-12,Resolved,7.5,2,Illegal dumping of construction materials in empty lot
+509,2024-07-08,Tourism & Local Economy,Ward-1,Resolved,5.2,5,Local business directory database offline on municipal site
+510,2024-07-08,Energy & Utilities,Ward-7,Resolved,3.5,5,Power fluctuation reported in smart grid segment-B
+511,2024-07-10,Healthcare Access,Ward-7,Resolved,2.0,4,Request for hosting a community blood donation camp
+512,2024-07-10,Healthcare Access,Ward-10,Pending,,,Defibrillator unit (AED) missing or out-of-order in library lobby
+513,2024-07-10,Accessibility & Inclusion,Ward-12,Pending,,,Request for sign-language interpreter at upcoming town council
+514,2024-07-10,Accessibility & Inclusion,Ward-8,Resolved,5.1,5,Disabled parking space lines faded and unclear near post office
+515,2024-07-10,Disaster Response,Ward-13,Resolved,5.2,5,Emergency siren speaker static noise during monthly test
+516,2024-07-11,Healthcare Access,Ward-15,Resolved,5.2,5,Out of stock report for key community pharmacy vaccines
+517,2024-07-11,Waste Management,Ward-3,Resolved,3.4,3,Smart trash bin overflow reported on 5th Avenue shopping street
+518,2024-07-11,Urban Mobility,Ward-3,Pending,,,Blocked bike lane reported on Maple Street due to construction vehicle
+519,2024-07-11,Community Support,Ward-10,Resolved,5.2,5,Homeless shelter capacity alert system integration request
+520,2024-07-13,Waste Management,Ward-11,Resolved,4.8,5,Electronics recycling bin full at community center
+521,2024-07-13,Education & Learning,Ward-12,Resolved,10.6,3,Request for community English-as-a-second-language (ESL) classes
+522,2024-07-14,Environmental Sustainability,Ward-11,Pending,,,Request for public park biodiversity information signage
+523,2024-07-15,Environmental Sustainability,Ward-15,Pending,,,Request for public park biodiversity information signage
+524,2024-07-16,Community Support,Ward-10,Pending,,,Public park bench request for senior gathering spot
+525,2024-07-17,Environmental Sustainability,Ward-8,Pending,,,Uncontrolled runoff from construction site washing into local creek
+526,2024-07-18,Community Support,Ward-8,Resolved,1.3,5,Request to coordinate cooling center hours during heatwave
+527,2024-07-18,Citizen Engagement,Ward-10,Resolved,1.5,4,Request for mobile voting registration kiosk at local mall
+528,2024-07-18,Disaster Response,Ward-13,Resolved,0.6,4,"Storm drain inlet blocked with debris, causing street flooding"
+529,2024-07-19,Community Support,Ward-3,Resolved,2.8,4,Senior citizen lunch program delivery van flat tire
+530,2024-07-19,Education & Learning,Ward-5,Resolved,5.5,4,Damaged playground equipment at local schoolyard public hours
+531,2024-07-20,Public Safety,Ward-13,Pending,,,"Streetlights broken near the community park, creating dark zones"
+532,2024-07-21,Energy & Utilities,Ward-9,Resolved,1.3,4,Solar panel installation permit processing delay
+533,2024-07-21,Citizen Engagement,Ward-7,Resolved,1.7,4,Request for mobile voting registration kiosk at local mall
+534,2024-07-22,Community Support,Ward-4,Resolved,2.0,5,Request to coordinate cooling center hours during heatwave
+535,2024-07-22,Energy & Utilities,Ward-2,Resolved,3.6,4,Request for residential energy auditing assistance
+536,2024-07-22,Disaster Response,Ward-5,Resolved,4.2,4,Evacuation route directional signs faded or covered by foliage
+537,2024-07-22,Waste Management,Ward-14,Pending,,,Smart trash bin overflow reported on 5th Avenue shopping street
+538,2024-07-23,Disaster Response,Ward-1,Pending,,,Evacuation route directional signs faded or covered by foliage
+539,2024-07-23,Environmental Sustainability,Ward-7,Resolved,0.7,4,Pollen and dust monitoring station offline in Ward-5
+540,2024-07-23,Tourism & Local Economy,Ward-3,Pending,,,Local business directory database offline on municipal site
+541,2024-07-23,Energy & Utilities,Ward-2,Resolved,3.2,5,Streetlight LED retrofitting request to save energy
+542,2024-07-24,Urban Mobility,Ward-12,Resolved,8.0,1,Blocked bike lane reported on Maple Street due to construction vehicle
+543,2024-07-24,Waste Management,Ward-11,Resolved,2.2,5,Electronics recycling bin full at community center
+544,2024-07-25,Accessibility & Inclusion,Ward-12,Resolved,5.2,3,Request for sign-language interpreter at upcoming town council
+545,2024-07-25,Healthcare Access,Ward-12,Resolved,12.8,2,Defibrillator unit (AED) missing or out-of-order in library lobby
+546,2024-07-25,Citizen Engagement,Ward-5,Resolved,4.1,5,Public budget proposal feedback form system error on website
+547,2024-07-25,Community Support,Ward-5,Pending,,,Request for volunteer sign-up list for neighborhood cleanup
+548,2024-07-25,Public Safety,Ward-4,Pending,,,Blocked fire hydrant reported on Oak Avenue
+549,2024-07-25,Urban Mobility,Ward-14,Resolved,4.9,4,Request to install a new EV charging station at the public parking lot
+550,2024-07-25,Education & Learning,Ward-15,Resolved,1.0,4,Damaged playground equipment at local schoolyard public hours
+551,2024-07-26,Healthcare Access,Ward-12,In Progress,,,Request for new community health counselor at youth clinic
+552,2024-07-26,Education & Learning,Ward-3,In Progress,,,Request to expand adult digital literacy workshop enrollment
+553,2024-07-27,Healthcare Access,Ward-9,Escalated,,,Defibrillator unit (AED) missing or out-of-order in library lobby
+554,2024-07-28,Environmental Sustainability,Ward-13,Resolved,2.3,3,Pollen and dust monitoring station offline in Ward-5
+555,2024-07-28,Healthcare Access,Ward-4,Resolved,4.1,5,Defibrillator unit (AED) missing or out-of-order in library lobby
+556,2024-07-28,Accessibility & Inclusion,Ward-12,Escalated,,,Wheelchair access ramp cracked and broken at metro station entrance
+557,2024-07-28,Tourism & Local Economy,Ward-4,In Progress,,,Request for local merchant outdoor dining permit approval
+558,2024-07-29,Community Support,Ward-2,In Progress,,,Donation dropbox overflowing at social services office
+559,2024-07-29,Accessibility & Inclusion,Ward-5,Pending,,,Elevator out of service at municipal hall public records office
+560,2024-07-29,Waste Management,Ward-12,Resolved,8.9,3,Illegal dumping of construction materials in empty lot
+561,2024-07-29,Energy & Utilities,Ward-14,Escalated,,,Water supply pressure drop reported in residential block
+562,2024-07-31,Disaster Response,Ward-4,Resolved,1.3,5,"Storm drain inlet blocked with debris, causing street flooding"
+563,2024-07-31,Community Support,Ward-6,Resolved,0.6,3,Donation dropbox overflowing at social services office
+564,2024-07-31,Urban Mobility,Ward-12,Pending,,,Request to install a new EV charging station at the public parking lot
+565,2024-07-31,Tourism & Local Economy,Ward-10,In Progress,,,Historical monument plaque graffiti reported near city center
+566,2024-08-01,Citizen Engagement,Ward-11,Escalated,,,Request for mobile voting registration kiosk at local mall
+567,2024-08-01,Environmental Sustainability,Ward-8,Pending,,,Air quality sensor indicating unusually high PM2.5 levels
+568,2024-08-02,Community Support,Ward-14,Pending,,,Public park bench request for senior gathering spot
+569,2024-08-02,Community Support,Ward-4,Resolved,4.6,4,Senior citizen lunch program delivery van flat tire
+570,2024-08-02,Community Support,Ward-6,Resolved,2.0,5,Senior citizen lunch program delivery van flat tire
+571,2024-08-02,Citizen Engagement,Ward-14,Resolved,2.6,4,Citizen portal login failure during high-volume feedback hour
+572,2024-08-02,Education & Learning,Ward-12,Pending,,,Broken computer stations in public community learning center
+573,2024-08-03,Disaster Response,Ward-8,Resolved,5.0,3,Backup generator at emergency shelter in need of diesel refueling
+574,2024-08-04,Accessibility & Inclusion,Ward-7,Escalated,,,Elevator out of service at municipal hall public records office
+575,2024-08-04,Environmental Sustainability,Ward-8,Resolved,0.9,3,Request for community tree canopy planting along sunny avenue
+576,2024-08-04,Citizen Engagement,Ward-6,In Progress,,,Request to publish monthly local development project timeline
+577,2024-08-04,Energy & Utilities,Ward-3,Resolved,3.9,4,Water supply pressure drop reported in residential block
+578,2024-08-05,Community Support,Ward-12,Pending,,,Request to coordinate cooling center hours during heatwave
+579,2024-08-05,Disaster Response,Ward-10,Resolved,5.6,4,Emergency flood barriers require sandbag reinforcement near river
+580,2024-08-05,Disaster Response,Ward-8,Pending,,,Request for community emergency response team (CERT) supplies
+581,2024-08-06,Tourism & Local Economy,Ward-14,Resolved,3.5,5,Public restroom at tourist plaza closed during festival weekend
+582,2024-08-06,Urban Mobility,Ward-2,Resolved,4.7,3,Request to install a new EV charging station at the public parking lot
+583,2024-08-07,Public Safety,Ward-7,Resolved,3.1,3,Emergency emergency call box at park trail malfunctioning
+584,2024-08-07,Waste Management,Ward-4,Resolved,1.3,3,Litter accumulation along walking trail near riverbed
+585,2024-08-07,Education & Learning,Ward-11,Resolved,4.1,4,Broken computer stations in public community learning center
+586,2024-08-08,Citizen Engagement,Ward-12,Resolved,12.3,1,Neighborhood association meeting room ventilation issue
+587,2024-08-08,Healthcare Access,Ward-10,Resolved,1.2,5,Out of stock report for key community pharmacy vaccines
+588,2024-08-10,Citizen Engagement,Ward-13,Resolved,6.0,3,Request for mobile voting registration kiosk at local mall
+589,2024-08-12,Tourism & Local Economy,Ward-14,Pending,,,Local business directory database offline on municipal site
+590,2024-08-12,Disaster Response,Ward-14,Escalated,,,Emergency communications radio antenna alignment check needed
+591,2024-08-12,Urban Mobility,Ward-12,Escalated,,,Request for shared micro-mobility (e-scooters) dock zone expansion
+592,2024-08-13,Environmental Sustainability,Ward-8,Resolved,1.4,4,Air quality sensor indicating unusually high PM2.5 levels
+593,2024-08-13,Environmental Sustainability,Ward-11,Escalated,,,Lawn sprinkler system in Central Park running during heavy rain
+594,2024-08-13,Public Safety,Ward-12,Resolved,8.6,1,Suspicious dumping of materials near warehouse district
+595,2024-08-14,Tourism & Local Economy,Ward-15,Resolved,2.3,3,Historical monument plaque graffiti reported near city center
+596,2024-08-14,Healthcare Access,Ward-11,Pending,,,Long wait times reported at the District-4 wellness clinic
+597,2024-08-15,Healthcare Access,Ward-14,Resolved,4.3,5,Out of stock report for key community pharmacy vaccines
+598,2024-08-15,Healthcare Access,Ward-12,Resolved,5.4,1,Request for mobile vaccine distribution unit at elderly care home
+599,2024-08-16,Urban Mobility,Ward-8,Pending,,,Traffic congestion at main intersection blocking bus lanes during rush hour
+600,2024-08-16,Accessibility & Inclusion,Ward-14,Resolved,4.9,5,Public website accessibility scanner reporting contrast errors
+601,2024-08-17,Public Safety,Ward-14,Resolved,1.1,4,Blocked fire hydrant reported on Oak Avenue
+602,2024-08-17,Urban Mobility,Ward-11,Pending,,,Traffic congestion at main intersection blocking bus lanes during rush hour
+603,2024-08-17,Urban Mobility,Ward-9,Resolved,0.5,3,Request for pedestrian crossing signal duration extension near school
+604,2024-08-17,Disaster Response,Ward-7,In Progress,,,Emergency siren speaker static noise during monthly test
+605,2024-08-18,Healthcare Access,Ward-2,Pending,,,Request for health wellness seminar in community auditorium
+606,2024-08-18,Tourism & Local Economy,Ward-13,Resolved,4.6,3,Local business directory database offline on municipal site
+607,2024-08-18,Community Support,Ward-15,In Progress,,,Community food pantry inventory running low on staples
+608,2024-08-19,Energy & Utilities,Ward-10,In Progress,,,Power fluctuation reported in smart grid segment-B
+609,2024-08-19,Tourism & Local Economy,Ward-1,Resolved,2.3,4,Request for temporary farmers market street closure permit
+610,2024-08-19,Disaster Response,Ward-10,Resolved,2.4,3,Emergency siren speaker static noise during monthly test
+611,2024-08-20,Community Support,Ward-11,Pending,,,Community food pantry inventory running low on staples
+612,2024-08-20,Energy & Utilities,Ward-10,Resolved,5.8,5,Streetlight LED retrofitting request to save energy
+613,2024-08-21,Education & Learning,Ward-11,Resolved,2.3,5,Public library request for extended study hours during exam week
+614,2024-08-21,Community Support,Ward-10,Resolved,3.4,5,Community food pantry inventory running low on staples
+615,2024-08-21,Community Support,Ward-1,In Progress,,,Community food pantry inventory running low on staples
+616,2024-08-21,Accessibility & Inclusion,Ward-12,Pending,,,Request for sign-language interpreter at upcoming town council
+617,2024-08-22,Public Safety,Ward-13,Resolved,2.9,4,Request to install security patrol check-points near neighborhood market
+618,2024-08-22,Public Safety,Ward-4,Resolved,5.2,3,Request for street safety mirrors at blind intersection
+619,2024-08-23,Disaster Response,Ward-8,Pending,,,"Storm drain inlet blocked with debris, causing street flooding"
+620,2024-08-23,Citizen Engagement,Ward-2,Resolved,2.7,4,Request for community survey on neighborhood parking rules
+621,2024-08-25,Accessibility & Inclusion,Ward-3,Resolved,5.1,5,Wheelchair access ramp cracked and broken at metro station entrance
+622,2024-08-26,Environmental Sustainability,Ward-8,Resolved,5.5,5,Request for local community garden water hookup permit
+623,2024-08-26,Community Support,Ward-4,Resolved,0.6,5,Request for volunteer sign-up list for neighborhood cleanup
+624,2024-08-26,Disaster Response,Ward-8,Pending,,,Emergency flood barriers require sandbag reinforcement near river
+625,2024-08-26,Urban Mobility,Ward-12,Pending,,,Public transit delay on Subway Line 4 due to signal issue
+626,2024-08-27,Energy & Utilities,Ward-6,Pending,,,Power fluctuation reported in smart grid segment-B
+627,2024-08-27,Energy & Utilities,Ward-12,Resolved,6.3,1,Solar panel installation permit processing delay
+628,2024-08-27,Energy & Utilities,Ward-8,Resolved,3.4,4,Exposed electrical wiring detected on street-utility box
+629,2024-08-28,Energy & Utilities,Ward-15,Resolved,3.7,3,Solar panel installation permit processing delay
+630,2024-08-28,Community Support,Ward-14,Resolved,1.8,5,Senior citizen lunch program delivery van flat tire
+631,2024-08-28,Citizen Engagement,Ward-11,Pending,,,Citizen portal login failure during high-volume feedback hour
+632,2024-08-29,Waste Management,Ward-11,Resolved,5.5,5,Request for public compost collection bin near market area
+633,2024-08-29,Accessibility & Inclusion,Ward-11,Resolved,2.6,5,Request for sign-language interpreter at upcoming town council
+634,2024-08-29,Community Support,Ward-6,Resolved,4.2,5,Senior citizen lunch program delivery van flat tire
+635,2024-08-30,Healthcare Access,Ward-8,Resolved,5.3,5,Wheelchair transport vehicle for hospital transit out of service
+636,2024-08-30,Community Support,Ward-7,In Progress,,,Request for volunteer sign-up list for neighborhood cleanup
+637,2024-08-30,Citizen Engagement,Ward-2,Resolved,2.3,4,Request for mobile voting registration kiosk at local mall
+638,2024-08-30,Urban Mobility,Ward-12,Escalated,,,Blocked bike lane reported on Maple Street due to construction vehicle
+639,2024-08-31,Disaster Response,Ward-8,Resolved,1.2,4,Backup generator at emergency shelter in need of diesel refueling
+640,2024-08-31,Education & Learning,Ward-8,Resolved,0.9,5,Inadequate study desks at neighborhood learning lab
+641,2024-08-31,Tourism & Local Economy,Ward-12,Pending,,,Request for visitor shuttle route details brochure distribution
+642,2024-09-01,Disaster Response,Ward-3,Resolved,1.5,5,Evacuation route directional signs faded or covered by foliage
+643,2024-09-01,Waste Management,Ward-11,Escalated,,,Request for public compost collection bin near market area
+644,2024-09-01,Citizen Engagement,Ward-2,Pending,,,Request for mobile voting registration kiosk at local mall
+645,2024-09-01,Healthcare Access,Ward-10,Resolved,3.2,5,Long wait times reported at the District-4 wellness clinic
+646,2024-09-01,Citizen Engagement,Ward-13,Pending,,,Missing translation guides for public utility billing forms
+647,2024-09-02,Community Support,Ward-5,Resolved,3.5,3,Request for establishing a neighborhood youth mentorship program
+648,2024-09-02,Education & Learning,Ward-11,In Progress,,,Public library request for extended study hours during exam week
+649,2024-09-02,Citizen Engagement,Ward-2,Resolved,4.0,3,Request for mobile voting registration kiosk at local mall
+650,2024-09-03,Education & Learning,Ward-14,Resolved,4.9,3,Request for neighborhood after-school STEM program funding
+651,2024-09-04,Environmental Sustainability,Ward-13,Resolved,3.0,4,Lawn sprinkler system in Central Park running during heavy rain
+652,2024-09-04,Waste Management,Ward-10,Resolved,5.8,4,Litter accumulation along walking trail near riverbed
+653,2024-09-04,Community Support,Ward-9,Resolved,4.3,3,Senior citizen lunch program delivery van flat tire
+654,2024-09-05,Community Support,Ward-7,In Progress,,,Senior citizen lunch program delivery van flat tire
+655,2024-09-05,Disaster Response,Ward-3,Resolved,2.2,4,Evacuation route directional signs faded or covered by foliage
+656,2024-09-05,Education & Learning,Ward-15,In Progress,,,Public library request for extended study hours during exam week
+657,2024-09-06,Accessibility & Inclusion,Ward-6,Resolved,5.8,4,Tactile paving missing or damaged on crosswalk sidewalk ramp
+658,2024-09-06,Urban Mobility,Ward-13,In Progress,,,Pothole on bus transit lane causing severe vehicle slowing
+659,2024-09-06,Disaster Response,Ward-8,Resolved,2.1,3,Emergency siren speaker static noise during monthly test
+660,2024-09-07,Accessibility & Inclusion,Ward-9,In Progress,,,Request for sign-language interpreter at upcoming town council
+661,2024-09-07,Urban Mobility,Ward-5,Pending,,,Blocked bike lane reported on Maple Street due to construction vehicle
+662,2024-09-07,Urban Mobility,Ward-12,Pending,,,Public transit delay on Subway Line 4 due to signal issue
+663,2024-09-08,Accessibility & Inclusion,Ward-1,Resolved,3.3,5,Public website accessibility scanner reporting contrast errors
+664,2024-09-08,Citizen Engagement,Ward-11,Pending,,,Public budget proposal feedback form system error on website
+665,2024-09-08,Accessibility & Inclusion,Ward-9,Resolved,0.5,4,Public website accessibility scanner reporting contrast errors
+666,2024-09-09,Education & Learning,Ward-7,Resolved,5.4,4,Damaged playground equipment at local schoolyard public hours
+667,2024-09-10,Tourism & Local Economy,Ward-13,Pending,,,Fallen tourism direction signage on downtown walking loop
+668,2024-09-10,Tourism & Local Economy,Ward-9,Resolved,4.4,3,Historical monument plaque graffiti reported near city center
+669,2024-09-10,Environmental Sustainability,Ward-6,In Progress,,,Air quality sensor indicating unusually high PM2.5 levels
+670,2024-09-10,Tourism & Local Economy,Ward-5,Resolved,4.9,5,Request for temporary farmers market street closure permit
+671,2024-09-10,Community Support,Ward-4,Resolved,4.7,4,Community food pantry inventory running low on staples
+672,2024-09-10,Public Safety,Ward-2,Resolved,4.3,4,Request to install security patrol check-points near neighborhood market
+673,2024-09-11,Education & Learning,Ward-9,Resolved,2.8,4,Broken computer stations in public community learning center
+674,2024-09-11,Accessibility & Inclusion,Ward-12,Resolved,13.3,2,Request for sign-language interpreter at upcoming town council
+675,2024-09-11,Education & Learning,Ward-5,Resolved,2.6,4,Damaged playground equipment at local schoolyard public hours
+676,2024-09-11,Environmental Sustainability,Ward-5,Resolved,1.2,4,Request for public park biodiversity information signage
+677,2024-09-11,Accessibility & Inclusion,Ward-12,Resolved,4.8,1,Public website accessibility scanner reporting contrast errors
+678,2024-09-11,Tourism & Local Economy,Ward-10,In Progress,,,Request for temporary farmers market street closure permit
+679,2024-09-11,Environmental Sustainability,Ward-9,In Progress,,,Air quality sensor indicating unusually high PM2.5 levels
+680,2024-09-12,Public Safety,Ward-13,In Progress,,,Request for street safety mirrors at blind intersection
+681,2024-09-12,Public Safety,Ward-2,In Progress,,,Request for street safety mirrors at blind intersection
+682,2024-09-13,Urban Mobility,Ward-12,Pending,,,Public transit delay on Subway Line 4 due to signal issue
+683,2024-09-13,Public Safety,Ward-11,In Progress,,,Blocked fire hydrant reported on Oak Avenue
+684,2024-09-13,Public Safety,Ward-12,Pending,,,Broken safety railing on pedestrian footbridge over main road
+685,2024-09-13,Tourism & Local Economy,Ward-6,In Progress,,,Public restroom at tourist plaza closed during festival weekend
+686,2024-09-13,Education & Learning,Ward-8,Resolved,2.4,3,Request to expand adult digital literacy workshop enrollment
+687,2024-09-14,Education & Learning,Ward-10,Pending,,,Inadequate study desks at neighborhood learning lab
+688,2024-09-14,Community Support,Ward-4,Resolved,1.1,3,Homeless shelter capacity alert system integration request
+689,2024-09-15,Community Support,Ward-6,Resolved,4.1,5,Request for establishing a neighborhood youth mentorship program
+690,2024-09-16,Urban Mobility,Ward-8,Resolved,0.5,5,Request for shared micro-mobility (e-scooters) dock zone expansion
+691,2024-09-16,Waste Management,Ward-10,Resolved,3.3,3,Missed residential garbage pickup route in northern sector
+692,2024-09-18,Tourism & Local Economy,Ward-15,In Progress,,,Request for local merchant outdoor dining permit approval
+693,2024-09-18,Waste Management,Ward-11,In Progress,,,Illegal dumping of construction materials in empty lot
+694,2024-09-18,Tourism & Local Economy,Ward-8,Pending,,,Public restroom at tourist plaza closed during festival weekend
+695,2024-09-18,Environmental Sustainability,Ward-13,Resolved,1.7,5,Request for community tree canopy planting along sunny avenue
+696,2024-09-19,Urban Mobility,Ward-12,In Progress,,,Pothole on bus transit lane causing severe vehicle slowing
+697,2024-09-19,Tourism & Local Economy,Ward-7,Resolved,1.3,3,Request for temporary farmers market street closure permit
+698,2024-09-19,Public Safety,Ward-9,Resolved,2.3,4,Request for emergency evacuation drill schedule updates
+699,2024-09-19,Waste Management,Ward-8,Pending,,,Request for hazardous household waste collection day event
+700,2024-09-20,Accessibility & Inclusion,Ward-7,Resolved,4.7,5,Request for sign-language interpreter at upcoming town council
+701,2024-09-20,Waste Management,Ward-7,Resolved,5.3,5,Smart trash bin overflow reported on 5th Avenue shopping street
+702,2024-09-21,Education & Learning,Ward-12,Pending,,,Request for neighborhood after-school STEM program funding
+703,2024-09-23,Community Support,Ward-4,Escalated,,,Donation dropbox overflowing at social services office
+704,2024-09-23,Education & Learning,Ward-6,Escalated,,,Inadequate study desks at neighborhood learning lab
+705,2024-09-23,Waste Management,Ward-4,Resolved,0.7,4,Illegal dumping of construction materials in empty lot
+706,2024-09-24,Community Support,Ward-8,Resolved,3.4,3,Senior citizen lunch program delivery van flat tire
+707,2024-09-24,Urban Mobility,Ward-12,Resolved,15.0,2,Request for pedestrian crossing signal duration extension near school
+708,2024-09-25,Healthcare Access,Ward-9,Pending,,,Request for health wellness seminar in community auditorium
+709,2024-09-25,Disaster Response,Ward-6,Resolved,1.8,3,Emergency communications radio antenna alignment check needed
+710,2024-09-25,Tourism & Local Economy,Ward-9,Escalated,,,Request for visitor shuttle route details brochure distribution
+711,2024-09-25,Education & Learning,Ward-15,Resolved,3.7,5,Inadequate study desks at neighborhood learning lab
+712,2024-09-26,Accessibility & Inclusion,Ward-2,In Progress,,,Tactile paving missing or damaged on crosswalk sidewalk ramp
+713,2024-09-27,Accessibility & Inclusion,Ward-12,Escalated,,,Request for wheelchair-accessible picnic tables in public park
+714,2024-09-27,Disaster Response,Ward-8,Resolved,3.6,4,Landslide risk fence damaged along hillside road after rain
+715,2024-09-27,Waste Management,Ward-1,Pending,,,Electronics recycling bin full at community center
+716,2024-09-27,Accessibility & Inclusion,Ward-3,Resolved,6.0,5,Disabled parking space lines faded and unclear near post office
+717,2024-09-28,Energy & Utilities,Ward-11,Pending,,,Water supply pressure drop reported in residential block
+718,2024-09-28,Tourism & Local Economy,Ward-13,Resolved,3.9,3,Request for temporary farmers market street closure permit
+719,2024-09-28,Tourism & Local Economy,Ward-5,Resolved,0.8,4,Fallen tourism direction signage on downtown walking loop
+720,2024-09-28,Waste Management,Ward-4,Resolved,4.6,5,Illegal dumping of construction materials in empty lot
+721,2024-09-29,Energy & Utilities,Ward-9,Resolved,1.6,5,Solar panel installation permit processing delay
+722,2024-09-30,Tourism & Local Economy,Ward-2,Resolved,1.4,3,Local business directory database offline on municipal site
+723,2024-09-30,Urban Mobility,Ward-12,In Progress,,,Request to install a new EV charging station at the public parking lot
+724,2024-09-30,Accessibility & Inclusion,Ward-12,In Progress,,,Audible pedestrian crossing beacon silent at busy intersection
+725,2024-09-30,Healthcare Access,Ward-11,Resolved,5.1,5,Request for new community health counselor at youth clinic
+726,2024-09-30,Disaster Response,Ward-8,Resolved,5.2,4,Emergency communications radio antenna alignment check needed
+727,2024-09-30,Disaster Response,Ward-4,Pending,,,"Storm drain inlet blocked with debris, causing street flooding"
+728,2024-10-01,Waste Management,Ward-14,In Progress,,,Electronics recycling bin full at community center
+729,2024-10-01,Community Support,Ward-6,In Progress,,,Homeless shelter capacity alert system integration request
+730,2024-10-01,Tourism & Local Economy,Ward-15,Resolved,3.2,5,Public restroom at tourist plaza closed during festival weekend
+731,2024-10-04,Public Safety,Ward-2,Resolved,5.5,3,Blocked fire hydrant reported on Oak Avenue
+732,2024-10-04,Urban Mobility,Ward-1,Resolved,4.1,5,Request for shared micro-mobility (e-scooters) dock zone expansion
+733,2024-10-05,Environmental Sustainability,Ward-4,Pending,,,Pollen and dust monitoring station offline in Ward-5
+734,2024-10-05,Citizen Engagement,Ward-8,Pending,,,Request for mobile voting registration kiosk at local mall
+735,2024-10-05,Energy & Utilities,Ward-13,Resolved,5.4,3,Request for residential energy auditing assistance
+736,2024-10-05,Environmental Sustainability,Ward-14,Resolved,1.3,3,Request for local community garden water hookup permit
+737,2024-10-05,Energy & Utilities,Ward-8,In Progress,,,Solar panel installation permit processing delay
+738,2024-10-06,Waste Management,Ward-5,In Progress,,,Missed residential garbage pickup route in northern sector
+739,2024-10-06,Tourism & Local Economy,Ward-6,Resolved,3.8,4,Public restroom at tourist plaza closed during festival weekend
+740,2024-10-06,Education & Learning,Ward-6,Resolved,5.8,4,Damaged playground equipment at local schoolyard public hours
+741,2024-10-06,Energy & Utilities,Ward-3,Resolved,2.0,3,Power fluctuation reported in smart grid segment-B
+742,2024-10-06,Healthcare Access,Ward-5,Resolved,2.6,5,Out of stock report for key community pharmacy vaccines
+743,2024-10-07,Environmental Sustainability,Ward-9,Resolved,5.9,5,Request for community tree canopy planting along sunny avenue
+744,2024-10-07,Waste Management,Ward-9,Resolved,5.6,5,Litter accumulation along walking trail near riverbed
+745,2024-10-07,Community Support,Ward-10,Resolved,1.5,5,Request for volunteer sign-up list for neighborhood cleanup
+746,2024-10-07,Healthcare Access,Ward-2,Resolved,0.6,5,Out of stock report for key community pharmacy vaccines
+747,2024-10-07,Public Safety,Ward-8,Resolved,4.7,5,Request for street safety mirrors at blind intersection
+748,2024-10-08,Disaster Response,Ward-2,Resolved,3.0,3,Emergency flood barriers require sandbag reinforcement near river
+749,2024-10-08,Citizen Engagement,Ward-13,In Progress,,,Request for community survey on neighborhood parking rules
+750,2024-10-08,Waste Management,Ward-9,Resolved,1.6,3,Request for hazardous household waste collection day event
+751,2024-10-08,Education & Learning,Ward-14,Pending,,,School zone speed display sign not working on High Street
+752,2024-10-09,Energy & Utilities,Ward-11,Resolved,3.7,4,Public solar charging station output power drop
+753,2024-10-10,Urban Mobility,Ward-8,Resolved,3.4,3,Public transit delay on Subway Line 4 due to signal issue
+754,2024-10-11,Tourism & Local Economy,Ward-11,In Progress,,,Tourist information touchscreen kiosk frozen on main screen
+755,2024-10-11,Healthcare Access,Ward-8,Pending,,,Defibrillator unit (AED) missing or out-of-order in library lobby
+756,2024-10-11,Disaster Response,Ward-8,Resolved,4.6,5,Landslide risk fence damaged along hillside road after rain
+757,2024-10-12,Tourism & Local Economy,Ward-4,Resolved,4.5,5,Request for visitor shuttle route details brochure distribution
+758,2024-10-12,Waste Management,Ward-11,Escalated,,,Request for hazardous household waste collection day event
+759,2024-10-12,Citizen Engagement,Ward-13,Resolved,3.9,4,Neighborhood association meeting room ventilation issue
+760,2024-10-13,Disaster Response,Ward-9,In Progress,,,Request for community emergency response team (CERT) supplies
+761,2024-10-13,Urban Mobility,Ward-12,Pending,,,Pothole on bus transit lane causing severe vehicle slowing
+762,2024-10-13,Energy & Utilities,Ward-7,Resolved,5.4,4,Water supply pressure drop reported in residential block
+763,2024-10-13,Energy & Utilities,Ward-13,Resolved,0.8,5,Streetlight LED retrofitting request to save energy
+764,2024-10-13,Energy & Utilities,Ward-10,Resolved,4.9,5,Streetlight LED retrofitting request to save energy
+765,2024-10-14,Urban Mobility,Ward-13,Resolved,1.8,3,Request for shared micro-mobility (e-scooters) dock zone expansion
+766,2024-10-14,Healthcare Access,Ward-5,Pending,,,Out of stock report for key community pharmacy vaccines
+767,2024-10-14,Citizen Engagement,Ward-1,Resolved,5.0,4,Neighborhood association meeting room ventilation issue
+768,2024-10-15,Education & Learning,Ward-7,Resolved,2.7,4,Request to expand adult digital literacy workshop enrollment
+769,2024-10-15,Accessibility & Inclusion,Ward-15,Resolved,2.2,5,Request for sign-language interpreter at upcoming town council
+770,2024-10-16,Environmental Sustainability,Ward-8,Resolved,2.5,4,Invasive weed growth reported in river conservation zone
+771,2024-10-16,Community Support,Ward-7,Resolved,4.9,3,Senior citizen lunch program delivery van flat tire
+772,2024-10-17,Disaster Response,Ward-8,Resolved,4.6,3,Emergency communications radio antenna alignment check needed
+773,2024-10-17,Disaster Response,Ward-8,Resolved,5.4,4,"Storm drain inlet blocked with debris, causing street flooding"
+774,2024-10-17,Education & Learning,Ward-5,Pending,,,Broken computer stations in public community learning center
+775,2024-10-18,Citizen Engagement,Ward-8,Resolved,5.8,4,Citizen portal login failure during high-volume feedback hour
+776,2024-10-18,Public Safety,Ward-5,Resolved,3.3,5,Suspicious dumping of materials near warehouse district
+777,2024-10-18,Waste Management,Ward-1,Resolved,1.2,4,Smart trash bin overflow reported on 5th Avenue shopping street
+778,2024-10-19,Community Support,Ward-4,Resolved,5.2,4,Donation dropbox overflowing at social services office
+779,2024-10-19,Healthcare Access,Ward-14,Pending,,,Request for mobile vaccine distribution unit at elderly care home
+780,2024-10-20,Public Safety,Ward-10,Resolved,2.6,4,Request for emergency evacuation drill schedule updates
+781,2024-10-21,Education & Learning,Ward-7,Escalated,,,Request to expand adult digital literacy workshop enrollment
+782,2024-10-21,Tourism & Local Economy,Ward-2,Resolved,2.4,4,Tourist information touchscreen kiosk frozen on main screen
+783,2024-10-21,Community Support,Ward-15,Resolved,2.8,5,Community food pantry inventory running low on staples
+784,2024-10-21,Public Safety,Ward-11,Pending,,,Emergency emergency call box at park trail malfunctioning
+785,2024-10-21,Energy & Utilities,Ward-5,Resolved,6.0,4,Public solar charging station output power drop
+786,2024-10-21,Community Support,Ward-7,Resolved,5.2,5,Donation dropbox overflowing at social services office
+787,2024-10-22,Citizen Engagement,Ward-8,Pending,,,Public budget proposal feedback form system error on website
+788,2024-10-22,Public Safety,Ward-9,Resolved,3.5,5,Emergency emergency call box at park trail malfunctioning
+789,2024-10-22,Citizen Engagement,Ward-11,Resolved,3.4,5,Request for mobile voting registration kiosk at local mall
+790,2024-10-22,Accessibility & Inclusion,Ward-12,Pending,,,Wheelchair access ramp cracked and broken at metro station entrance
+791,2024-10-23,Public Safety,Ward-14,Resolved,2.0,5,Broken safety railing on pedestrian footbridge over main road
+792,2024-10-23,Tourism & Local Economy,Ward-8,Resolved,4.9,4,Fallen tourism direction signage on downtown walking loop
+793,2024-10-23,Urban Mobility,Ward-12,Pending,,,Traffic congestion at main intersection blocking bus lanes during rush hour
+794,2024-10-23,Tourism & Local Economy,Ward-1,Resolved,5.6,4,Tourist information touchscreen kiosk frozen on main screen
+795,2024-10-24,Tourism & Local Economy,Ward-15,Pending,,,Local business directory database offline on municipal site
+796,2024-10-24,Healthcare Access,Ward-9,Resolved,2.7,4,Request for health wellness seminar in community auditorium
+797,2024-10-27,Tourism & Local Economy,Ward-10,Resolved,0.9,5,Local business directory database offline on municipal site
+798,2024-10-27,Waste Management,Ward-2,Resolved,2.1,4,Request for public compost collection bin near market area
+799,2024-10-27,Tourism & Local Economy,Ward-3,Resolved,4.3,4,Request for visitor shuttle route details brochure distribution
+800,2024-10-29,Urban Mobility,Ward-12,Pending,,,Broken ticket vending machine at Central Station metro entrance
+801,2024-10-29,Disaster Response,Ward-8,In Progress,,,"Storm drain inlet blocked with debris, causing street flooding"
+802,2024-10-29,Waste Management,Ward-4,Escalated,,,Electronics recycling bin full at community center
+803,2024-10-29,Education & Learning,Ward-2,Resolved,2.6,5,Request to expand adult digital literacy workshop enrollment
+804,2024-10-29,Environmental Sustainability,Ward-12,Resolved,11.8,3,Request for public park biodiversity information signage
+805,2024-10-29,Education & Learning,Ward-6,In Progress,,,Public library request for extended study hours during exam week
+806,2024-10-29,Tourism & Local Economy,Ward-5,Pending,,,Tourist information touchscreen kiosk frozen on main screen
+807,2024-10-31,Environmental Sustainability,Ward-8,Resolved,2.4,5,Pollen and dust monitoring station offline in Ward-5
+808,2024-10-31,Waste Management,Ward-13,Pending,,,Litter accumulation along walking trail near riverbed
+809,2024-11-01,Tourism & Local Economy,Ward-3,Resolved,1.4,5,Request for temporary farmers market street closure permit
+810,2024-11-01,Energy & Utilities,Ward-6,Resolved,5.4,4,Solar panel installation permit processing delay
+811,2024-11-01,Disaster Response,Ward-8,Resolved,5.5,5,Evacuation route directional signs faded or covered by foliage
+812,2024-11-02,Citizen Engagement,Ward-6,Resolved,1.1,4,Town hall venue booking request for neighborhood zoning review
+813,2024-11-02,Energy & Utilities,Ward-3,Resolved,5.3,5,Public solar charging station output power drop
+814,2024-11-03,Accessibility & Inclusion,Ward-6,Resolved,2.1,3,Request for sign-language interpreter at upcoming town council
+815,2024-11-03,Healthcare Access,Ward-13,Resolved,1.7,5,Request for mobile vaccine distribution unit at elderly care home
+816,2024-11-03,Urban Mobility,Ward-12,Resolved,5.2,1,Public transit delay on Subway Line 4 due to signal issue
+817,2024-11-03,Energy & Utilities,Ward-6,In Progress,,,Exposed electrical wiring detected on street-utility box
+818,2024-11-04,Tourism & Local Economy,Ward-13,Escalated,,,Historical monument plaque graffiti reported near city center
+819,2024-11-04,Citizen Engagement,Ward-2,Pending,,,Missing translation guides for public utility billing forms
+820,2024-11-04,Waste Management,Ward-1,Resolved,1.6,5,Request for hazardous household waste collection day event
+821,2024-11-04,Environmental Sustainability,Ward-8,Resolved,5.0,3,Invasive weed growth reported in river conservation zone
+822,2024-11-04,Tourism & Local Economy,Ward-3,In Progress,,,Request for visitor shuttle route details brochure distribution
+823,2024-11-05,Tourism & Local Economy,Ward-2,Resolved,5.7,4,Public restroom at tourist plaza closed during festival weekend
+824,2024-11-05,Healthcare Access,Ward-2,Pending,,,Request for new community health counselor at youth clinic
+825,2024-11-05,Public Safety,Ward-3,Resolved,1.1,3,Suspicious dumping of materials near warehouse district
+826,2024-11-06,Disaster Response,Ward-3,Resolved,3.7,3,Emergency siren speaker static noise during monthly test
+827,2024-11-07,Community Support,Ward-8,Resolved,5.8,5,Senior citizen lunch program delivery van flat tire
+828,2024-11-07,Community Support,Ward-4,In Progress,,,Community food pantry inventory running low on staples
+829,2024-11-07,Accessibility & Inclusion,Ward-8,Escalated,,,Elevator out of service at municipal hall public records office
+830,2024-11-07,Community Support,Ward-1,Pending,,,Request for volunteer sign-up list for neighborhood cleanup
+831,2024-11-07,Community Support,Ward-15,Resolved,5.0,5,Public park bench request for senior gathering spot
+832,2024-11-08,Disaster Response,Ward-12,Resolved,12.4,3,Emergency flood barriers require sandbag reinforcement near river
+833,2024-11-08,Community Support,Ward-7,In Progress,,,Request for volunteer sign-up list for neighborhood cleanup
+834,2024-11-08,Waste Management,Ward-7,Pending,,,Litter accumulation along walking trail near riverbed
+835,2024-11-09,Energy & Utilities,Ward-10,Resolved,5.1,4,Exposed electrical wiring detected on street-utility box
+836,2024-11-10,Education & Learning,Ward-4,In Progress,,,Public library request for extended study hours during exam week
+837,2024-11-10,Public Safety,Ward-9,Escalated,,,Broken safety railing on pedestrian footbridge over main road
+838,2024-11-11,Community Support,Ward-10,Resolved,5.8,5,Community food pantry inventory running low on staples
+839,2024-11-11,Environmental Sustainability,Ward-2,Pending,,,Invasive weed growth reported in river conservation zone
+840,2024-11-11,Citizen Engagement,Ward-1,Resolved,0.8,5,Citizen portal login failure during high-volume feedback hour
+841,2024-11-11,Urban Mobility,Ward-11,Pending,,,Traffic congestion at main intersection blocking bus lanes during rush hour
+842,2024-11-12,Accessibility & Inclusion,Ward-2,Resolved,3.9,4,Audible pedestrian crossing beacon silent at busy intersection
+843,2024-11-13,Tourism & Local Economy,Ward-3,Resolved,5.7,4,Public restroom at tourist plaza closed during festival weekend
+844,2024-11-13,Citizen Engagement,Ward-9,Escalated,,,Citizen portal login failure during high-volume feedback hour
+845,2024-11-13,Tourism & Local Economy,Ward-6,Pending,,,Tourist information touchscreen kiosk frozen on main screen
+846,2024-11-14,Community Support,Ward-11,In Progress,,,Homeless shelter capacity alert system integration request
+847,2024-11-14,Disaster Response,Ward-8,Resolved,2.4,4,Evacuation route directional signs faded or covered by foliage
+848,2024-11-15,Urban Mobility,Ward-4,Resolved,1.6,4,Request for pedestrian crossing signal duration extension near school
+849,2024-11-15,Disaster Response,Ward-9,Pending,,,Emergency flood barriers require sandbag reinforcement near river
+850,2024-11-15,Accessibility & Inclusion,Ward-3,Resolved,5.4,4,Disabled parking space lines faded and unclear near post office
+851,2024-11-16,Disaster Response,Ward-10,Resolved,2.4,4,Emergency communications radio antenna alignment check needed
+852,2024-11-16,Tourism & Local Economy,Ward-1,Resolved,1.7,5,Request for local merchant outdoor dining permit approval
+853,2024-11-16,Accessibility & Inclusion,Ward-12,Resolved,10.8,2,Wheelchair access ramp cracked and broken at metro station entrance
+854,2024-11-17,Tourism & Local Economy,Ward-4,Escalated,,,Fallen tourism direction signage on downtown walking loop
+855,2024-11-17,Public Safety,Ward-2,Resolved,3.2,4,Request for street safety mirrors at blind intersection
+856,2024-11-18,Education & Learning,Ward-7,In Progress,,,Inadequate study desks at neighborhood learning lab
+857,2024-11-18,Healthcare Access,Ward-5,Pending,,,Out of stock report for key community pharmacy vaccines
+858,2024-11-18,Urban Mobility,Ward-9,Resolved,5.6,3,Request for pedestrian crossing signal duration extension near school
+859,2024-11-18,Education & Learning,Ward-11,Resolved,3.9,5,Damaged playground equipment at local schoolyard public hours
+860,2024-11-19,Public Safety,Ward-4,Resolved,3.2,5,Suspicious dumping of materials near warehouse district
+861,2024-11-19,Energy & Utilities,Ward-2,Resolved,4.1,4,Public solar charging station output power drop
+862,2024-11-19,Energy & Utilities,Ward-9,Resolved,4.4,4,Public solar charging station output power drop
+863,2024-11-19,Community Support,Ward-1,Pending,,,Community food pantry inventory running low on staples
+864,2024-11-19,Urban Mobility,Ward-12,Resolved,11.2,2,Broken ticket vending machine at Central Station metro entrance
+865,2024-11-20,Tourism & Local Economy,Ward-14,Resolved,3.9,4,Request for visitor shuttle route details brochure distribution
+866,2024-11-21,Accessibility & Inclusion,Ward-9,Resolved,3.3,4,Elevator out of service at municipal hall public records office
+867,2024-11-21,Community Support,Ward-7,Resolved,3.5,5,Request to coordinate cooling center hours during heatwave
+868,2024-11-21,Tourism & Local Economy,Ward-2,Resolved,3.8,4,Request for visitor shuttle route details brochure distribution
+869,2024-11-22,Disaster Response,Ward-8,In Progress,,,Backup generator at emergency shelter in need of diesel refueling
+870,2024-11-22,Environmental Sustainability,Ward-13,Resolved,2.6,5,Uncontrolled runoff from construction site washing into local creek
+871,2024-11-22,Citizen Engagement,Ward-5,Resolved,2.0,3,Public budget proposal feedback form system error on website
+872,2024-11-24,Environmental Sustainability,Ward-2,Pending,,,Air quality sensor indicating unusually high PM2.5 levels
+873,2024-11-25,Citizen Engagement,Ward-8,Pending,,,Citizen portal login failure during high-volume feedback hour
+874,2024-11-25,Disaster Response,Ward-8,Resolved,4.0,4,Evacuation route directional signs faded or covered by foliage
+875,2024-11-25,Environmental Sustainability,Ward-11,Resolved,1.9,4,Request for public park biodiversity information signage
+876,2024-11-25,Accessibility & Inclusion,Ward-10,In Progress,,,Public website accessibility scanner reporting contrast errors
+877,2024-11-25,Public Safety,Ward-9,Pending,,,Request for emergency evacuation drill schedule updates
+878,2024-11-25,Urban Mobility,Ward-13,Pending,,,Pothole on bus transit lane causing severe vehicle slowing
+879,2024-11-26,Tourism & Local Economy,Ward-3,Resolved,3.1,5,Local business directory database offline on municipal site
+880,2024-11-26,Disaster Response,Ward-11,Pending,,,Emergency flood barriers require sandbag reinforcement near river
+881,2024-11-26,Healthcare Access,Ward-12,Escalated,,,Long wait times reported at the District-4 wellness clinic
+882,2024-11-26,Urban Mobility,Ward-10,Resolved,2.7,3,Public transit delay on Subway Line 4 due to signal issue
+883,2024-11-27,Disaster Response,Ward-4,Resolved,3.5,5,"Storm drain inlet blocked with debris, causing street flooding"
+884,2024-11-28,Energy & Utilities,Ward-8,Resolved,2.9,5,Smart water meter reporting incorrect high consumption alerts
+885,2024-11-28,Disaster Response,Ward-3,Resolved,3.9,5,Emergency siren speaker static noise during monthly test
+886,2024-11-28,Energy & Utilities,Ward-5,Resolved,4.8,5,Power fluctuation reported in smart grid segment-B
+887,2024-11-28,Environmental Sustainability,Ward-15,Pending,,,Request for local community garden water hookup permit
+888,2024-11-28,Waste Management,Ward-13,Pending,,,Request for hazardous household waste collection day event
+889,2024-11-28,Citizen Engagement,Ward-8,In Progress,,,Request for community survey on neighborhood parking rules
+890,2024-11-28,Tourism & Local Economy,Ward-11,In Progress,,,Public restroom at tourist plaza closed during festival weekend
+891,2024-11-29,Education & Learning,Ward-6,Resolved,1.8,4,Request to expand adult digital literacy workshop enrollment
+892,2024-11-29,Urban Mobility,Ward-7,Resolved,5.5,4,Request for shared micro-mobility (e-scooters) dock zone expansion
+893,2024-11-29,Public Safety,Ward-7,Resolved,2.7,4,Emergency emergency call box at park trail malfunctioning
+894,2024-11-30,Community Support,Ward-3,Resolved,4.8,5,Request to coordinate cooling center hours during heatwave
+895,2024-11-30,Citizen Engagement,Ward-13,Resolved,4.0,5,Town hall venue booking request for neighborhood zoning review
+896,2024-11-30,Tourism & Local Economy,Ward-8,Resolved,1.0,5,Request for visitor shuttle route details brochure distribution
+897,2024-11-30,Waste Management,Ward-10,Resolved,3.5,5,Electronics recycling bin full at community center
+898,2024-12-01,Disaster Response,Ward-11,In Progress,,,"Storm drain inlet blocked with debris, causing street flooding"
+899,2024-12-01,Healthcare Access,Ward-12,Resolved,7.9,3,Request for hosting a community blood donation camp
+900,2024-12-01,Healthcare Access,Ward-14,Escalated,,,Request for hosting a community blood donation camp
+901,2024-12-01,Education & Learning,Ward-11,Pending,,,Public library request for extended study hours during exam week
+902,2024-12-02,Disaster Response,Ward-5,Resolved,1.1,4,Landslide risk fence damaged along hillside road after rain
+903,2024-12-03,Environmental Sustainability,Ward-8,Resolved,1.8,5,Air quality sensor indicating unusually high PM2.5 levels
+904,2024-12-03,Education & Learning,Ward-10,In Progress,,,Request for community English-as-a-second-language (ESL) classes
+905,2024-12-03,Citizen Engagement,Ward-4,Pending,,,Request for community survey on neighborhood parking rules
+906,2024-12-03,Energy & Utilities,Ward-9,Pending,,,Power fluctuation reported in smart grid segment-B
+907,2024-12-03,Disaster Response,Ward-12,Resolved,8.7,1,Emergency communications radio antenna alignment check needed
+908,2024-12-03,Urban Mobility,Ward-12,Escalated,,,Request for shared micro-mobility (e-scooters) dock zone expansion
+909,2024-12-03,Tourism & Local Economy,Ward-6,In Progress,,,Historical monument plaque graffiti reported near city center
+910,2024-12-04,Disaster Response,Ward-2,Pending,,,Backup generator at emergency shelter in need of diesel refueling
+911,2024-12-04,Waste Management,Ward-5,Resolved,1.8,5,Litter accumulation along walking trail near riverbed
+912,2024-12-04,Healthcare Access,Ward-11,Resolved,1.5,5,Request for health wellness seminar in community auditorium
+913,2024-12-04,Environmental Sustainability,Ward-9,Pending,,,Air quality sensor indicating unusually high PM2.5 levels
+914,2024-12-04,Waste Management,Ward-11,Pending,,,Illegal dumping of construction materials in empty lot
+915,2024-12-04,Waste Management,Ward-8,Resolved,3.1,4,Litter accumulation along walking trail near riverbed
+916,2024-12-04,Public Safety,Ward-8,In Progress,,,"Streetlights broken near the community park, creating dark zones"
+917,2024-12-05,Urban Mobility,Ward-5,Resolved,5.8,4,Public transit delay on Subway Line 4 due to signal issue
+918,2024-12-05,Environmental Sustainability,Ward-7,In Progress,,,Request for community tree canopy planting along sunny avenue
+919,2024-12-05,Public Safety,Ward-8,Resolved,5.6,4,"Streetlights broken near the community park, creating dark zones"
+920,2024-12-05,Waste Management,Ward-10,Resolved,5.2,4,Missed residential garbage pickup route in northern sector
+921,2024-12-05,Waste Management,Ward-5,Resolved,4.6,4,Broken lid on public recycling receptacle attracting pests
+922,2024-12-06,Energy & Utilities,Ward-5,Resolved,4.4,4,Streetlight LED retrofitting request to save energy
+923,2024-12-06,Healthcare Access,Ward-6,Resolved,5.0,3,Long wait times reported at the District-4 wellness clinic
+924,2024-12-07,Urban Mobility,Ward-12,Pending,,,Public transit delay on Subway Line 4 due to signal issue
+925,2024-12-07,Accessibility & Inclusion,Ward-13,Resolved,2.9,3,Elevator out of service at municipal hall public records office
+926,2024-12-07,Healthcare Access,Ward-4,Resolved,1.5,3,Request for health wellness seminar in community auditorium
+927,2024-12-07,Healthcare Access,Ward-14,Pending,,,Out of stock report for key community pharmacy vaccines
+928,2024-12-08,Disaster Response,Ward-8,Pending,,,Landslide risk fence damaged along hillside road after rain
+929,2024-12-08,Healthcare Access,Ward-14,Resolved,5.8,5,Request for hosting a community blood donation camp
+930,2024-12-09,Public Safety,Ward-11,Resolved,4.9,3,Broken safety railing on pedestrian footbridge over main road
+931,2024-12-09,Waste Management,Ward-3,Resolved,2.6,3,Request for public compost collection bin near market area
+932,2024-12-09,Healthcare Access,Ward-1,Resolved,5.1,5,Request for mobile vaccine distribution unit at elderly care home
+933,2024-12-09,Environmental Sustainability,Ward-9,Resolved,5.4,3,Uncontrolled runoff from construction site washing into local creek
+934,2024-12-09,Tourism & Local Economy,Ward-4,Resolved,4.6,4,Historical monument plaque graffiti reported near city center
+935,2024-12-09,Citizen Engagement,Ward-15,Pending,,,Request for mobile voting registration kiosk at local mall
+936,2024-12-10,Public Safety,Ward-10,Pending,,,Request for street safety mirrors at blind intersection
+937,2024-12-11,Energy & Utilities,Ward-13,Escalated,,,Smart water meter reporting incorrect high consumption alerts
+938,2024-12-11,Disaster Response,Ward-1,Resolved,5.7,5,Emergency flood barriers require sandbag reinforcement near river
+939,2024-12-11,Accessibility & Inclusion,Ward-8,Pending,,,Tactile paving missing or damaged on crosswalk sidewalk ramp
+940,2024-12-11,Energy & Utilities,Ward-14,Pending,,,Request for residential energy auditing assistance
+941,2024-12-12,Education & Learning,Ward-8,Resolved,5.0,5,Request for neighborhood after-school STEM program funding
+942,2024-12-12,Disaster Response,Ward-11,Pending,,,Emergency communications radio antenna alignment check needed
+943,2024-12-13,Waste Management,Ward-3,In Progress,,,Smart trash bin overflow reported on 5th Avenue shopping street
+944,2024-12-13,Energy & Utilities,Ward-10,Pending,,,Water supply pressure drop reported in residential block
+945,2024-12-13,Citizen Engagement,Ward-2,Resolved,3.4,3,Request for community survey on neighborhood parking rules
+946,2024-12-13,Disaster Response,Ward-8,Resolved,4.4,5,Landslide risk fence damaged along hillside road after rain
+947,2024-12-13,Education & Learning,Ward-7,Pending,,,Request for community English-as-a-second-language (ESL) classes
+948,2024-12-14,Accessibility & Inclusion,Ward-5,Pending,,,Request for sign-language interpreter at upcoming town council
+949,2024-12-14,Energy & Utilities,Ward-7,Resolved,3.4,4,Water supply pressure drop reported in residential block
+950,2024-12-14,Public Safety,Ward-14,Resolved,4.7,5,Blocked fire hydrant reported on Oak Avenue
+951,2024-12-15,Energy & Utilities,Ward-14,Resolved,2.3,4,Power fluctuation reported in smart grid segment-B
+952,2024-12-16,Public Safety,Ward-8,Resolved,1.7,4,Suspicious dumping of materials near warehouse district
+953,2024-12-16,Tourism & Local Economy,Ward-13,Pending,,,Fallen tourism direction signage on downtown walking loop
+954,2024-12-17,Waste Management,Ward-8,Resolved,2.8,5,Illegal dumping of construction materials in empty lot
+955,2024-12-18,Community Support,Ward-12,Resolved,13.5,1,Request to coordinate cooling center hours during heatwave
+956,2024-12-18,Healthcare Access,Ward-8,Resolved,1.4,4,Defibrillator unit (AED) missing or out-of-order in library lobby
+957,2024-12-19,Energy & Utilities,Ward-13,Resolved,3.6,4,Water supply pressure drop reported in residential block
+958,2024-12-20,Accessibility & Inclusion,Ward-5,Resolved,5.8,4,Request for sign-language interpreter at upcoming town council
+959,2024-12-20,Citizen Engagement,Ward-12,Pending,,,Request to publish monthly local development project timeline
+960,2024-12-20,Urban Mobility,Ward-14,Resolved,3.8,5,Public transit delay on Subway Line 4 due to signal issue
+961,2024-12-20,Tourism & Local Economy,Ward-6,Resolved,4.1,5,Request for local merchant outdoor dining permit approval
+962,2024-12-21,Accessibility & Inclusion,Ward-12,Resolved,12.6,2,Request for sign-language interpreter at upcoming town council
+963,2024-12-21,Waste Management,Ward-11,In Progress,,,Illegal dumping of construction materials in empty lot
+964,2024-12-21,Citizen Engagement,Ward-1,Pending,,,Neighborhood association meeting room ventilation issue
+965,2024-12-21,Citizen Engagement,Ward-1,Resolved,4.5,4,Request for mobile voting registration kiosk at local mall
+966,2024-12-22,Waste Management,Ward-4,Pending,,,Missed residential garbage pickup route in northern sector
+967,2024-12-22,Energy & Utilities,Ward-15,In Progress,,,Exposed electrical wiring detected on street-utility box
+968,2024-12-22,Waste Management,Ward-14,Resolved,4.5,4,Illegal dumping of construction materials in empty lot
+969,2024-12-23,Waste Management,Ward-4,Resolved,1.9,3,Illegal dumping of construction materials in empty lot
+970,2024-12-23,Citizen Engagement,Ward-4,Resolved,4.2,5,Request to publish monthly local development project timeline
+971,2024-12-23,Public Safety,Ward-7,Resolved,2.2,4,"Streetlights broken near the community park, creating dark zones"
+972,2024-12-24,Education & Learning,Ward-13,Escalated,,,Request to expand adult digital literacy workshop enrollment
+973,2024-12-24,Environmental Sustainability,Ward-1,Resolved,4.5,5,Request for community tree canopy planting along sunny avenue
+974,2024-12-24,Waste Management,Ward-14,In Progress,,,Illegal dumping of construction materials in empty lot
+975,2024-12-24,Disaster Response,Ward-5,Resolved,1.8,5,Emergency siren speaker static noise during monthly test
+976,2024-12-25,Accessibility & Inclusion,Ward-3,Resolved,4.4,4,Request for sign-language interpreter at upcoming town council
+977,2024-12-25,Urban Mobility,Ward-12,Pending,,,Blocked bike lane reported on Maple Street due to construction vehicle
+978,2024-12-26,Education & Learning,Ward-10,Resolved,4.7,5,Broken computer stations in public community learning center
+979,2024-12-26,Public Safety,Ward-3,Pending,,,Broken safety railing on pedestrian footbridge over main road
+980,2024-12-26,Disaster Response,Ward-11,In Progress,,,"Storm drain inlet blocked with debris, causing street flooding"
+981,2024-12-27,Education & Learning,Ward-3,Pending,,,Request for community English-as-a-second-language (ESL) classes
+982,2024-12-28,Energy & Utilities,Ward-8,In Progress,,,Exposed electrical wiring detected on street-utility box
+983,2024-12-28,Public Safety,Ward-14,Pending,,,Emergency emergency call box at park trail malfunctioning
+984,2024-12-28,Public Safety,Ward-5,In Progress,,,Suspicious dumping of materials near warehouse district
+985,2024-12-28,Disaster Response,Ward-8,Resolved,2.6,5,Emergency flood barriers require sandbag reinforcement near river
+986,2024-12-29,Tourism & Local Economy,Ward-9,Resolved,4.4,3,Fallen tourism direction signage on downtown walking loop
+987,2024-12-30,Accessibility & Inclusion,Ward-11,Resolved,2.6,5,Public website accessibility scanner reporting contrast errors
+988,2024-12-30,Healthcare Access,Ward-2,In Progress,,,Request for hosting a community blood donation camp
+989,2024-12-30,Urban Mobility,Ward-12,Pending,,,Request for pedestrian crossing signal duration extension near school
+990,2024-12-31,Education & Learning,Ward-7,Resolved,4.3,3,School zone speed display sign not working on High Street
+991,2024-12-31,Public Safety,Ward-1,Pending,,,Blocked fire hydrant reported on Oak Avenue
+992,2024-12-31,Tourism & Local Economy,Ward-3,In Progress,,,Tourist information touchscreen kiosk frozen on main screen
+993,2025-01-01,Public Safety,Ward-4,Escalated,,,Emergency emergency call box at park trail malfunctioning
+994,2025-01-01,Education & Learning,Ward-5,Resolved,5.2,3,Inadequate study desks at neighborhood learning lab
+995,2025-01-01,Community Support,Ward-5,In Progress,,,Request for establishing a neighborhood youth mentorship program
+996,2025-01-01,Tourism & Local Economy,Ward-12,Pending,,,Request for visitor shuttle route details brochure distribution
+997,2025-01-01,Energy & Utilities,Ward-14,Pending,,,Water supply pressure drop reported in residential block
+998,2025-01-02,Urban Mobility,Ward-12,In Progress,,,Request for shared micro-mobility (e-scooters) dock zone expansion
+999,2025-01-02,Accessibility & Inclusion,Ward-14,Pending,,,Request for sign-language interpreter at upcoming town council
+1000,2025-01-02,Public Safety,Ward-3,Resolved,3.8,5,Request for street safety mirrors at blind intersection
+1001,2025-01-02,Environmental Sustainability,Ward-1,Pending,,,Pollen and dust monitoring station offline in Ward-5
+1002,2025-01-03,Citizen Engagement,Ward-7,Resolved,0.7,4,Citizen portal login failure during high-volume feedback hour
+1003,2025-01-03,Public Safety,Ward-5,In Progress,,,"Streetlights broken near the community park, creating dark zones"
+1004,2025-01-03,Citizen Engagement,Ward-10,Resolved,4.3,3,Request for community survey on neighborhood parking rules
+1005,2025-01-03,Urban Mobility,Ward-12,Resolved,6.4,2,Traffic congestion at main intersection blocking bus lanes during rush hour
+1006,2025-01-04,Energy & Utilities,Ward-15,In Progress,,,Smart water meter reporting incorrect high consumption alerts
+1007,2025-01-05,Public Safety,Ward-14,Resolved,2.9,4,Emergency emergency call box at park trail malfunctioning
+1008,2025-01-05,Community Support,Ward-11,Pending,,,Homeless shelter capacity alert system integration request
+1009,2025-01-06,Tourism & Local Economy,Ward-9,In Progress,,,Historical monument plaque graffiti reported near city center
+1010,2025-01-06,Urban Mobility,Ward-9,Resolved,2.1,3,Public transit delay on Subway Line 4 due to signal issue
+1011,2025-01-07,Accessibility & Inclusion,Ward-3,In Progress,,,Tactile paving missing or damaged on crosswalk sidewalk ramp
+1012,2025-01-07,Urban Mobility,Ward-6,Resolved,3.9,4,Blocked bike lane reported on Maple Street due to construction vehicle
+1013,2025-01-07,Community Support,Ward-2,Resolved,4.1,3,Donation dropbox overflowing at social services office
+1014,2025-01-07,Energy & Utilities,Ward-12,Escalated,,,Water supply pressure drop reported in residential block
+1015,2025-01-08,Healthcare Access,Ward-6,Resolved,2.0,5,Defibrillator unit (AED) missing or out-of-order in library lobby
+1016,2025-01-08,Urban Mobility,Ward-12,Resolved,5.1,3,Pothole on bus transit lane causing severe vehicle slowing
+1017,2025-01-08,Public Safety,Ward-12,Escalated,,,Blocked fire hydrant reported on Oak Avenue
+1018,2025-01-08,Energy & Utilities,Ward-8,Resolved,1.2,4,Smart water meter reporting incorrect high consumption alerts
+1019,2025-01-09,Accessibility & Inclusion,Ward-5,In Progress,,,Request for sign-language interpreter at upcoming town council
+1020,2025-01-09,Public Safety,Ward-1,Resolved,1.2,4,Emergency emergency call box at park trail malfunctioning
+1021,2025-01-09,Healthcare Access,Ward-10,Resolved,3.3,3,Out of stock report for key community pharmacy vaccines
+1022,2025-01-09,Disaster Response,Ward-7,Escalated,,,Emergency siren speaker static noise during monthly test
+1023,2025-01-09,Energy & Utilities,Ward-3,Resolved,0.5,5,Smart water meter reporting incorrect high consumption alerts
+1024,2025-01-10,Waste Management,Ward-10,Resolved,1.3,4,Request for hazardous household waste collection day event
+1025,2025-01-10,Accessibility & Inclusion,Ward-8,Resolved,5.9,3,Wheelchair access ramp cracked and broken at metro station entrance
+1026,2025-01-10,Urban Mobility,Ward-12,Resolved,10.4,3,Traffic congestion at main intersection blocking bus lanes during rush hour
+1027,2025-01-10,Healthcare Access,Ward-9,Pending,,,Request for hosting a community blood donation camp
+1028,2025-01-10,Community Support,Ward-8,Pending,,,Request for establishing a neighborhood youth mentorship program
+1029,2025-01-11,Healthcare Access,Ward-13,Resolved,3.7,5,Request for new community health counselor at youth clinic
+1030,2025-01-11,Accessibility & Inclusion,Ward-15,Resolved,2.0,5,Elevator out of service at municipal hall public records office
+1031,2025-01-12,Citizen Engagement,Ward-7,Escalated,,,Missing translation guides for public utility billing forms
+1032,2025-01-12,Citizen Engagement,Ward-6,Resolved,5.3,5,Citizen portal login failure during high-volume feedback hour
+1033,2025-01-12,Community Support,Ward-14,Pending,,,Community food pantry inventory running low on staples
+1034,2025-01-12,Urban Mobility,Ward-7,Resolved,3.8,5,Public transit delay on Subway Line 4 due to signal issue
+1035,2025-01-12,Community Support,Ward-11,Resolved,2.8,4,Community food pantry inventory running low on staples
+1036,2025-01-13,Accessibility & Inclusion,Ward-15,Resolved,1.2,5,Tactile paving missing or damaged on crosswalk sidewalk ramp
+1037,2025-01-13,Energy & Utilities,Ward-1,Resolved,2.4,5,Public solar charging station output power drop
+1038,2025-01-14,Waste Management,Ward-13,Resolved,1.3,4,Litter accumulation along walking trail near riverbed
+1039,2025-01-14,Public Safety,Ward-1,Resolved,4.2,5,Broken safety railing on pedestrian footbridge over main road
+1040,2025-01-14,Tourism & Local Economy,Ward-12,Pending,,,Request for visitor shuttle route details brochure distribution
+1041,2025-01-14,Healthcare Access,Ward-10,Resolved,1.4,4,Long wait times reported at the District-4 wellness clinic
+1042,2025-01-15,Accessibility & Inclusion,Ward-9,In Progress,,,Audible pedestrian crossing beacon silent at busy intersection
+1043,2025-01-15,Citizen Engagement,Ward-6,Resolved,4.6,3,Town hall venue booking request for neighborhood zoning review
+1044,2025-01-15,Citizen Engagement,Ward-4,Resolved,1.5,4,Request to publish monthly local development project timeline
+1045,2025-01-15,Environmental Sustainability,Ward-8,Resolved,1.3,5,Invasive weed growth reported in river conservation zone
+1046,2025-01-16,Urban Mobility,Ward-5,Resolved,5.1,5,Pothole on bus transit lane causing severe vehicle slowing
+1047,2025-01-17,Citizen Engagement,Ward-2,Resolved,0.9,3,Citizen portal login failure during high-volume feedback hour
+1048,2025-01-17,Energy & Utilities,Ward-13,Resolved,4.2,4,Request for residential energy auditing assistance
+1049,2025-01-17,Urban Mobility,Ward-9,Resolved,4.2,5,Pothole on bus transit lane causing severe vehicle slowing
+1050,2025-01-17,Urban Mobility,Ward-12,Resolved,10.6,3,Request to install a new EV charging station at the public parking lot
+1051,2025-01-17,Education & Learning,Ward-15,Resolved,2.7,3,Request for community English-as-a-second-language (ESL) classes
+1052,2025-01-17,Healthcare Access,Ward-8,Resolved,1.4,4,Wheelchair transport vehicle for hospital transit out of service
+1053,2025-01-17,Energy & Utilities,Ward-5,Pending,,,Request for residential energy auditing assistance
+1054,2025-01-18,Education & Learning,Ward-6,In Progress,,,Public library request for extended study hours during exam week
+1055,2025-01-18,Accessibility & Inclusion,Ward-12,Resolved,4.7,2,Request for sign-language interpreter at upcoming town council
+1056,2025-01-19,Energy & Utilities,Ward-2,Resolved,5.1,4,Streetlight LED retrofitting request to save energy
+1057,2025-01-19,Disaster Response,Ward-8,Pending,,,Request for community emergency response team (CERT) supplies
+1058,2025-01-20,Tourism & Local Economy,Ward-14,Resolved,4.4,5,Local business directory database offline on municipal site
+1059,2025-01-20,Healthcare Access,Ward-15,Resolved,0.5,3,Long wait times reported at the District-4 wellness clinic
+1060,2025-01-21,Citizen Engagement,Ward-14,Resolved,4.3,4,Missing translation guides for public utility billing forms
+1061,2025-01-21,Energy & Utilities,Ward-11,Escalated,,,Solar panel installation permit processing delay
+1062,2025-01-22,Public Safety,Ward-3,Resolved,5.3,4,Request for emergency evacuation drill schedule updates
+1063,2025-01-23,Disaster Response,Ward-10,In Progress,,,Emergency siren speaker static noise during monthly test
+1064,2025-01-23,Public Safety,Ward-14,Resolved,2.1,3,Emergency emergency call box at park trail malfunctioning
+1065,2025-01-23,Waste Management,Ward-11,Pending,,,Litter accumulation along walking trail near riverbed
+1066,2025-01-24,Citizen Engagement,Ward-6,Resolved,2.6,5,Town hall venue booking request for neighborhood zoning review
+1067,2025-01-24,Healthcare Access,Ward-1,Resolved,4.4,3,Out of stock report for key community pharmacy vaccines
+1068,2025-01-24,Waste Management,Ward-6,Resolved,5.0,5,Litter accumulation along walking trail near riverbed
+1069,2025-01-24,Citizen Engagement,Ward-8,Resolved,3.6,4,Request to publish monthly local development project timeline
+1070,2025-01-25,Energy & Utilities,Ward-8,Escalated,,,Water supply pressure drop reported in residential block
+1071,2025-01-25,Accessibility & Inclusion,Ward-7,Resolved,2.6,5,Disabled parking space lines faded and unclear near post office
+1072,2025-01-25,Urban Mobility,Ward-12,Resolved,12.5,2,Public transit delay on Subway Line 4 due to signal issue
+1073,2025-01-25,Public Safety,Ward-15,Pending,,,"Streetlights broken near the community park, creating dark zones"
+1074,2025-01-25,Tourism & Local Economy,Ward-13,Resolved,1.9,4,Public restroom at tourist plaza closed during festival weekend
+1075,2025-01-26,Disaster Response,Ward-10,Resolved,3.0,4,"Storm drain inlet blocked with debris, causing street flooding"
+1076,2025-01-26,Urban Mobility,Ward-6,Resolved,1.3,4,Request for pedestrian crossing signal duration extension near school
+1077,2025-01-26,Energy & Utilities,Ward-1,Resolved,5.0,3,Public solar charging station output power drop
+1078,2025-01-26,Disaster Response,Ward-8,Pending,,,Backup generator at emergency shelter in need of diesel refueling
+1079,2025-01-26,Accessibility & Inclusion,Ward-12,Escalated,,,Elevator out of service at municipal hall public records office
+1080,2025-01-27,Environmental Sustainability,Ward-11,Resolved,5.4,3,Pollen and dust monitoring station offline in Ward-5
+1081,2025-01-28,Disaster Response,Ward-8,In Progress,,,Emergency communications radio antenna alignment check needed
+1082,2025-01-28,Energy & Utilities,Ward-12,Escalated,,,Smart water meter reporting incorrect high consumption alerts
+1083,2025-01-28,Energy & Utilities,Ward-9,In Progress,,,Solar panel installation permit processing delay
+1084,2025-01-29,Disaster Response,Ward-8,Pending,,,"Storm drain inlet blocked with debris, causing street flooding"
+1085,2025-01-29,Healthcare Access,Ward-1,Pending,,,Long wait times reported at the District-4 wellness clinic
+1086,2025-01-29,Environmental Sustainability,Ward-5,Pending,,,Uncontrolled runoff from construction site washing into local creek
+1087,2025-01-30,Environmental Sustainability,Ward-8,Resolved,4.7,4,Request for local community garden water hookup permit
+1088,2025-01-30,Education & Learning,Ward-9,Escalated,,,Request for community English-as-a-second-language (ESL) classes
+1089,2025-01-31,Education & Learning,Ward-13,Resolved,3.9,4,Inadequate study desks at neighborhood learning lab
+1090,2025-02-01,Education & Learning,Ward-4,Resolved,0.9,4,Request for neighborhood after-school STEM program funding
+1091,2025-02-02,Tourism & Local Economy,Ward-7,Pending,,,Local business directory database offline on municipal site
+1092,2025-02-02,Education & Learning,Ward-14,Resolved,2.9,5,School zone speed display sign not working on High Street
+1093,2025-02-03,Environmental Sustainability,Ward-8,Resolved,3.9,3,Pollen and dust monitoring station offline in Ward-5
+1094,2025-02-03,Energy & Utilities,Ward-5,Resolved,3.9,4,Streetlight LED retrofitting request to save energy
+1095,2025-02-04,Energy & Utilities,Ward-7,Resolved,2.6,4,Streetlight LED retrofitting request to save energy
+1096,2025-02-06,Waste Management,Ward-15,Resolved,3.8,4,Request for public compost collection bin near market area
+1097,2025-02-06,Citizen Engagement,Ward-10,Pending,,,Request for community survey on neighborhood parking rules
+1098,2025-02-06,Community Support,Ward-6,Resolved,1.8,5,Public park bench request for senior gathering spot
+1099,2025-02-06,Citizen Engagement,Ward-4,Resolved,4.8,3,Public budget proposal feedback form system error on website
+1100,2025-02-06,Urban Mobility,Ward-1,Escalated,,,Request to install a new EV charging station at the public parking lot
+1101,2025-02-07,Public Safety,Ward-6,Pending,,,Suspicious dumping of materials near warehouse district
+1102,2025-02-08,Citizen Engagement,Ward-7,Pending,,,Town hall venue booking request for neighborhood zoning review
+1103,2025-02-09,Environmental Sustainability,Ward-10,Resolved,2.8,5,Air quality sensor indicating unusually high PM2.5 levels
+1104,2025-02-09,Disaster Response,Ward-6,Resolved,1.4,5,Emergency siren speaker static noise during monthly test
+1105,2025-02-09,Education & Learning,Ward-1,Resolved,4.3,5,Public library request for extended study hours during exam week
+1106,2025-02-09,Citizen Engagement,Ward-2,Resolved,2.7,4,Public budget proposal feedback form system error on website
+1107,2025-02-10,Waste Management,Ward-11,Resolved,6.0,4,Smart trash bin overflow reported on 5th Avenue shopping street
+1108,2025-02-10,Disaster Response,Ward-8,Escalated,,,Emergency siren speaker static noise during monthly test
+1109,2025-02-11,Tourism & Local Economy,Ward-14,Resolved,4.2,4,Historical monument plaque graffiti reported near city center
+1110,2025-02-11,Community Support,Ward-1,Escalated,,,Request for volunteer sign-up list for neighborhood cleanup
+1111,2025-02-12,Environmental Sustainability,Ward-7,Pending,,,Request for community tree canopy planting along sunny avenue
+1112,2025-02-12,Public Safety,Ward-14,Resolved,2.6,4,"Streetlights broken near the community park, creating dark zones"
+1113,2025-02-13,Waste Management,Ward-2,Resolved,1.9,4,Request for hazardous household waste collection day event
+1114,2025-02-14,Accessibility & Inclusion,Ward-6,Resolved,1.1,5,Wheelchair access ramp cracked and broken at metro station entrance
+1115,2025-02-14,Public Safety,Ward-12,Pending,,,Suspicious dumping of materials near warehouse district
+1116,2025-02-14,Accessibility & Inclusion,Ward-13,Escalated,,,Public website accessibility scanner reporting contrast errors
+1117,2025-02-14,Urban Mobility,Ward-14,Escalated,,,Public transit delay on Subway Line 4 due to signal issue
+1118,2025-02-15,Waste Management,Ward-11,Resolved,1.3,5,Request for public compost collection bin near market area
+1119,2025-02-15,Community Support,Ward-1,Pending,,,Request for establishing a neighborhood youth mentorship program
+1120,2025-02-16,Environmental Sustainability,Ward-10,Resolved,2.9,4,Uncontrolled runoff from construction site washing into local creek
+1121,2025-02-16,Waste Management,Ward-7,Resolved,3.6,4,Smart trash bin overflow reported on 5th Avenue shopping street
+1122,2025-02-16,Education & Learning,Ward-8,Resolved,3.7,3,Request to expand adult digital literacy workshop enrollment
+1123,2025-02-17,Tourism & Local Economy,Ward-11,Resolved,0.6,4,Local business directory database offline on municipal site
+1124,2025-02-17,Public Safety,Ward-4,In Progress,,,Blocked fire hydrant reported on Oak Avenue
+1125,2025-02-17,Public Safety,Ward-14,Resolved,3.2,5,Broken safety railing on pedestrian footbridge over main road
+1126,2025-02-17,Community Support,Ward-6,Resolved,3.6,3,Request for volunteer sign-up list for neighborhood cleanup
+1127,2025-02-18,Community Support,Ward-14,Resolved,1.2,5,Request for establishing a neighborhood youth mentorship program
+1128,2025-02-18,Tourism & Local Economy,Ward-3,Pending,,,Tourist information touchscreen kiosk frozen on main screen
+1129,2025-02-18,Disaster Response,Ward-9,Resolved,5.4,4,"Storm drain inlet blocked with debris, causing street flooding"
+1130,2025-02-18,Public Safety,Ward-3,Resolved,2.2,5,Request for emergency evacuation drill schedule updates
+1131,2025-02-18,Education & Learning,Ward-2,Resolved,2.3,5,Request for neighborhood after-school STEM program funding
+1132,2025-02-19,Energy & Utilities,Ward-2,Resolved,1.0,5,Public solar charging station output power drop
+1133,2025-02-19,Citizen Engagement,Ward-12,Resolved,11.5,1,Neighborhood association meeting room ventilation issue
+1134,2025-02-19,Community Support,Ward-6,Resolved,0.9,4,Homeless shelter capacity alert system integration request
+1135,2025-02-19,Public Safety,Ward-11,In Progress,,,Request for emergency evacuation drill schedule updates
+1136,2025-02-20,Disaster Response,Ward-4,In Progress,,,Evacuation route directional signs faded or covered by foliage
+1137,2025-02-20,Community Support,Ward-13,Resolved,2.6,3,Donation dropbox overflowing at social services office
+1138,2025-02-20,Education & Learning,Ward-6,Resolved,4.1,3,School zone speed display sign not working on High Street
+1139,2025-02-20,Waste Management,Ward-7,In Progress,,,Request for public compost collection bin near market area
+1140,2025-02-20,Urban Mobility,Ward-14,Pending,,,Request for pedestrian crossing signal duration extension near school
+1141,2025-02-20,Citizen Engagement,Ward-14,Pending,,,Public budget proposal feedback form system error on website
+1142,2025-02-22,Urban Mobility,Ward-4,Pending,,,Request for pedestrian crossing signal duration extension near school
+1143,2025-02-22,Public Safety,Ward-6,Resolved,0.7,3,Request for emergency evacuation drill schedule updates
+1144,2025-02-23,Public Safety,Ward-10,Resolved,1.2,5,Request to install security patrol check-points near neighborhood market
+1145,2025-02-24,Energy & Utilities,Ward-3,Escalated,,,Solar panel installation permit processing delay
+1146,2025-02-24,Environmental Sustainability,Ward-10,Pending,,,Request for public park biodiversity information signage
+1147,2025-02-24,Energy & Utilities,Ward-2,Resolved,2.8,5,Water supply pressure drop reported in residential block
+1148,2025-02-25,Urban Mobility,Ward-3,Pending,,,Request for pedestrian crossing signal duration extension near school
+1149,2025-02-25,Disaster Response,Ward-2,In Progress,,,Landslide risk fence damaged along hillside road after rain
+1150,2025-02-25,Environmental Sustainability,Ward-14,In Progress,,,Uncontrolled runoff from construction site washing into local creek
+1151,2025-02-25,Disaster Response,Ward-13,Resolved,3.8,5,Backup generator at emergency shelter in need of diesel refueling
+1152,2025-02-25,Public Safety,Ward-1,Resolved,1.2,4,Request for emergency evacuation drill schedule updates
+1153,2025-02-27,Citizen Engagement,Ward-6,Resolved,1.1,4,Request for mobile voting registration kiosk at local mall
+1154,2025-02-27,Disaster Response,Ward-14,Resolved,3.4,5,"Storm drain inlet blocked with debris, causing street flooding"
+1155,2025-02-27,Urban Mobility,Ward-12,Resolved,8.5,3,Request to install a new EV charging station at the public parking lot
+1156,2025-02-27,Energy & Utilities,Ward-14,Resolved,4.3,5,Request for residential energy auditing assistance
+1157,2025-02-27,Accessibility & Inclusion,Ward-9,Resolved,5.3,5,Request for wheelchair-accessible picnic tables in public park
+1158,2025-02-28,Environmental Sustainability,Ward-2,Resolved,1.1,5,Pollen and dust monitoring station offline in Ward-5
+1159,2025-02-28,Energy & Utilities,Ward-2,Pending,,,Request for residential energy auditing assistance
+1160,2025-02-28,Energy & Utilities,Ward-6,Resolved,4.9,4,Power fluctuation reported in smart grid segment-B
+1161,2025-02-28,Waste Management,Ward-3,Pending,,,Electronics recycling bin full at community center
+1162,2025-03-01,Citizen Engagement,Ward-4,Resolved,1.3,3,Citizen portal login failure during high-volume feedback hour
+1163,2025-03-01,Community Support,Ward-8,Resolved,3.6,5,Donation dropbox overflowing at social services office
+1164,2025-03-01,Energy & Utilities,Ward-2,Pending,,,Exposed electrical wiring detected on street-utility box
+1165,2025-03-01,Citizen Engagement,Ward-1,Resolved,3.2,4,Request to publish monthly local development project timeline
+1166,2025-03-02,Citizen Engagement,Ward-2,Resolved,3.1,3,Request for mobile voting registration kiosk at local mall
+1167,2025-03-03,Environmental Sustainability,Ward-6,Resolved,5.7,4,Request for community tree canopy planting along sunny avenue
+1168,2025-03-03,Tourism & Local Economy,Ward-15,In Progress,,,Fallen tourism direction signage on downtown walking loop
+1169,2025-03-04,Public Safety,Ward-5,Resolved,1.1,3,Request for emergency evacuation drill schedule updates
+1170,2025-03-05,Accessibility & Inclusion,Ward-5,Resolved,0.7,4,Elevator out of service at municipal hall public records office
+1171,2025-03-05,Disaster Response,Ward-11,Resolved,3.2,4,Evacuation route directional signs faded or covered by foliage
+1172,2025-03-05,Tourism & Local Economy,Ward-2,Resolved,5.5,4,Request for visitor shuttle route details brochure distribution
+1173,2025-03-05,Citizen Engagement,Ward-3,Pending,,,Town hall venue booking request for neighborhood zoning review
+1174,2025-03-06,Tourism & Local Economy,Ward-11,Pending,,,Public restroom at tourist plaza closed during festival weekend
+1175,2025-03-06,Energy & Utilities,Ward-14,In Progress,,,Power fluctuation reported in smart grid segment-B
+1176,2025-03-06,Citizen Engagement,Ward-7,Escalated,,,Public budget proposal feedback form system error on website
+1177,2025-03-06,Waste Management,Ward-8,In Progress,,,Request for hazardous household waste collection day event
+1178,2025-03-07,Environmental Sustainability,Ward-12,Pending,,,Request for community tree canopy planting along sunny avenue
+1179,2025-03-07,Waste Management,Ward-5,Resolved,4.3,4,Missed residential garbage pickup route in northern sector
+1180,2025-03-07,Urban Mobility,Ward-4,Resolved,4.6,3,Request for pedestrian crossing signal duration extension near school
+1181,2025-03-08,Community Support,Ward-8,Resolved,2.6,5,Request for establishing a neighborhood youth mentorship program
+1182,2025-03-08,Tourism & Local Economy,Ward-4,Resolved,1.3,4,Request for local merchant outdoor dining permit approval
+1183,2025-03-08,Public Safety,Ward-12,Resolved,4.7,2,Suspicious dumping of materials near warehouse district
+1184,2025-03-09,Community Support,Ward-3,Resolved,1.7,3,Donation dropbox overflowing at social services office
+1185,2025-03-09,Community Support,Ward-5,Pending,,,Community food pantry inventory running low on staples
+1186,2025-03-09,Disaster Response,Ward-11,Resolved,1.6,4,Backup generator at emergency shelter in need of diesel refueling
+1187,2025-03-09,Public Safety,Ward-4,Resolved,2.2,5,Broken safety railing on pedestrian footbridge over main road
+1188,2025-03-09,Healthcare Access,Ward-5,Pending,,,Wheelchair transport vehicle for hospital transit out of service
+1189,2025-03-09,Waste Management,Ward-13,Pending,,,Broken lid on public recycling receptacle attracting pests
+1190,2025-03-10,Community Support,Ward-8,In Progress,,,Request for volunteer sign-up list for neighborhood cleanup
+1191,2025-03-10,Accessibility & Inclusion,Ward-4,Resolved,1.4,3,Public website accessibility scanner reporting contrast errors
+1192,2025-03-11,Community Support,Ward-9,Resolved,4.0,4,Request for establishing a neighborhood youth mentorship program
+1193,2025-03-12,Healthcare Access,Ward-6,Resolved,4.5,5,Request for health wellness seminar in community auditorium
+1194,2025-03-13,Community Support,Ward-5,Resolved,0.9,5,Public park bench request for senior gathering spot
+1195,2025-03-13,Public Safety,Ward-10,Resolved,3.5,3,Request to install security patrol check-points near neighborhood market
+1196,2025-03-14,Disaster Response,Ward-3,Resolved,1.0,3,Emergency communications radio antenna alignment check needed
+1197,2025-03-14,Healthcare Access,Ward-13,Resolved,1.6,3,Request for mobile vaccine distribution unit at elderly care home
+1198,2025-03-14,Education & Learning,Ward-15,In Progress,,,Request to expand adult digital literacy workshop enrollment
+1199,2025-03-15,Energy & Utilities,Ward-8,Resolved,0.7,3,Exposed electrical wiring detected on street-utility box
+1200,2025-03-15,Education & Learning,Ward-13,Pending,,,Inadequate study desks at neighborhood learning lab
+1201,2025-03-15,Disaster Response,Ward-8,Escalated,,,Request for community emergency response team (CERT) supplies
+1202,2025-03-15,Waste Management,Ward-11,In Progress,,,Broken lid on public recycling receptacle attracting pests
+1203,2025-03-16,Healthcare Access,Ward-7,Resolved,1.8,4,Request for mobile vaccine distribution unit at elderly care home
+1204,2025-03-16,Public Safety,Ward-8,Resolved,2.6,4,Emergency emergency call box at park trail malfunctioning
+1205,2025-03-17,Education & Learning,Ward-15,Resolved,1.9,3,Request to expand adult digital literacy workshop enrollment
+1206,2025-03-18,Energy & Utilities,Ward-12,Pending,,,Power fluctuation reported in smart grid segment-B
+1207,2025-03-18,Citizen Engagement,Ward-15,Pending,,,Request for mobile voting registration kiosk at local mall
+1208,2025-03-19,Healthcare Access,Ward-1,Pending,,,Request for health wellness seminar in community auditorium
+1209,2025-03-21,Environmental Sustainability,Ward-8,Pending,,,Air quality sensor indicating unusually high PM2.5 levels
+1210,2025-03-21,Education & Learning,Ward-14,Resolved,2.3,5,School zone speed display sign not working on High Street
+1211,2025-03-21,Tourism & Local Economy,Ward-12,Pending,,,Historical monument plaque graffiti reported near city center
+1212,2025-03-21,Public Safety,Ward-5,Resolved,0.9,3,Request for emergency evacuation drill schedule updates
+1213,2025-03-21,Accessibility & Inclusion,Ward-8,Resolved,4.9,4,Request for sign-language interpreter at upcoming town council
+1214,2025-03-21,Disaster Response,Ward-4,Resolved,4.2,5,Backup generator at emergency shelter in need of diesel refueling
+1215,2025-03-21,Community Support,Ward-2,Resolved,3.9,4,Public park bench request for senior gathering spot
+1216,2025-03-22,Urban Mobility,Ward-14,Resolved,2.9,4,Request for shared micro-mobility (e-scooters) dock zone expansion
+1217,2025-03-22,Environmental Sustainability,Ward-8,Pending,,,Invasive weed growth reported in river conservation zone
+1218,2025-03-22,Tourism & Local Economy,Ward-2,Resolved,3.0,4,Request for temporary farmers market street closure permit
+1219,2025-03-22,Environmental Sustainability,Ward-8,Pending,,,Invasive weed growth reported in river conservation zone
+1220,2025-03-24,Urban Mobility,Ward-12,In Progress,,,Request to install a new EV charging station at the public parking lot
+1221,2025-03-24,Healthcare Access,Ward-13,Resolved,0.7,5,Wheelchair transport vehicle for hospital transit out of service
+1222,2025-03-24,Energy & Utilities,Ward-14,Pending,,,Exposed electrical wiring detected on street-utility box
+1223,2025-03-24,Education & Learning,Ward-10,In Progress,,,Broken computer stations in public community learning center
+1224,2025-03-24,Healthcare Access,Ward-14,Resolved,1.4,5,Request for health wellness seminar in community auditorium
+1225,2025-03-25,Accessibility & Inclusion,Ward-15,Resolved,2.7,4,Tactile paving missing or damaged on crosswalk sidewalk ramp
+1226,2025-03-25,Disaster Response,Ward-14,Resolved,1.9,4,Landslide risk fence damaged along hillside road after rain
+1227,2025-03-25,Tourism & Local Economy,Ward-15,In Progress,,,Local business directory database offline on municipal site
+1228,2025-03-26,Energy & Utilities,Ward-3,Resolved,3.2,5,Public solar charging station output power drop
+1229,2025-03-26,Waste Management,Ward-11,Pending,,,Electronics recycling bin full at community center
+1230,2025-03-27,Citizen Engagement,Ward-13,Resolved,3.4,5,Request to publish monthly local development project timeline
+1231,2025-03-27,Waste Management,Ward-3,Resolved,1.6,4,Request for hazardous household waste collection day event
+1232,2025-03-27,Citizen Engagement,Ward-7,Resolved,4.3,3,Town hall venue booking request for neighborhood zoning review
+1233,2025-03-27,Urban Mobility,Ward-12,Resolved,11.8,3,Public transit delay on Subway Line 4 due to signal issue
+1234,2025-03-28,Environmental Sustainability,Ward-7,Pending,,,Lawn sprinkler system in Central Park running during heavy rain
+1235,2025-03-28,Urban Mobility,Ward-12,Resolved,7.2,3,Blocked bike lane reported on Maple Street due to construction vehicle
+1236,2025-03-28,Disaster Response,Ward-15,In Progress,,,Evacuation route directional signs faded or covered by foliage
+1237,2025-03-28,Waste Management,Ward-12,Pending,,,Request for public compost collection bin near market area
+1238,2025-03-28,Waste Management,Ward-8,Resolved,5.2,5,Litter accumulation along walking trail near riverbed
+1239,2025-03-28,Community Support,Ward-15,In Progress,,,Public park bench request for senior gathering spot
+1240,2025-03-29,Waste Management,Ward-12,Pending,,,Missed residential garbage pickup route in northern sector
+1241,2025-03-29,Waste Management,Ward-9,Escalated,,,Broken lid on public recycling receptacle attracting pests
+1242,2025-03-29,Environmental Sustainability,Ward-15,Resolved,5.4,3,Lawn sprinkler system in Central Park running during heavy rain
+1243,2025-03-29,Energy & Utilities,Ward-15,Escalated,,,Power fluctuation reported in smart grid segment-B
+1244,2025-03-29,Healthcare Access,Ward-12,In Progress,,,Long wait times reported at the District-4 wellness clinic
+1245,2025-03-29,Community Support,Ward-11,Resolved,1.4,3,Request for volunteer sign-up list for neighborhood cleanup
+1246,2025-03-30,Disaster Response,Ward-13,Resolved,3.4,4,Request for community emergency response team (CERT) supplies
+1247,2025-03-30,Healthcare Access,Ward-15,In Progress,,,Request for hosting a community blood donation camp
+1248,2025-03-30,Education & Learning,Ward-5,Escalated,,,Request for community English-as-a-second-language (ESL) classes
+1249,2025-03-30,Public Safety,Ward-7,Resolved,3.2,5,Blocked fire hydrant reported on Oak Avenue
+1250,2025-03-30,Community Support,Ward-3,Resolved,4.0,5,Public park bench request for senior gathering spot
+1251,2025-03-30,Education & Learning,Ward-7,Pending,,,Inadequate study desks at neighborhood learning lab
+1252,2025-03-31,Public Safety,Ward-11,Resolved,0.9,4,Blocked fire hydrant reported on Oak Avenue
+1253,2025-03-31,Waste Management,Ward-2,Resolved,1.5,4,Missed residential garbage pickup route in northern sector
+1254,2025-03-31,Disaster Response,Ward-12,Pending,,,Backup generator at emergency shelter in need of diesel refueling
+1255,2025-03-31,Citizen Engagement,Ward-10,Resolved,4.8,3,Request to publish monthly local development project timeline
+1256,2025-03-31,Urban Mobility,Ward-13,Resolved,5.6,4,Blocked bike lane reported on Maple Street due to construction vehicle
+1257,2025-03-31,Healthcare Access,Ward-3,Pending,,,Out of stock report for key community pharmacy vaccines
+1258,2025-03-31,Waste Management,Ward-2,Resolved,1.2,5,Smart trash bin overflow reported on 5th Avenue shopping street
+1259,2025-04-01,Urban Mobility,Ward-12,Pending,,,Request for shared micro-mobility (e-scooters) dock zone expansion
+1260,2025-04-01,Environmental Sustainability,Ward-8,Resolved,1.6,5,Lawn sprinkler system in Central Park running during heavy rain
+1261,2025-04-01,Disaster Response,Ward-14,Resolved,4.7,5,Backup generator at emergency shelter in need of diesel refueling
+1262,2025-04-01,Waste Management,Ward-12,Resolved,6.1,1,Electronics recycling bin full at community center
+1263,2025-04-01,Tourism & Local Economy,Ward-9,Resolved,3.2,5,Historical monument plaque graffiti reported near city center
+1264,2025-04-02,Public Safety,Ward-10,Resolved,4.0,3,Emergency emergency call box at park trail malfunctioning
+1265,2025-04-02,Disaster Response,Ward-8,Resolved,0.7,4,Emergency siren speaker static noise during monthly test
+1266,2025-04-04,Tourism & Local Economy,Ward-5,In Progress,,,Request for temporary farmers market street closure permit
+1267,2025-04-05,Energy & Utilities,Ward-4,Resolved,3.8,4,Public solar charging station output power drop
+1268,2025-04-06,Community Support,Ward-5,Resolved,2.1,4,Donation dropbox overflowing at social services office
+1269,2025-04-07,Accessibility & Inclusion,Ward-1,Pending,,,Elevator out of service at municipal hall public records office
+1270,2025-04-07,Public Safety,Ward-3,Pending,,,Request for emergency evacuation drill schedule updates
+1271,2025-04-07,Citizen Engagement,Ward-5,Resolved,3.8,4,Request for community survey on neighborhood parking rules
+1272,2025-04-09,Public Safety,Ward-15,Resolved,4.9,4,Broken safety railing on pedestrian footbridge over main road
+1273,2025-04-09,Energy & Utilities,Ward-12,Resolved,8.7,3,Exposed electrical wiring detected on street-utility box
+1274,2025-04-09,Public Safety,Ward-3,Resolved,3.2,4,"Streetlights broken near the community park, creating dark zones"
+1275,2025-04-09,Disaster Response,Ward-8,Resolved,1.1,4,Emergency siren speaker static noise during monthly test
+1276,2025-04-09,Tourism & Local Economy,Ward-15,Resolved,4.4,5,Tourist information touchscreen kiosk frozen on main screen
+1277,2025-04-09,Tourism & Local Economy,Ward-10,Pending,,,Fallen tourism direction signage on downtown walking loop
+1278,2025-04-10,Public Safety,Ward-11,Pending,,,Broken safety railing on pedestrian footbridge over main road
+1279,2025-04-10,Public Safety,Ward-12,Pending,,,Suspicious dumping of materials near warehouse district
+1280,2025-04-11,Community Support,Ward-7,In Progress,,,Public park bench request for senior gathering spot
+1281,2025-04-11,Disaster Response,Ward-8,Pending,,,Landslide risk fence damaged along hillside road after rain
+1282,2025-04-11,Community Support,Ward-10,Resolved,3.3,4,Request to coordinate cooling center hours during heatwave
+1283,2025-04-11,Tourism & Local Economy,Ward-5,Resolved,3.7,5,Tourist information touchscreen kiosk frozen on main screen
+1284,2025-04-12,Waste Management,Ward-7,Pending,,,Missed residential garbage pickup route in northern sector
+1285,2025-04-13,Waste Management,Ward-1,Resolved,6.0,5,Request for public compost collection bin near market area
+1286,2025-04-13,Urban Mobility,Ward-12,In Progress,,,Request for pedestrian crossing signal duration extension near school
+1287,2025-04-13,Education & Learning,Ward-10,Resolved,0.8,4,Broken computer stations in public community learning center
+1288,2025-04-13,Public Safety,Ward-5,Resolved,2.7,5,Suspicious dumping of materials near warehouse district
+1289,2025-04-13,Healthcare Access,Ward-14,Pending,,,Defibrillator unit (AED) missing or out-of-order in library lobby
+1290,2025-04-13,Accessibility & Inclusion,Ward-12,Escalated,,,Wheelchair access ramp cracked and broken at metro station entrance
+1291,2025-04-13,Public Safety,Ward-13,Pending,,,Request for emergency evacuation drill schedule updates
+1292,2025-04-13,Healthcare Access,Ward-12,Resolved,9.2,3,Request for hosting a community blood donation camp
+1293,2025-04-14,Healthcare Access,Ward-3,Resolved,3.6,4,Request for new community health counselor at youth clinic
+1294,2025-04-14,Urban Mobility,Ward-12,Resolved,10.2,3,Broken ticket vending machine at Central Station metro entrance
+1295,2025-04-14,Tourism & Local Economy,Ward-15,Resolved,0.7,3,Request for visitor shuttle route details brochure distribution
+1296,2025-04-15,Community Support,Ward-7,Resolved,3.4,5,Request for establishing a neighborhood youth mentorship program
+1297,2025-04-15,Energy & Utilities,Ward-1,Resolved,0.7,5,Solar panel installation permit processing delay
+1298,2025-04-16,Waste Management,Ward-14,Pending,,,Missed residential garbage pickup route in northern sector
+1299,2025-04-16,Community Support,Ward-14,Pending,,,Request to coordinate cooling center hours during heatwave
+1300,2025-04-17,Tourism & Local Economy,Ward-5,Pending,,,Historical monument plaque graffiti reported near city center
+1301,2025-04-17,Healthcare Access,Ward-5,Pending,,,Wheelchair transport vehicle for hospital transit out of service
+1302,2025-04-17,Healthcare Access,Ward-13,Resolved,3.7,4,Request for new community health counselor at youth clinic
+1303,2025-04-17,Energy & Utilities,Ward-4,Pending,,,Exposed electrical wiring detected on street-utility box
+1304,2025-04-17,Community Support,Ward-6,Resolved,2.0,4,Request for establishing a neighborhood youth mentorship program
+1305,2025-04-18,Community Support,Ward-4,Resolved,2.6,4,Request for establishing a neighborhood youth mentorship program
+1306,2025-04-18,Healthcare Access,Ward-14,Resolved,1.0,5,Request for mobile vaccine distribution unit at elderly care home
+1307,2025-04-20,Tourism & Local Economy,Ward-13,In Progress,,,Local business directory database offline on municipal site
+1308,2025-04-20,Community Support,Ward-11,Resolved,1.2,5,Donation dropbox overflowing at social services office
+1309,2025-04-20,Energy & Utilities,Ward-5,Resolved,5.7,5,Request for residential energy auditing assistance
+1310,2025-04-21,Community Support,Ward-13,Resolved,3.8,5,Request for volunteer sign-up list for neighborhood cleanup
+1311,2025-04-21,Environmental Sustainability,Ward-9,In Progress,,,Lawn sprinkler system in Central Park running during heavy rain
+1312,2025-04-21,Citizen Engagement,Ward-4,Resolved,5.4,4,Neighborhood association meeting room ventilation issue
+1313,2025-04-21,Accessibility & Inclusion,Ward-8,Resolved,2.5,4,Disabled parking space lines faded and unclear near post office
+1314,2025-04-22,Public Safety,Ward-8,Resolved,1.0,4,Request to install security patrol check-points near neighborhood market
+1315,2025-04-23,Disaster Response,Ward-10,Escalated,,,Backup generator at emergency shelter in need of diesel refueling
+1316,2025-04-24,Public Safety,Ward-5,Pending,,,Request for street safety mirrors at blind intersection
+1317,2025-04-25,Education & Learning,Ward-11,In Progress,,,Damaged playground equipment at local schoolyard public hours
+1318,2025-04-25,Waste Management,Ward-6,Resolved,0.8,5,Electronics recycling bin full at community center
+1319,2025-04-25,Citizen Engagement,Ward-10,Pending,,,Citizen portal login failure during high-volume feedback hour
+1320,2025-04-25,Disaster Response,Ward-7,Resolved,2.3,3,Emergency flood barriers require sandbag reinforcement near river
+1321,2025-04-26,Environmental Sustainability,Ward-7,Resolved,2.0,4,Air quality sensor indicating unusually high PM2.5 levels
+1322,2025-04-26,Environmental Sustainability,Ward-7,Resolved,5.4,4,Lawn sprinkler system in Central Park running during heavy rain
+1323,2025-04-27,Community Support,Ward-12,Resolved,6.3,2,Community food pantry inventory running low on staples
+1324,2025-04-27,Urban Mobility,Ward-4,Resolved,5.1,4,Request for shared micro-mobility (e-scooters) dock zone expansion
+1325,2025-04-28,Public Safety,Ward-7,Resolved,5.5,5,Request to install security patrol check-points near neighborhood market
+1326,2025-04-29,Education & Learning,Ward-13,Resolved,1.0,5,Inadequate study desks at neighborhood learning lab
+1327,2025-04-29,Tourism & Local Economy,Ward-10,In Progress,,,Historical monument plaque graffiti reported near city center
+1328,2025-04-29,Education & Learning,Ward-5,In Progress,,,Broken computer stations in public community learning center
+1329,2025-04-29,Public Safety,Ward-13,Resolved,3.2,5,Request to install security patrol check-points near neighborhood market
+1330,2025-04-29,Accessibility & Inclusion,Ward-12,Resolved,12.4,1,Wheelchair access ramp cracked and broken at metro station entrance
+1331,2025-04-30,Healthcare Access,Ward-3,Pending,,,Out of stock report for key community pharmacy vaccines
+1332,2025-04-30,Citizen Engagement,Ward-3,Pending,,,Request for community survey on neighborhood parking rules
+1333,2025-04-30,Environmental Sustainability,Ward-12,Escalated,,,Lawn sprinkler system in Central Park running during heavy rain
+1334,2025-04-30,Education & Learning,Ward-12,In Progress,,,Inadequate study desks at neighborhood learning lab
+1335,2025-05-01,Environmental Sustainability,Ward-11,In Progress,,,Air quality sensor indicating unusually high PM2.5 levels
+1336,2025-05-01,Disaster Response,Ward-2,Resolved,5.2,3,"Storm drain inlet blocked with debris, causing street flooding"
+1337,2025-05-01,Healthcare Access,Ward-9,Resolved,5.6,5,Out of stock report for key community pharmacy vaccines
+1338,2025-05-01,Healthcare Access,Ward-10,Resolved,4.4,4,Request for new community health counselor at youth clinic
+1339,2025-05-01,Accessibility & Inclusion,Ward-1,Escalated,,,Public website accessibility scanner reporting contrast errors
+1340,2025-05-02,Citizen Engagement,Ward-13,Escalated,,,Neighborhood association meeting room ventilation issue
+1341,2025-05-02,Citizen Engagement,Ward-9,Resolved,5.8,5,Request to publish monthly local development project timeline
+1342,2025-05-02,Community Support,Ward-4,Resolved,2.0,4,Request for establishing a neighborhood youth mentorship program
+1343,2025-05-02,Tourism & Local Economy,Ward-3,Resolved,4.2,5,Local business directory database offline on municipal site
+1344,2025-05-02,Tourism & Local Economy,Ward-12,Resolved,10.7,3,Historical monument plaque graffiti reported near city center
+1345,2025-05-03,Waste Management,Ward-1,Resolved,1.8,5,Electronics recycling bin full at community center
+1346,2025-05-03,Environmental Sustainability,Ward-13,Resolved,1.8,3,Air quality sensor indicating unusually high PM2.5 levels
+1347,2025-05-04,Public Safety,Ward-7,Resolved,3.7,5,Request for emergency evacuation drill schedule updates
+1348,2025-05-04,Accessibility & Inclusion,Ward-3,Resolved,3.4,4,Public website accessibility scanner reporting contrast errors
+1349,2025-05-04,Healthcare Access,Ward-12,Escalated,,,Request for health wellness seminar in community auditorium
+1350,2025-05-04,Accessibility & Inclusion,Ward-7,In Progress,,,Wheelchair access ramp cracked and broken at metro station entrance
+1351,2025-05-04,Environmental Sustainability,Ward-11,In Progress,,,Lawn sprinkler system in Central Park running during heavy rain
+1352,2025-05-04,Urban Mobility,Ward-11,Resolved,4.2,3,Pothole on bus transit lane causing severe vehicle slowing
+1353,2025-05-04,Tourism & Local Economy,Ward-8,Resolved,5.8,3,Request for temporary farmers market street closure permit
+1354,2025-05-05,Citizen Engagement,Ward-11,Resolved,1.4,4,Town hall venue booking request for neighborhood zoning review
+1355,2025-05-06,Education & Learning,Ward-1,Resolved,4.0,5,Request to expand adult digital literacy workshop enrollment
+1356,2025-05-06,Citizen Engagement,Ward-6,Pending,,,Citizen portal login failure during high-volume feedback hour
+1357,2025-05-06,Tourism & Local Economy,Ward-3,Pending,,,Fallen tourism direction signage on downtown walking loop
+1358,2025-05-06,Waste Management,Ward-12,Resolved,13.0,3,Missed residential garbage pickup route in northern sector
+1359,2025-05-07,Public Safety,Ward-7,Resolved,3.1,4,Blocked fire hydrant reported on Oak Avenue
+1360,2025-05-08,Environmental Sustainability,Ward-8,Escalated,,,Invasive weed growth reported in river conservation zone
+1361,2025-05-08,Healthcare Access,Ward-14,Resolved,1.3,4,Out of stock report for key community pharmacy vaccines
+1362,2025-05-08,Waste Management,Ward-8,In Progress,,,Broken lid on public recycling receptacle attracting pests
+1363,2025-05-08,Public Safety,Ward-6,Pending,,,Blocked fire hydrant reported on Oak Avenue
+1364,2025-05-09,Tourism & Local Economy,Ward-1,Resolved,3.5,3,Request for visitor shuttle route details brochure distribution
+1365,2025-05-09,Waste Management,Ward-2,Resolved,4.3,4,Litter accumulation along walking trail near riverbed
+1366,2025-05-09,Accessibility & Inclusion,Ward-3,Pending,,,Tactile paving missing or damaged on crosswalk sidewalk ramp
+1367,2025-05-09,Healthcare Access,Ward-9,Resolved,1.9,4,Defibrillator unit (AED) missing or out-of-order in library lobby
+1368,2025-05-09,Healthcare Access,Ward-4,Resolved,3.2,5,Request for mobile vaccine distribution unit at elderly care home
+1369,2025-05-09,Community Support,Ward-8,Resolved,2.7,5,Donation dropbox overflowing at social services office
+1370,2025-05-10,Citizen Engagement,Ward-14,Pending,,,Request for mobile voting registration kiosk at local mall
+1371,2025-05-11,Tourism & Local Economy,Ward-5,Resolved,4.4,4,Request for temporary farmers market street closure permit
+1372,2025-05-11,Public Safety,Ward-11,Pending,,,"Streetlights broken near the community park, creating dark zones"
+1373,2025-05-11,Community Support,Ward-9,Resolved,4.3,3,Donation dropbox overflowing at social services office
+1374,2025-05-11,Accessibility & Inclusion,Ward-12,Pending,,,Request for sign-language interpreter at upcoming town council
+1375,2025-05-12,Urban Mobility,Ward-2,Resolved,2.1,3,Traffic congestion at main intersection blocking bus lanes during rush hour
+1376,2025-05-13,Accessibility & Inclusion,Ward-12,Resolved,10.6,1,Request for sign-language interpreter at upcoming town council
+1377,2025-05-13,Tourism & Local Economy,Ward-3,Pending,,,Local business directory database offline on municipal site
+1378,2025-05-13,Accessibility & Inclusion,Ward-12,Pending,,,Audible pedestrian crossing beacon silent at busy intersection
+1379,2025-05-13,Public Safety,Ward-6,Resolved,5.0,3,Request for street safety mirrors at blind intersection
+1380,2025-05-13,Tourism & Local Economy,Ward-3,Resolved,4.0,4,Public restroom at tourist plaza closed during festival weekend
+1381,2025-05-13,Public Safety,Ward-12,Resolved,4.4,1,Request for street safety mirrors at blind intersection
+1382,2025-05-13,Environmental Sustainability,Ward-12,Pending,,,Invasive weed growth reported in river conservation zone
+1383,2025-05-14,Public Safety,Ward-11,Resolved,3.5,4,Request for street safety mirrors at blind intersection
+1384,2025-05-14,Education & Learning,Ward-9,Resolved,3.7,4,Public library request for extended study hours during exam week
+1385,2025-05-15,Education & Learning,Ward-14,Resolved,0.6,4,Inadequate study desks at neighborhood learning lab
+1386,2025-05-15,Public Safety,Ward-6,Resolved,5.0,5,Broken safety railing on pedestrian footbridge over main road
+1387,2025-05-15,Public Safety,Ward-13,Pending,,,Request for emergency evacuation drill schedule updates
+1388,2025-05-16,Healthcare Access,Ward-9,Resolved,2.3,5,Request for health wellness seminar in community auditorium
+1389,2025-05-16,Community Support,Ward-14,Resolved,3.3,4,Request to coordinate cooling center hours during heatwave
+1390,2025-05-16,Public Safety,Ward-12,Pending,,,Blocked fire hydrant reported on Oak Avenue
+1391,2025-05-17,Citizen Engagement,Ward-2,Resolved,2.7,4,Town hall venue booking request for neighborhood zoning review
+1392,2025-05-17,Citizen Engagement,Ward-12,In Progress,,,Request for community survey on neighborhood parking rules
+1393,2025-05-17,Healthcare Access,Ward-6,Resolved,1.0,5,Long wait times reported at the District-4 wellness clinic
+1394,2025-05-17,Citizen Engagement,Ward-7,In Progress,,,Request for mobile voting registration kiosk at local mall
+1395,2025-05-17,Accessibility & Inclusion,Ward-2,Resolved,2.8,5,Disabled parking space lines faded and unclear near post office
+1396,2025-05-17,Citizen Engagement,Ward-10,Resolved,1.0,5,Citizen portal login failure during high-volume feedback hour
+1397,2025-05-18,Public Safety,Ward-6,Resolved,2.3,3,Request for street safety mirrors at blind intersection
+1398,2025-05-18,Energy & Utilities,Ward-5,Pending,,,Water supply pressure drop reported in residential block
+1399,2025-05-18,Citizen Engagement,Ward-15,In Progress,,,Request for mobile voting registration kiosk at local mall
+1400,2025-05-18,Urban Mobility,Ward-12,Pending,,,Public transit delay on Subway Line 4 due to signal issue
+1401,2025-05-19,Public Safety,Ward-4,In Progress,,,Request for emergency evacuation drill schedule updates
+1402,2025-05-19,Accessibility & Inclusion,Ward-12,Resolved,4.6,3,Request for sign-language interpreter at upcoming town council
+1403,2025-05-19,Disaster Response,Ward-9,Escalated,,,Emergency flood barriers require sandbag reinforcement near river
+1404,2025-05-20,Citizen Engagement,Ward-11,In Progress,,,Citizen portal login failure during high-volume feedback hour
+1405,2025-05-20,Environmental Sustainability,Ward-8,Resolved,0.6,5,Pollen and dust monitoring station offline in Ward-5
+1406,2025-05-21,Public Safety,Ward-12,Resolved,14.4,2,Broken safety railing on pedestrian footbridge over main road
+1407,2025-05-22,Accessibility & Inclusion,Ward-5,Pending,,,Audible pedestrian crossing beacon silent at busy intersection
+1408,2025-05-22,Accessibility & Inclusion,Ward-12,Pending,,,Audible pedestrian crossing beacon silent at busy intersection
+1409,2025-05-22,Education & Learning,Ward-11,Resolved,1.8,5,Public library request for extended study hours during exam week
+1410,2025-05-24,Citizen Engagement,Ward-13,Escalated,,,Public budget proposal feedback form system error on website
+1411,2025-05-25,Community Support,Ward-9,Pending,,,Request for volunteer sign-up list for neighborhood cleanup
+1412,2025-05-25,Accessibility & Inclusion,Ward-5,Resolved,1.0,4,Request for wheelchair-accessible picnic tables in public park
+1413,2025-05-25,Citizen Engagement,Ward-2,Escalated,,,Missing translation guides for public utility billing forms
+1414,2025-05-25,Tourism & Local Economy,Ward-15,Resolved,2.1,5,Historical monument plaque graffiti reported near city center
+1415,2025-05-25,Community Support,Ward-3,Pending,,,Homeless shelter capacity alert system integration request
+1416,2025-05-25,Tourism & Local Economy,Ward-8,Pending,,,Public restroom at tourist plaza closed during festival weekend
+1417,2025-05-26,Accessibility & Inclusion,Ward-12,In Progress,,,Disabled parking space lines faded and unclear near post office
+1418,2025-05-26,Education & Learning,Ward-5,In Progress,,,Inadequate study desks at neighborhood learning lab
+1419,2025-05-27,Community Support,Ward-8,Resolved,2.8,4,Public park bench request for senior gathering spot
+1420,2025-05-27,Accessibility & Inclusion,Ward-12,Pending,,,Public website accessibility scanner reporting contrast errors
+1421,2025-05-28,Healthcare Access,Ward-8,Resolved,5.4,4,Long wait times reported at the District-4 wellness clinic
+1422,2025-05-29,Waste Management,Ward-7,Escalated,,,Electronics recycling bin full at community center
+1423,2025-05-29,Waste Management,Ward-5,Resolved,2.3,4,Request for hazardous household waste collection day event
+1424,2025-05-30,Urban Mobility,Ward-2,Pending,,,Public transit delay on Subway Line 4 due to signal issue
+1425,2025-05-31,Energy & Utilities,Ward-15,Resolved,5.2,4,Request for residential energy auditing assistance
+1426,2025-05-31,Citizen Engagement,Ward-4,In Progress,,,Request to publish monthly local development project timeline
+1427,2025-05-31,Tourism & Local Economy,Ward-14,Resolved,1.0,4,Public restroom at tourist plaza closed during festival weekend
+1428,2025-05-31,Environmental Sustainability,Ward-9,Resolved,5.7,3,Invasive weed growth reported in river conservation zone
+1429,2025-05-31,Environmental Sustainability,Ward-6,Resolved,2.7,5,Request for public park biodiversity information signage
+1430,2025-06-01,Tourism & Local Economy,Ward-7,Pending,,,Request for visitor shuttle route details brochure distribution
+1431,2025-06-01,Public Safety,Ward-14,Resolved,3.9,4,"Streetlights broken near the community park, creating dark zones"
+1432,2025-06-03,Accessibility & Inclusion,Ward-8,Resolved,2.6,4,Wheelchair access ramp cracked and broken at metro station entrance
+1433,2025-06-03,Public Safety,Ward-12,Pending,,,Emergency emergency call box at park trail malfunctioning
+1434,2025-06-04,Community Support,Ward-14,Resolved,4.7,5,Request for establishing a neighborhood youth mentorship program
+1435,2025-06-04,Citizen Engagement,Ward-1,Resolved,4.1,4,Citizen portal login failure during high-volume feedback hour
+1436,2025-06-05,Waste Management,Ward-9,Resolved,2.3,4,Litter accumulation along walking trail near riverbed
+1437,2025-06-05,Education & Learning,Ward-10,Resolved,3.6,4,Public library request for extended study hours during exam week
+1438,2025-06-07,Citizen Engagement,Ward-11,Resolved,3.3,5,Request for community survey on neighborhood parking rules
+1439,2025-06-07,Disaster Response,Ward-7,Resolved,1.4,4,Evacuation route directional signs faded or covered by foliage
+1440,2025-06-07,Urban Mobility,Ward-12,Escalated,,,Pothole on bus transit lane causing severe vehicle slowing
+1441,2025-06-07,Disaster Response,Ward-3,Resolved,4.8,4,Evacuation route directional signs faded or covered by foliage
+1442,2025-06-08,Energy & Utilities,Ward-1,Resolved,3.5,4,Solar panel installation permit processing delay
+1443,2025-06-08,Environmental Sustainability,Ward-15,Resolved,1.7,4,Invasive weed growth reported in river conservation zone
+1444,2025-06-09,Waste Management,Ward-11,Resolved,4.3,3,Litter accumulation along walking trail near riverbed
+1445,2025-06-09,Public Safety,Ward-7,Resolved,4.1,4,Emergency emergency call box at park trail malfunctioning
+1446,2025-06-10,Urban Mobility,Ward-4,Resolved,3.9,4,Request for shared micro-mobility (e-scooters) dock zone expansion
+1447,2025-06-10,Public Safety,Ward-9,Resolved,2.3,3,Broken safety railing on pedestrian footbridge over main road
+1448,2025-06-11,Healthcare Access,Ward-15,Pending,,,Defibrillator unit (AED) missing or out-of-order in library lobby
+1449,2025-06-11,Disaster Response,Ward-15,In Progress,,,Emergency siren speaker static noise during monthly test
+1450,2025-06-12,Urban Mobility,Ward-12,Pending,,,Broken ticket vending machine at Central Station metro entrance
+1451,2025-06-12,Tourism & Local Economy,Ward-4,Pending,,,Tourist information touchscreen kiosk frozen on main screen
+1452,2025-06-13,Disaster Response,Ward-8,Pending,,,Evacuation route directional signs faded or covered by foliage
+1453,2025-06-13,Accessibility & Inclusion,Ward-5,Resolved,5.2,3,Disabled parking space lines faded and unclear near post office
+1454,2025-06-14,Citizen Engagement,Ward-9,Resolved,5.2,4,Town hall venue booking request for neighborhood zoning review
+1455,2025-06-14,Waste Management,Ward-8,In Progress,,,Request for hazardous household waste collection day event
+1456,2025-06-14,Environmental Sustainability,Ward-8,Resolved,3.3,4,Pollen and dust monitoring station offline in Ward-5
+1457,2025-06-14,Environmental Sustainability,Ward-7,Resolved,5.5,3,Invasive weed growth reported in river conservation zone
+1458,2025-06-15,Environmental Sustainability,Ward-2,Resolved,6.0,3,Request for community tree canopy planting along sunny avenue
+1459,2025-06-15,Accessibility & Inclusion,Ward-7,Resolved,4.2,5,Elevator out of service at municipal hall public records office
+1460,2025-06-15,Accessibility & Inclusion,Ward-12,Resolved,7.8,3,Audible pedestrian crossing beacon silent at busy intersection
+1461,2025-06-15,Public Safety,Ward-12,Resolved,8.2,1,Request for emergency evacuation drill schedule updates
+1462,2025-06-16,Environmental Sustainability,Ward-11,Pending,,,Request for public park biodiversity information signage
+1463,2025-06-17,Environmental Sustainability,Ward-1,Resolved,3.1,4,Uncontrolled runoff from construction site washing into local creek
+1464,2025-06-17,Education & Learning,Ward-5,Resolved,3.6,4,Request for community English-as-a-second-language (ESL) classes
+1465,2025-06-17,Citizen Engagement,Ward-3,Resolved,0.6,5,Request for mobile voting registration kiosk at local mall
+1466,2025-06-17,Public Safety,Ward-8,Pending,,,Request to install security patrol check-points near neighborhood market
+1467,2025-06-17,Environmental Sustainability,Ward-1,Resolved,4.3,5,Invasive weed growth reported in river conservation zone
+1468,2025-06-17,Energy & Utilities,Ward-13,Resolved,5.2,4,Smart water meter reporting incorrect high consumption alerts
+1469,2025-06-17,Waste Management,Ward-8,Pending,,,Illegal dumping of construction materials in empty lot
+1470,2025-06-18,Education & Learning,Ward-8,Resolved,1.3,5,Damaged playground equipment at local schoolyard public hours
+1471,2025-06-19,Energy & Utilities,Ward-15,Resolved,5.2,5,Request for residential energy auditing assistance
+1472,2025-06-19,Public Safety,Ward-7,Pending,,,"Streetlights broken near the community park, creating dark zones"
+1473,2025-06-19,Citizen Engagement,Ward-12,Pending,,,Request for community survey on neighborhood parking rules
+1474,2025-06-19,Waste Management,Ward-12,Resolved,12.2,1,Illegal dumping of construction materials in empty lot
+1475,2025-06-20,Education & Learning,Ward-2,Resolved,2.9,5,Broken computer stations in public community learning center
+1476,2025-06-20,Healthcare Access,Ward-15,Escalated,,,Wheelchair transport vehicle for hospital transit out of service
+1477,2025-06-20,Community Support,Ward-12,In Progress,,,Request to coordinate cooling center hours during heatwave
+1478,2025-06-21,Disaster Response,Ward-14,Resolved,1.8,3,Request for community emergency response team (CERT) supplies
+1479,2025-06-21,Community Support,Ward-11,In Progress,,,Senior citizen lunch program delivery van flat tire
+1480,2025-06-21,Tourism & Local Economy,Ward-9,Resolved,3.0,5,Request for local merchant outdoor dining permit approval
+1481,2025-06-21,Energy & Utilities,Ward-12,Pending,,,Smart water meter reporting incorrect high consumption alerts
+1482,2025-06-22,Tourism & Local Economy,Ward-10,Pending,,,Request for temporary farmers market street closure permit
+1483,2025-06-22,Accessibility & Inclusion,Ward-15,Resolved,5.0,5,Audible pedestrian crossing beacon silent at busy intersection
+1484,2025-06-23,Public Safety,Ward-9,Resolved,2.5,3,Emergency emergency call box at park trail malfunctioning
+1485,2025-06-23,Disaster Response,Ward-2,Resolved,5.4,3,Emergency communications radio antenna alignment check needed
+1486,2025-06-24,Energy & Utilities,Ward-13,Resolved,2.2,3,Solar panel installation permit processing delay
+1487,2025-06-25,Environmental Sustainability,Ward-2,Pending,,,Air quality sensor indicating unusually high PM2.5 levels
+1488,2025-06-25,Urban Mobility,Ward-2,In Progress,,,Request for pedestrian crossing signal duration extension near school
+1489,2025-06-25,Urban Mobility,Ward-2,In Progress,,,Public transit delay on Subway Line 4 due to signal issue
+1490,2025-06-25,Public Safety,Ward-12,Pending,,,Request for street safety mirrors at blind intersection
+1491,2025-06-26,Community Support,Ward-9,Escalated,,,Request for volunteer sign-up list for neighborhood cleanup
+1492,2025-06-26,Energy & Utilities,Ward-3,In Progress,,,Streetlight LED retrofitting request to save energy
+1493,2025-06-27,Urban Mobility,Ward-2,In Progress,,,Pothole on bus transit lane causing severe vehicle slowing
+1494,2025-06-27,Healthcare Access,Ward-9,Resolved,1.5,4,Long wait times reported at the District-4 wellness clinic
+1495,2025-06-27,Citizen Engagement,Ward-4,Resolved,0.9,5,Request for mobile voting registration kiosk at local mall
+1496,2025-06-27,Environmental Sustainability,Ward-10,Pending,,,Pollen and dust monitoring station offline in Ward-5
+1497,2025-06-28,Tourism & Local Economy,Ward-8,Pending,,,Fallen tourism direction signage on downtown walking loop
+1498,2025-06-29,Disaster Response,Ward-12,Pending,,,Emergency communications radio antenna alignment check needed
+1499,2025-06-29,Disaster Response,Ward-15,Resolved,5.7,5,Request for community emergency response team (CERT) supplies
+1500,2025-06-29,Education & Learning,Ward-12,Resolved,11.0,3,Inadequate study desks at neighborhood learning lab

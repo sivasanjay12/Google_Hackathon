@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CityPulse — Smart City Solution Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+<style>
+:root{
+
+  --bg:#0B0E1A; --surface:rgba(255,255,255,0.045); --border:rgba(255,255,255,0.09);
+  --cyan:#00D4FF; --violet:#7C3AED; --emerald:#10B981; --amber:#FFB020; --coral:#FF5D5D;
+  --text:#E8EAF2; --muted:#8B93A7;
+}
+[data-theme="light"]{
+  --bg:#F3F4F8; --surface:rgba(10,14,30,0.04); --border:rgba(10,14,30,0.08);
+  --text:#12141F; --muted:#5A607A;
+}
+*{box-sizing:border-box; margin:0; padding:0;}
+body{
+  background:var(--bg); color:var(--text); font-family:'Inter',sans-serif;
+  min-height:100vh; overflow-x:hidden; transition:background .4s,color .4s;
+}
+#grid{position:fixed; inset:0; z-index:0; opacity:.55;}
+.wrap{position:relative; z-index:1; max-width:1320px; margin:0 auto; padding:28px 24px 80px;}
+header{display:flex; align-items:center; justify-content:space-between; margin-bottom:28px;}
+.logo{display:flex; align-items:center; gap:10px; font-family:'Space Grotesk'; font-weight:700; font-size:22px;}
+.logo .dot{width:12px; height:12px; border-radius:50%; background:linear-gradient(135deg,var(--cyan),var(--violet)); box-shadow:0 0 16px var(--cyan); animation:pulseDot 2s infinite;}
+@keyframes pulseDot{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.4);opacity:.6}}
+.toggle{cursor:pointer; border:1px solid var(--border); background:var(--surface); color:var(--text); padding:9px 14px; border-radius:999px; font-size:13px; backdrop-filter:blur(12px); transition:.2s;}
+.toggle:hover{border-color:var(--cyan); transform:translateY(-1px);}
+
+.askbar{display:flex; gap:10px; background:var(--surface); border:1px solid var(--border); border-radius:18px; padding:8px; backdrop-filter:blur(16px); margin-bottom:26px; box-shadow:0 8px 32px rgba(0,0,0,.25);}
+.askbar input{flex:1; background:transparent; border:none; outline:none; color:var(--text); font-size:15px; padding:12px 14px;}
+.askbar select{background:transparent; border:1px solid var(--border); color:var(--muted); border-radius:10px; font-size:12px; padding:6px;}
+.askbar button{background:linear-gradient(135deg,var(--cyan),var(--violet)); border:none; color:#fff; font-weight:600; padding:0 22px; border-radius:12px; cursor:pointer; transition:.2s; font-size:14px;}
+.askbar button:hover{filter:brightness(1.1); transform:translateY(-1px);}
+.chips{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:26px;}
+.chip{border:1px solid var(--border); background:var(--surface); color:var(--muted); font-size:12.5px; padding:7px 13px; border-radius:999px; cursor:pointer; transition:.2s;}
+.chip:hover{color:var(--cyan); border-color:var(--cyan);}
+
+.ai-line{display:flex; align-items:center; gap:10px; min-height:26px; margin-bottom:22px; font-family:'JetBrains Mono'; font-size:13px; color:var(--cyan);}
+.dots span{display:inline-block; width:6px; height:6px; border-radius:50%; background:var(--cyan); margin-right:3px; animation:bounce 1.2s infinite;}
+.dots span:nth-child(2){animation-delay:.15s} .dots span:nth-child(3){animation-delay:.3s}
+@keyframes bounce{0%,60%,100%{transform:translateY(0);opacity:.4}30%{transform:translateY(-5px);opacity:1}}
+
+.kpis{display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-bottom:22px;}
+.card{background:var(--surface); border:1px solid var(--border); border-radius:18px; padding:20px; backdrop-filter:blur(16px); opacity:0; transform:translateY(14px); animation:rise .5s forwards;}
+@keyframes rise{to{opacity:1; transform:translateY(0)}}
+.kpi-val{font-family:'Space Grotesk'; font-size:32px; font-weight:700; background:linear-gradient(135deg,var(--cyan),var(--violet)); -webkit-background-clip:text; background-clip:text; color:transparent;}
+.kpi-label{color:var(--muted); font-size:12.5px; margin-top:4px; letter-spacing:.03em; text-transform:uppercase;}
+
+.grid2{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:22px;}
+.chart-card h3{font-family:'Space Grotesk'; font-size:15px; margin-bottom:12px; font-weight:500;}
+.chart-card{height:280px;}
+canvas{max-height:220px;}
+
+.row3{display:grid; grid-template-columns:1.1fr 1fr; gap:16px; margin-bottom:90px;}
+.feed-item{border-left:3px solid var(--amber); background:rgba(255,176,32,.06); border-radius:10px; padding:10px 14px; margin-bottom:9px; font-size:13px;}
+.feed-item.rec{border-color:var(--emerald); background:rgba(16,185,129,.06);}
+.badge{font-size:10px; padding:2px 8px; border-radius:999px; background:var(--amber); color:#1a1200; font-weight:700; margin-right:6px;}
+.badge.rec{background:var(--emerald); color:#04150e;}
+.answer-box{background:linear-gradient(135deg,rgba(0,212,255,.08),rgba(124,43,217,.08)); border:1px solid var(--border); border-radius:14px; padding:16px; font-size:14px; line-height:1.55; margin-bottom:20px;}
+
+@media(max-width:860px){.kpis{grid-template-columns:repeat(2,1fr)} .grid2,.row3{grid-template-columns:1fr}}
+</style>
+</head>
+<body data-theme="dark">
+<canvas id="grid"></canvas>
+<div class="wrap">
+  <header>
+    <div class="logo"><span class="dot"></span>CityPulse <span style="font-size:12px;font-weight:400;color:var(--muted);margin-left:8px;vertical-align:middle;letter-spacing:0.05em;text-transform:uppercase;">Smart City Decision Hub</span></div>
+    <button class="toggle" onclick="toggleTheme()">🌗 Theme</button>
+  </header>
+
+  <div class="askbar">
+    <input id="q" placeholder="Ask CityPulse — e.g. 'Is environmental sustainability stable?' or 'Accessibility audit for Ward-12'" onkeydown="if(event.key==='Enter')ask()">
+    <select id="fWard"><option value="">All Wards</option></select>
+    <select id="fCat"><option value="">All Solution Areas</option></select>
+    <button onclick="ask()">Analyze →</button>
+  </div>
+  <div class="chips" id="chips"></div>
+  <div class="ai-line" id="aiLine"></div>
+
+  <div id="answerWrap"></div>
+
+  <div class="kpis" id="kpis"></div>
+
+  <div class="grid2">
+    <div class="card chart-card"><h3>📊 Events by Solution Area</h3><canvas id="catChart"></canvas></div>
+    <div class="card chart-card"><h3>🗺️ Event Volume by Ward</h3><canvas id="wardChart"></canvas></div>
+    <div class="card chart-card"><h3>🍩 Dispatch Status Breakdown</h3><canvas id="statusChart"></canvas></div>
+    <div class="card chart-card"><h3>📈 Trend Forecast (30 Days)</h3><canvas id="trendChart"></canvas></div>
+  </div>
+
+  <div class="row3">
+    <div class="card"><h3 style="font-family:'Space Grotesk';margin-bottom:10px;">⚠️ Wards with Anomaly Spikes</h3><div id="anomalies"></div></div>
+    <div class="card"><h3 style="font-family:'Space Grotesk';margin-bottom:10px;">💡 Recommended Actions</h3><div id="recs"></div></div>
+  </div>
+
+</div>
+
+<script>
+const API = (location.protocol==="file:") ? "http://localhost:8080" : "";
+let charts = {};
+
+// ---------- Pulse grid background (signature element) ----------
+const cv = document.getElementById('grid'), ctx = cv.getContext('2d');
+let W,H,dots=[],pings=[];
+function resize(){W=cv.width=innerWidth; H=cv.height=innerHeight; dots=[];
+  const gap=46;
+  for(let x=0;x<W+gap;x+=gap) for(let y=0;y<H+gap;y+=gap) dots.push({x:x+((y/gap)%2?gap/2:0),y});
+}
+resize(); addEventListener('resize',resize);
+function ping(){pings.push({r:0,max:Math.max(W,H)*0.9,x:W/2,y:H*0.15});}
+function loop(){
+  ctx.clearRect(0,0,W,H);
+  const isLight = document.body.dataset.theme==='light';
+  ctx.fillStyle = isLight? 'rgba(10,14,30,0.12)':'rgba(255,255,255,0.14)';
+  dots.forEach(d=>{ctx.beginPath();ctx.arc(d.x,d.y,1.4,0,7);ctx.fill();});
+  pings.forEach(p=>{
+    p.r += 6;
+    const alpha = Math.max(0,1-p.r/p.max);
+    ctx.strokeStyle = `rgba(0,212,255,${alpha*0.5})`;
+    ctx.lineWidth=1.5;
+    ctx.beginPath(); ctx.arc(p.x,p.y,p.r,0,7); ctx.stroke();
+    dots.forEach(d=>{
+      const dist = Math.hypot(d.x-p.x,d.y-p.y);
+      if(Math.abs(dist-p.r)<28){
+        ctx.fillStyle=`rgba(124,43,217,${alpha})`;
+        ctx.beginPath(); ctx.arc(d.x,d.y,2.6,0,7); ctx.fill();
+      }
+    });
+  });
+  pings = pings.filter(p=>p.r<p.max);
+  requestAnimationFrame(loop);
+}
+requestAnimationFrame(loop);
+setInterval(ping, 4500);
+
+function toggleTheme(){
+  const b=document.body, cur=b.dataset.theme;
+  b.dataset.theme = cur==='dark'?'light':'dark';
+}
+
+function countUp(el, target){
+  let cur=0; const step=Math.max(1,target/40);
+  const t=setInterval(()=>{cur+=step; if(cur>=target){cur=target; clearInterval(t);} el.textContent=Math.round(cur).toLocaleString();},16);
+}
+
+function renderKPIs(stats){
+  const el=document.getElementById('kpis');
+  const resolved = stats.by_status?.Resolved||0;
+  const satPct = stats.avg_satisfaction? Math.round(stats.avg_satisfaction/5*100):0;
+  const data=[["Total Reports",stats.total],["Resolved",resolved],["Avg Resolution (d)",stats.avg_resolution_days],["Satisfaction",satPct+"%"]];
+  el.innerHTML = data.map((d,i)=>`<div class="card" style="animation-delay:${i*0.08}s"><div class="kpi-val" id="kv${i}">0</div><div class="kpi-label">${d[0]}</div></div>`).join('');
+  data.forEach((d,i)=>{ const n=parseFloat(d[1]); setTimeout(()=>countUp(document.getElementById('kv'+i), isNaN(n)?0:n),100);});
+}
+
+function barChart(id,labels,values,color){
+  if(charts[id]) charts[id].destroy();
+  charts[id]=new Chart(document.getElementById(id),{type:'bar',data:{labels,datasets:[{data:values,backgroundColor:color,borderRadius:6}]},
+    options:{animation:{duration:900,easing:'easeOutQuart'},plugins:{legend:{display:false}},scales:{x:{ticks:{color:'#8B93A7',font:{size:10}},grid:{display:false}},y:{ticks:{color:'#8B93A7'},grid:{color:'rgba(255,255,255,.05)'}}}}});
+}
+function donutChart(id,labels,values){
+  if(charts[id]) charts[id].destroy();
+  charts[id]=new Chart(document.getElementById(id),{type:'doughnut',data:{labels,datasets:[{data:values,backgroundColor:['#10B981','#FFB020','#00D4FF','#FF5D5D'],borderWidth:0}]},
+    options:{animation:{animateRotate:true,duration:1000},plugins:{legend:{position:'bottom',labels:{color:'#8B93A7',font:{size:10}}}}}});
+}
+function lineChart(id,values){
+  if(charts[id]) charts[id].destroy();
+  charts[id]=new Chart(document.getElementById(id),{type:'line',data:{labels:values.map((_,i)=>'d'+(i+1)),datasets:[{data:values,borderColor:'#00D4FF',backgroundColor:'rgba(0,212,255,.15)',fill:true,tension:.4,pointRadius:0}]},
+    options:{animation:{duration:1000},plugins:{legend:{display:false}},scales:{x:{display:false},y:{ticks:{color:'#8B93A7'},grid:{color:'rgba(255,255,255,.05)'}}}}});
+}
+
+function renderCharts(cd){
+  barChart('catChart', Object.keys(cd.category), Object.values(cd.category), '#7C3AED');
+  barChart('wardChart', Object.keys(cd.ward), Object.values(cd.ward), '#00D4FF');
+  donutChart('statusChart', Object.keys(cd.status), Object.values(cd.status));
+  lineChart('trendChart', cd.trend.length?cd.trend:[0]);
+}
+
+function renderFeeds(anomalies, recs){
+  document.getElementById('anomalies').innerHTML = anomalies.length? anomalies.map(a=>
+    `<div class="feed-item"><span class="badge">ALERT</span>${a.ward} · ${a.category} — ${a.count} cases, avg ${a.avg_res.toFixed(1)}d</div>`).join('')
+    : '<div class="feed-item" style="border-color:#10B981;background:rgba(16,185,129,.06)">No anomalies detected — all wards nominal.</div>';
+  document.getElementById('recs').innerHTML = recs.map(r=>`<div class="feed-item rec"><span class="badge rec">ACTION</span>${r}</div>`).join('');
+}
+
+async function loadFilters(){
+  const r = await fetch(API+'/filters').then(r=>r.json());
+  document.getElementById('fWard').innerHTML += r.wards.map(w=>`<option>${w}</option>`).join('');
+  document.getElementById('fCat').innerHTML += r.categories.map(c=>`<option>${c}</option>`).join('');
+  document.getElementById('chips').innerHTML = r.categories.slice(0,5).map(c=>`<div class="chip" onclick="quickAsk('${c}')">Audit ${c}</div>`).join('');
+}
+function quickAsk(cat){ document.getElementById('q').value = `Analyze solution area: ${cat}`; ask(); }
+
+async function ask(){
+  const q = document.getElementById('q').value || "Give me an overview of all solution areas";
+  const ward = document.getElementById('fWard').value, category = document.getElementById('fCat').value;
+  const line = document.getElementById('aiLine');
+  ping();
+  const steps = ["🤔 Analyzing query...","📊 Querying smart city datasets...","💡 Formulating decision intelligence..."];
+  for(const s of steps){ line.innerHTML = `<div class="dots"><span></span><span></span><span></span></div> ${s}`; await new Promise(r=>setTimeout(r,400)); }
+
+
+  const res = await fetch(API+'/query',{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({question:q, ward:ward||null, category:category||null})}).then(r=>r.json());
+
+  line.innerHTML = `✅ Response ready`;
+  document.getElementById('answerWrap').innerHTML = `<div class="answer-box">🧠 ${res.answer||''}</div>`;
+  renderKPIs(res.stats);
+  renderCharts(res.charts);
+  renderFeeds(res.anomalies, res.recommendations);
+}
+
+loadFilters().then(ask);
+</script>
+</body>
+</html>
